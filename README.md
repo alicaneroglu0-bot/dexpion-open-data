@@ -60,7 +60,7 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**13,386 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-08 18:10 UTC · CC BY 4.0
+**13,386 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-08 21:33 UTC · CC BY 4.0
 
 ## What you can do with it
 
@@ -84,19 +84,26 @@ or with pandas only: `pd.read_csv("hf://datasets/Dexpion/dexpion-new-token-outco
 
 ## Columns (outcomes)
 
-| column | meaning |
-|---|---|
-| date | UTC day of the entry measurement |
-| group | `picks` (shown in the Dexpion Picks list), `watchlist`, `other_liquid` (passed the security checks, not listed) |
-| chain | solana, bsc, base, ethereum |
-| age_hours | token age at entry (age of its oldest pool) |
-| liquidity_usd / volume_24h_usd | at entry, rounded to two significant figures |
-| change_1h_before_pct / change_24h_before_pct | price move in the hour / day before entry |
-| buys_1h / sells_1h | trades in the hour before entry |
-| lp_locked | 1 = at least 95% of LP locked or burned, 0 = not, empty = unknown |
-| top10_pct / holders | share of the 10 largest holders, number of holders (provider data) |
-| change_4h_pct / change_24h_pct / change_72h_pct | price change from entry |
-| liquidity_24h_ratio / liquidity_72h_ratio | liquidity after 24 / 72 h divided by liquidity at entry |
+| column | type | meaning |
+|---|---|---|
+| date | date | UTC day of the entry measurement (YYYY-MM-DD) |
+| group | text | `picks` (shown in the Dexpion Picks list), `watchlist`, `other_liquid` (passed the security checks, not listed) |
+| chain | text | solana, bsc, base or ethereum |
+| age_hours | number | token age at entry, hours (age of its oldest pool) |
+| liquidity_usd | number | pool liquidity at entry, USD, rounded to two significant figures |
+| volume_24h_usd | number | trading volume in the 24 h before entry, USD, rounded to two significant figures |
+| change_1h_before_pct | number | price change in the hour before entry, % |
+| change_24h_before_pct | number | price change in the 24 h before entry, % |
+| buys_1h | number | buy transactions in the hour before entry |
+| sells_1h | number | sell transactions in the hour before entry |
+| lp_locked | 0 / 1 | 1 = at least 95% of LP locked or burned, 0 = not, empty = unknown |
+| top10_pct | number | share of supply held by the 10 largest holders at entry, % (provider data) |
+| holders | number | holder count at entry (provider data) |
+| change_4h_pct | number | price change 4 h after entry, % |
+| change_24h_pct | number | price change 24 h after entry, % |
+| change_72h_pct | number | price change 72 h after entry, % |
+| liquidity_24h_ratio | number | liquidity 24 h after entry divided by liquidity at entry |
+| liquidity_72h_ratio | number | liquidity 72 h after entry divided by liquidity at entry |
 
 Empty = not measured. A token can appear on more than one day. Token names and contract addresses are left out on
 purpose: this is statistics, not a verdict on any project.
