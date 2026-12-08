@@ -2,39 +2,87 @@
 license: cc-by-4.0
 language:
 - en
-pretty_name: Dexpion new DEX token outcomes
+pretty_name: "New DEX token outcomes: Solana, BNB Chain, Base, Ethereum (4h / 24h / 72h)"
+task_categories:
+- tabular-classification
+- tabular-regression
+- time-series-forecasting
+annotations_creators:
+- machine-generated
+source_datasets:
+- original
 tags:
 - crypto
+- cryptocurrency
+- blockchain
+- web3
 - defi
 - dex
+- onchain
+- finance
+- tabular
+- time-series
+- token-security
 - rug-pull
+- honeypot
+- pump-and-dump
 - memecoins
+- new-tokens
+- risk-analysis
 - solana
 - bsc
+- bnb-chain
 - base
 - ethereum
+- uniswap
+- pancakeswap
+- pump-fun
 size_categories:
 - 10K<n<100K
 configs:
-- config_name: default
+- config_name: outcomes
+  default: true
   data_files: "data/outcomes-*.csv"
+- config_name: rug_index
+  data_files: "rug_index.csv"
+- config_name: findings
+  data_files: "findings.csv"
+- config_name: weekly_summary
+  data_files: "weekly_summary.csv"
+- config_name: risk_daily
+  data_files: "risk_daily.csv"
 ---
 
-# Dexpion: what happens to new DEX tokens after 4, 24 and 72 hours
+# New DEX token outcomes: what happens to new crypto tokens after 4, 24 and 72 hours
 
-Measured outcomes of newly launched DEX tokens on Solana, BNB Chain, Base and Ethereum, collected by
-[Dexpion](https://dexpion.com/en/?utm_source=dataset) since November 2026. Each row is one measurement point: a token with at
-least 5,000 USD liquidity measured when it entered one of three groups, then measured again 4, 24 and 72 hours later.
+An open, weekly updated data set of **newly launched DEX tokens** on **Solana, BNB Chain (BSC), Base and Ethereum**:
+each token's market conditions when it was first measured (age, liquidity, volume, holders, top 10 holder share, LP
+lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
+Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**13,407 rows** · updated weekly · last update 2026-12-08 10:09 UTC.
+**13,407 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-08 10:39 UTC · CC BY 4.0
 
-## Why
+## What you can do with it
 
-Most new DEX tokens lose most of their value within days. This data set lets anyone check how often, how fast, and
-which entry conditions (age, liquidity, holder concentration, LP lock, recent pump) go together with a collapse.
-Associations only, not causes. Not investment advice.
+- Measure how often new tokens lose 50% or more of their price within a day (rug pull and pump-and-dump statistics).
+- Compare collapse rates by token age, chain, liquidity, holder concentration or LP lock status.
+- Train and test models that predict a token's 24 h or 72 h outcome from entry features (tabular classification /
+  regression).
+- Check claims such as "locked liquidity is a good sign" or "buy after a big pump" against measured data.
 
-## Columns
+## Quick start
+
+```python
+from datasets import load_dataset
+
+rows = load_dataset("Dexpion/dexpion-new-token-outcomes", "outcomes", split="train").to_pandas()
+crashed = (rows["change_24h_pct"] <= -50).mean()
+print(f"{crashed:.0%} of entries fell 50% or more within 24 hours")
+```
+
+or with pandas only: `pd.read_csv("hf://datasets/Dexpion/dexpion-new-token-outcomes/data/outcomes-2026-11-16.csv")`.
+
+## Columns (outcomes)
 
 | column | meaning |
 |---|---|
@@ -53,14 +101,12 @@ Associations only, not causes. Not investment advice.
 Empty = not measured. A token can appear on more than one day. Token names and contract addresses are left out on
 purpose: this is statistics, not a verdict on any project.
 
-`rug_index.csv`: the daily Dexpion Rug Index, the share of that day's new liquid tokens whose price fell 50% or more
-within 24 hours ([method](https://dexpion.com/en/risk-index/?utm_source=dataset)).
-
 ## Files
 
-- `data/outcomes-2026-11-16.csv` (6312 rows)
-- `data/outcomes-2026-11-23.csv` (7095 rows)
-- `rug_index.csv`: daily Rug Index
+- `data/outcomes-2026-11-16.csv` (6,312 rows)
+- `data/outcomes-2026-11-23.csv` (7,095 rows)
+- `rug_index.csv`: the daily Dexpion Rug Index, the share of that day's new liquid tokens whose price fell 50% or
+  more within 24 hours ([method](https://dexpion.com/en/risk-index/?utm_source=dataset))
 - `findings.csv`: grouped results behind the [findings page](https://dexpion.com/en/findings/?utm_source=dataset) (groups with at
   least 30 entries; associations, not causes)
 - `weekly_summary.csv`: one row per week: new tokens scanned, removed for honeypot / critical risk, liquidity
@@ -68,17 +114,32 @@ within 24 hours ([method](https://dexpion.com/en/risk-index/?utm_source=dataset)
 - `risk_daily.csv`: per day and chain, how many tokens got a measured honeypot finding, a critical risk finding or a
   liquidity collapse (at most 250 tokens are recorded per day) ([daily risk reports](https://dexpion.com/en/risk-report/?utm_source=dataset))
 
+Each table is a separate subset in the viewer: `outcomes` (default), `rug_index`, `findings`, `weekly_summary`,
+`risk_daily`.
+
 ## Method and limits
 
 Prices and liquidity come from DEX Screener (Binance Web3 as a second source for later checkpoints); security checks
 from GoPlus, Honeypot.is, RugCheck and Dexpion's own sell simulation. Only tokens that passed the security checks at entry
-are included, so honeypots are not in this data. Groups are not random samples. Full method:
-[research report](https://dexpion.com/en/research/?utm_source=dataset).
+are included, so honeypots are not in this data. Groups are not random samples. Associations only, not causes.
+Not investment advice. Full method: [research report "The first 24 hours"](https://dexpion.com/en/research/?utm_source=dataset).
+
+## Related
+
+- Live list of measured new tokens: [Dexpion Picks](https://dexpion.com/en/picks/?utm_source=dataset)
+- Check any token contract: [token checker](https://dexpion.com/en/check/?utm_source=dataset)
+- All open data and embeds: [dexpion.com/en/data/](https://dexpion.com/en/data/?utm_source=dataset)
 
 ## License and citation
 
 CC BY 4.0. Please credit **"Source: Dexpion (dexpion.com)"** with a link to https://dexpion.com.
 
-```
-Dexpion (2026). New DEX token outcomes after 4, 24 and 72 hours. https://dexpion.com
+```bibtex
+@misc{dexpion_new_token_outcomes,
+  title  = {New DEX token outcomes after 4, 24 and 72 hours},
+  author = {Dexpion},
+  year   = {2026},
+  url    = {https://huggingface.co/datasets/Dexpion/dexpion-new-token-outcomes},
+  note   = {https://dexpion.com}
+}
 ```
