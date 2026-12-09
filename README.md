@@ -60,7 +60,7 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**13,386 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-08 22:54 UTC · CC BY 4.0
+**13,386 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-09 10:00 UTC · CC BY 4.0
 
 ## What you can do with it
 
@@ -89,6 +89,7 @@ or with pandas only: `pd.read_csv("hf://datasets/Dexpion/dexpion-new-token-outco
 | date | date | UTC day of the entry measurement (YYYY-MM-DD) |
 | group | text | `picks` (shown in the Dexpion Picks list), `watchlist`, `other_liquid` (passed the security checks, not listed) |
 | chain | text | solana, bsc, base or ethereum |
+| token_address | text | token contract address (EVM in lower case, Solana mint as is); use it with `chain` to join other on-chain data |
 | age_hours | number | token age at entry, hours (age of its oldest pool) |
 | liquidity_usd | number | pool liquidity at entry, USD, rounded to two significant figures |
 | volume_24h_usd | number | trading volume in the 24 h before entry, USD, rounded to two significant figures |
@@ -105,8 +106,9 @@ or with pandas only: `pd.read_csv("hf://datasets/Dexpion/dexpion-new-token-outco
 | liquidity_24h_ratio | number | liquidity 24 h after entry divided by liquidity at entry |
 | liquidity_72h_ratio | number | liquidity 72 h after entry divided by liquidity at entry |
 
-Empty = not measured. A token can appear on more than one day. Token names and contract addresses are left out on
-purpose: this is statistics, not a verdict on any project.
+Empty = not measured. A token can appear on more than one day (same `chain` + `token_address`). Token names are left
+out on purpose, and a row is a measurement, not a verdict on any project: an outcome says what the price did, not why
+or who sold.
 
 ## Files
 
@@ -140,13 +142,16 @@ Not investment advice. Full method: [research report "The first 24 hours"](https
 ## License and citation
 
 CC BY 4.0. Please credit **"Source: Dexpion (dexpion.com)"** with a link to https://dexpion.com.
+DOI (Zenodo): [10.5281/zenodo.25001554](https://doi.org/10.5281/zenodo.25001554). Method: research report
+[10.5281/zenodo.25001548](https://doi.org/10.5281/zenodo.25001548).
 
 ```bibtex
 @misc{dexpion_new_token_outcomes,
   title  = {New DEX token outcomes after 4, 24 and 72 hours},
   author = {Dexpion},
   year   = {2026},
-  url    = {https://huggingface.co/datasets/Dexpion/dexpion-new-token-outcomes},
+  doi    = {10.5281/zenodo.25001554},
+  url    = {https://doi.org/10.5281/zenodo.25001554},
   note   = {https://dexpion.com}
 }
 ```
