@@ -60,7 +60,7 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**13,386 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-10 21:13 UTC · CC BY 4.0
+**21,367 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-11 10:09 UTC · CC BY 4.0
 
 ## What you can do with it
 
@@ -114,6 +114,7 @@ or who sold.
 
 - `data/outcomes-2026-11-16.csv` (6,301 rows)
 - `data/outcomes-2026-11-23.csv` (7,085 rows)
+- `data/outcomes-2026-11-30.csv` (7,981 rows)
 - `rug_index.csv`: the daily Dexpion Rug Index, the share of that day's new liquid tokens whose price fell 50% or
   more within 24 hours ([method](https://dexpion.com/en/risk-index/?utm_source=dataset))
 - `findings.csv`: grouped results behind the [findings page](https://dexpion.com/en/findings/?utm_source=dataset) (groups with at
