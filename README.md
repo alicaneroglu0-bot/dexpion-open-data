@@ -60,7 +60,7 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**21,367 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-12 10:06 UTC · CC BY 4.0
+**21,367 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-12 19:38 UTC · CC BY 4.0
 
 ## What you can do with it
 
@@ -107,7 +107,7 @@ or with pandas only: `pd.read_csv("hf://datasets/Dexpion/dexpion-new-token-outco
 | liquidity_72h_ratio | number | liquidity 72 h after entry divided by liquidity at entry |
 
 Empty = not measured. A token can appear on more than one day (same `chain` + `token_address`). Token names are left
-out on purpose, and a row is a measurement, not a verdict on any project: an outcome says what the price did, not why
+out of the outcomes on purpose (only the brand tables carry them), and a row is a measurement, not a verdict on any project: an outcome says what the price did, not why
 or who sold.
 
 ## Files
@@ -123,9 +123,14 @@ or who sold.
   collapses, per chain, and 24 h results of the three groups ([weekly report](https://dexpion.com/en/report/?utm_source=dataset))
 - `risk_daily.csv`: per day and chain, how many tokens got a measured honeypot finding, a critical risk finding or a
   liquidity collapse (at most 250 tokens are recorded per day) ([daily risk reports](https://dexpion.com/en/risk-report/?utm_source=dataset))
+- `brand_tokens_monthly.csv` and `brand_tokens.csv`: new tokens whose name or symbol uses a well-known company or
+  person (Elon Musk, Trump, Tesla, Nvidia, Binance, Apple ...): per month and brand, how many we scanned, how many got a
+  measured honeypot / critical risk finding or a liquidity collapse, and the 24 h price result; the token list has the
+  on-chain name and address. None of these tokens is affiliated with the company or person; issuer-tokenized stocks
+  and wrapped assets are excluded ([page](https://dexpion.com/en/fake-brand-tokens/?utm_source=dataset))
 
 Each table is a separate subset in the viewer: `outcomes` (default), `rug_index`, `findings`, `weekly_summary`,
-`risk_daily`.
+`risk_daily`, `brand_tokens_monthly`, `brand_tokens`.
 
 ## Method and limits
 
