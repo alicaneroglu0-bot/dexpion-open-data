@@ -2850,7 +2850,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-13,binance_cz,bsc,0x9bafb44d7cc9394465a96ef0637f6cbce8e47777,Binance AI,BIBI,0,none,-18.3
 2026-12-13,google,bsc,0xd099ea5c20b6af7609fcdd2d7a7abf56f55af3f6,Google Coin,Google Coin,0,liquidity_collapsed,
 2026-12-13,trump,bsc,0xe69163fee1203f889cbee496a2f250e82a6a7777,Chewnald Trump,CHEWNALD,0,liquidity_collapsed,
-2026-12-13,binance_cz,bsc,0xefcde02e7d4062069a718aa0ba171c9537f27777,Binance Quantum,币安量子,0,none,
+2026-12-13,binance_cz,bsc,0xefcde02e7d4062069a718aa0ba171c9537f27777,Binance Quantum,币安量子,0,none,-78.9
 2026-12-13,elon_musk,ethereum,0xb9be756d34e66bb26c9bfa1f2343e72c7786a255,Make ElonX Kekius Again,MEKA,0,none,
 2026-12-13,robinhood,solana,2LGjPg9FjRbYGZKTSuaPqMdv4KcELpFHfv3u98HxtMwa,Robinhood,ROBIN,0,none,
 2026-12-13,apple,solana,2PsrSGjw48FS6KgiwLjD754oYGJZhvRSHygaZVHhpump,Apple Glass,Glass,0,none,
@@ -2890,9 +2890,10 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-14,binance_cz,bsc,0x58f4cc2cf4285edcf4e53cfa30b26ba079907d63,Binance Cat,Joey,0,none,
 2026-12-14,trump,bsc,0x7d84dcdba80d208335a6b2de5317b67fa60bbd03,TRUMP,TRUMP,0,none,
 2026-12-14,trump,bsc,0x99d49b2e0c19ef5e1ece646673f5020bdb15707a,TRUMP,TRUMP,0,none,
-2026-12-14,openai,bsc,0xa2e3a6706b4fe3d1cf1f264dc4f3732bd55a7b11,OpenAI上海,OAI上海,0,none,
+2026-12-14,openai,bsc,0xa2e3a6706b4fe3d1cf1f264dc4f3732bd55a7b11,OpenAI上海,OAI上海,0,liquidity_collapsed,
 2026-12-14,binance_cz,bsc,0xfa45245b9c282b9bca96bfb605478d9f6c637777,BinanceAImate,BAM,0,none,
 2026-12-14,vitalik,ethereum,0xaad37328b13e3b1a288acc2431b784e0a4406207,Vitalik Pepe,VEPE,0,none,
+2026-12-14,disney,solana,2Cn2G59bvLJ3gPu3appBjYb9d7wbs7Bn9QWnWrSzpump,Magic Kingdom,DISNEY DREAM,0,critical_risk,
 2026-12-14,elon_musk,solana,2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump,Elon First Dog,BOWIE,0,none,
 2026-12-14,tesla,solana,3J7VUTzt7ghdg4b6tLpm8hgGfJJ9oYRD6QnbmMMbpump,SUPER VISION,Tesla Vision,0,none,
 2026-12-14,google,solana,3nCvzpbXAEZ5chw9CbSkfXpw6A1e7zwxNggnSVMTyToY,Google | Official Team,Gemini,1,liquidity_collapsed,
@@ -2910,6 +2911,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-14,xai_grok,solana,AM4ScydHiwvKPph2ABPxwdbMJ3vnUk6BavNAAeSDGucz,Grok | Official Team,Grok,1,liquidity_collapsed,
 2026-12-14,openai,solana,AUu8b5nrfqYRBKX8pXAzFWoZCnRwuEvNQgftZLadtFZ3,OpenAI | Official Team,Open AI,1,critical_risk,
 2026-12-14,elon_musk,solana,AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7,Eloncoin,ELON,0,none,
+2026-12-14,mcdonalds,solana,AxmD9ocU9RLfnsdynkCF5vUFwKhi9KTKCxMYVhVjmCvY,McDonald’s Strategy,MCSTR,0,none,
 2026-12-14,binance_cz,solana,B7qM6UPsnyai3ufEcefRNQ4Fa8guZ79HhQ9RjR59Fv8x,CZ,CZ,0,none,
 2026-12-14,mrbeast,solana,BSus3xT4m3f5xySFHkzx6W4H1QBGhboBDAcGMHkMsi5Z,MrBeast,MrBeast,0,none,
 2026-12-14,mrbeast,solana,CW8dsa9wB81ySRoFzsUWzaHy8RtigwiiP6TscGhopump,MrBeast,MrBeast,0,none,
