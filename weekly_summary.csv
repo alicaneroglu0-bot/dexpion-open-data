@@ -1,4 +1,4 @@
 week,period_start,period_end,new_tokens_scanned,removed_honeypot_or_critical,liquidity_collapsed,solana_scanned,solana_honeypot_or_critical,bsc_scanned,bsc_honeypot_or_critical,base_scanned,base_honeypot_or_critical,ethereum_scanned,ethereum_honeypot_or_critical,picks_entries,picks_crashed_24h_pct,picks_median_24h_pct,picks_rose_24h_pct,watchlist_entries,watchlist_crashed_24h_pct,watchlist_median_24h_pct,watchlist_rose_24h_pct,other_liquid_entries,other_liquid_crashed_24h_pct,other_liquid_median_24h_pct,other_liquid_rose_24h_pct
 2026-W48,2026-11-23,2026-11-30,9341,956,1881,6933,679,1151,128,726,104,530,45,493,9,-2.7,44,2431,13,-1.5,43,4159,34,-22.3,26
 2026-W49,2026-11-30,2026-12-07,9999,1329,1868,7797,1020,1132,140,648,121,418,48,499,7,-2.2,43,2612,13,-2.7,40,4861,32,-17.6,27
-2026-W50,2026-12-07,2026-12-14,9515,1358,1733,6649,807,1232,153,1076,343,556,54,459,6,-1.7,43,2722,14,-2.7,40,4804,31,-16.3,28
+2026-W50,2026-12-07,2026-12-14,9533,1358,1734,6666,805,1234,153,1073,345,558,54,458,6,-1.6,43,2722,14,-2.7,40,4812,31,-16.4,28
