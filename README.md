@@ -60,7 +60,19 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**21,367 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-15 11:48 UTC · CC BY 4.0
+**21,367 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-15 11:52 UTC · CC BY 4.0
+
+## Explore this data without code: Dexpion Data Desk
+
+Not a programmer? The same measurements are available in a free, browser-based panel for journalists, researchers and
+anyone curious about new crypto tokens: **[open the Data Desk →](https://dexpion.com/en/data-desk/?utm_source=dataset)**
+
+- No login, free, CC BY 4.0
+- Ask your own questions: compare chains, token age, liquidity, LP lock, holder concentration, pump.fun vs other launches
+- Every number comes with its sample size, period and a 95% range; gaps that are not statistically clear are labelled
+  as such
+- Download any chart as PNG or the rows as CSV, copy ready-to-use sentences and a citation
+- Available in English, Turkish, Spanish, Russian and Portuguese
 
 ## What you can do with it
 
