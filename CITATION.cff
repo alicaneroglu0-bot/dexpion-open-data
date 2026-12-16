@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below (CC BY 4.0, source: Dexpion, dexpion.com)."
+type: dataset
+title: "New DEX token outcomes after 4, 24 and 72 hours"
+abstract: "Weekly open data from Dexpion, an independent scanner of new tokens on decentralized exchanges (Solana, BNB Chain, Base, Ethereum): one row per measured entry of a new token (0-30 days old) with liquidity, security checks and the measured price and liquidity outcome 4, 24 and 72 hours later."
+authors:
+  - name: "Dexpion"
+    website: "https://dexpion.com"
+doi: "10.5281/zenodo.25001554"
+url: "https://dexpion.com/en/data/"
+repository: "https://huggingface.co/datasets/Dexpion/dexpion-new-token-outcomes"
+license: CC-BY-4.0
+date-released: "2026-12-16"
+keywords:
+  - cryptocurrency
+  - decentralized exchange
+  - rug pull
+  - honeypot
+  - token security
+  - open data
+references:
+  - type: report
+    title: "The First 24 Hours: What happens to new DEX tokens after they launch"
+    authors:
+      - name: "Dexpion Research"
+    doi: "10.5281/zenodo.25001548"
+    year: 2026
