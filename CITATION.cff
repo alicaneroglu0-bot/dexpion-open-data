@@ -10,7 +10,7 @@ doi: "10.5281/zenodo.25001554"
 url: "https://dexpion.com/en/data/"
 repository: "https://huggingface.co/datasets/Dexpion/dexpion-new-token-outcomes"
 license: CC-BY-4.0
-date-released: "2026-12-17"
+date-released: "2026-12-18"
 keywords:
   - cryptocurrency
   - decentralized exchange
