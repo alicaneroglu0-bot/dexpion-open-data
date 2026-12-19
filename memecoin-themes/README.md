@@ -42,30 +42,30 @@ popular culture: Christmas, Donald Trump, Elon Musk, AI, dogs, cats, frogs. This
 Dexpion's scanner found on **Solana, BNB Chain, Base and Ethereum** since 2026-11-16, matches its on-chain name and
 symbol against 14 themes, and adds what Dexpion measured on it afterwards.
 
-**45,531 new tokens** (8,270 with at least one theme) · updated daily · last update 2026-12-18 UTC · CC BY 4.0
+**46,336 new tokens** (8,384 with at least one theme) · updated daily · last update 2026-12-19 UTC · CC BY 4.0
 (credit: "Source: Dexpion")
 
-Settled weeks (each token at least 7 days old): honeypot or critical risk 12.3% of all new tokens,
+Settled weeks (each token at least 7 days old): honeypot or critical risk 12.4% of all new tokens,
 liquidity collapsed 20.3%.
 
 | Theme | Tokens (settled weeks) | Honeypot / critical risk | Liquidity collapsed |
 |---|---|---|---|
-| Dogs | 1,494 | 9.5% | 16.1% |
-| Cats | 901 | 12.8% | 18.2% |
-| AI | 587 | 13.1% | 20.3% |
-| Crypto names | 580 | 12.9% | 22.2% |
-| Elon Musk | 530 | 14.2% | 18.5% |
-| Other animals | 424 | 11.1% | 21.0% |
+| Dogs | 1,493 | 9.5% | 16.1% |
+| Cats | 898 | 12.8% | 18.3% |
+| AI | 586 | 13.1% | 20.1% |
+| Crypto names | 580 | 12.9% | 22.4% |
+| Elon Musk | 529 | 14.0% | 18.5% |
+| Other animals | 425 | 11.3% | 20.9% |
 | Get-rich slogans | 298 | 9.7% | 22.1% |
 | Frogs / Pepe | 273 | 9.5% | 19.8% |
-| Christmas | 269 | 10.8% | 20.1% |
+| Christmas | 267 | 10.9% | 19.5% |
 | Big companies | 238 | 15.1% | 9.2% |
-| Politics | 211 | 6.2% | 35.1% |
-| Countries | 193 | 16.6% | 16.1% |
+| Politics | 210 | 6.2% | 35.2% |
+| Countries | 192 | 16.7% | 16.1% |
 | New Year | 16 | - | - |
 | Sports | 6 | - | - |
 
-Christmas tokens per week (share of all new tokens): 2026-11-16: 89 (0.8%), 2026-11-23: 78 (0.8%), 2026-11-30: 102 (1.1%), 2026-12-07: 105 (1.1%), 2026-12-14: 140 (2.2%).
+Christmas tokens per week (share of all new tokens): 2026-11-16: 89 (0.8%), 2026-11-23: 78 (0.8%), 2026-11-30: 100 (1.1%), 2026-12-07: 103 (1.1%), 2026-12-14: 171 (2.4%).
 
 ## Files
 
@@ -96,4 +96,5 @@ Live site: https://dexpion.com/?utm_source=dataset
 
 Related data sets:
 - https://huggingface.co/datasets/Dexpion/dexpion-memecoin-themes
+- https://www.kaggle.com/datasets/dexpioncontact/dexpion-memecoin-themes
 - https://huggingface.co/datasets/Dexpion/dexpion-new-token-outcomes
