@@ -60,7 +60,7 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**29,334 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-19 10:05 UTC · CC BY 4.0
+**29,334 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-19 10:32 UTC · CC BY 4.0
 
 ## Explore this data without code: Dexpion Data Desk
 
@@ -117,6 +117,12 @@ or with pandas only: `pd.read_csv("hf://datasets/Dexpion/dexpion-new-token-outco
 | change_72h_pct | number | price change 72 h after entry, % |
 | liquidity_24h_ratio | number | liquidity 24 h after entry divided by liquidity at entry |
 | liquidity_72h_ratio | number | liquidity 72 h after entry divided by liquidity at entry |
+| entry_hour_utc | number | UTC hour of the entry measurement (0-23), added 19 Dec 2026 |
+| insider_pct | number | supply share held by wallets the provider tags as insiders at entry, % (provider data) |
+| bundler_pct | number | supply share held by wallets tagged as bundlers (bought in the same block bundle) at entry, % |
+| fresh_wallet_pct | number | supply share held by newly created wallets at entry, % (provider data) |
+| dev_pct | number | supply share held by the deployer wallet at entry, % (provider data) |
+| sniper_pct | number | supply share held by wallets tagged as snipers at entry, % (provider data, often empty) |
 
 Empty = not measured. A token can appear on more than one day (same `chain` + `token_address`). Token names are left
 out on purpose, and a row is a measurement, not a verdict on any project: an outcome says what the price did, not why
