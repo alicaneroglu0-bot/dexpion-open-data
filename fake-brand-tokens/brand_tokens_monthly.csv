@@ -42,7 +42,7 @@ month,brand,brand_kind,tokens,claims_official,honeypot,critical_risk,liquidity_c
 2026-12,google,company,66,45,0,3,35,0,8,,64,2,0,0
 2026-12,microsoft,company,8,0,0,1,1,0,1,,8,0,0,0
 2026-12,openai,company,48,6,0,6,17,0,4,,35,6,7,0
-2026-12,meta,company,2,1,0,1,1,0,0,,2,0,0,0
+2026-12,meta,company,3,2,0,1,1,0,0,,3,0,0,0
 2026-12,coinbase,company,11,0,0,0,1,0,0,,0,0,11,0
 2026-12,robinhood,company,6,0,0,0,0,0,1,,6,0,0,0
 2026-12,blackrock,company,10,0,0,1,0,0,0,,1,0,9,0
