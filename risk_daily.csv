@@ -104,6 +104,6 @@ date,chain,honeypot,critical_risk,liquidity_collapse,total
 2026-12-20,ethereum,0,12,26,38
 2026-12-20,solana,0,44,0,44
 2026-12-21,base,0,7,3,10
-2026-12-21,bsc,0,6,20,26
-2026-12-21,ethereum,1,8,13,22
-2026-12-21,solana,0,18,0,18
+2026-12-21,bsc,0,7,22,29
+2026-12-21,ethereum,1,9,14,24
+2026-12-21,solana,0,20,0,20
