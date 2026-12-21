@@ -40,7 +40,7 @@ Nvidia, Binance, Apple, MrBeast and more. **None of them is affiliated with that
 counts the ones Dexpion's scanner found on **Solana, BNB Chain, Base and Ethereum** and what we measured on them
 afterwards: honeypot and critical risk findings, liquidity collapses and the 24 hour price result.
 
-**3,675 tokens** since 2026-11-10 · updated daily · last update 2026-12-21 UTC · CC BY 4.0 (credit: "Source: Dexpion")
+**3,676 tokens** since 2026-11-10 · updated daily · last update 2026-12-21 UTC · CC BY 4.0 (credit: "Source: Dexpion")
 
 | Name used | Tokens | Honeypot / critical risk | Liquidity collapsed | Fell 50%+ in 24 h |
 |---|---|---|---|---|
