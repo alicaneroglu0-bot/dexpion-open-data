@@ -3230,6 +3230,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-14,coca_cola,solana,LMSVeTe6FANFJ5qG3BWvGmUFjojcVzZznhjzkHr5smN,CocaCola | Offical,Coca-Cola,1,none,
 2026-12-14,trump,solana,Mfp6R9oiV4HEyrw7EueswsHxdi9VCjgPeB1uXkHpump,Trump Coin,TRUMP,0,none,
 2026-12-15,openai,base,0x20384d21ef888ccf474aa525ff3afdd39faaeb07,OpenAI,OpenAI,0,none,
+2026-12-15,binance_cz,bsc,0x1fcbaae2dbbafd11fcde83568eee8e2ffe847777,自动市值+销毁,币安金羊,0,none,-93.4
 2026-12-15,trump,bsc,0x22159263b05f7186ff270a2a83190182f32cf595,TRUMP,TRUMP,0,liquidity_collapsed,
 2026-12-15,binance_cz,bsc,0x28535ebb152a6e0ffe902d87d1dcbf9299e3ac60,币安银行,币安银行,0,critical_risk,
 2026-12-15,openai,bsc,0x4d2550d4cd43daf8ddd1f904577cf2575d917777,OpenAI Skydive,Skydive,0,critical_risk,-99.7
@@ -3713,6 +3714,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-21,spacex,solana,AxtM1YiMh9gyvPiofZHU9dxbbsKdmuNzA5vpatXCyyvk,SPACEX GIFT,SPACEX GIFT,0,none,
 2026-12-21,elon_musk,solana,B92cdsdvvquDnZa6mZdLThd3dp8htD1rUC7U7az5pump,The Musk-rat,Musk-rat,0,none,
 2026-12-21,spacex,solana,BoyCn7cGP6gE9zHParMkN1SwqaE51yWdkpnexMGkpump,SpaceX Christmas,SPACEX GIFT,0,none,
+2026-12-21,google,solana,DrsVv6ha7SHbh5cU9dN41CF2YX9FwBtkzZomGkm6yGwW,Google | Official Team,Gemini,1,none,
 2026-12-21,nvidia,solana,E3b3uRNQ3CskWaAsFJFRxWKWhyp9mAZKx3iib8WBAgok,NVIDIA MEME Token,NVIDIA,0,liquidity_collapsed,
 2026-12-21,tesla,solana,F7yhXBnaS3iCUKWHijQxmqb25EQ3gwWUdHuciN3jfWsg,Tesla Super Intelligence,TESLA SI,0,none,
 2026-12-21,elon_musk,solana,Gx5B4CobhYMxXWWXDW7vEFhdjMvNc8Zvy4Pf845dpump,Gnome Elon,GNOMELON,0,none,
