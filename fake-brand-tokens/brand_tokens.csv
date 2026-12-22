@@ -1650,6 +1650,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-11-19,openai,base,0x3a59bd576f4f6460bd4701c4f1c2097e03eabb07,OpenAI,OpenAI,0,none,
 2026-11-19,trump,bsc,0x0ca1ebfdfaf78b6c0ea8d01d8a0644e11a911cc2,Trump Meme,TRUMP,0,liquidity_collapsed,
 2026-11-19,binance_cz,bsc,0x1539a665b1ebadbf77aeb884a36d69b5f0307c15,慈善币安,慈善币安,0,none,
+2026-11-19,binance_cz,bsc,0x26421378cd30711a8386f04756cc57160c747777,币安胡杨,币安胡杨,0,none,6.6
 2026-11-19,elon_musk,bsc,0x385b7c38664a38d45b174b5545297e4287eb88e8,马斯克人生,马斯克人生,0,liquidity_collapsed,
 2026-11-19,trump,bsc,0x4b3314542fbba59a9d252909769c9dc3c5132d2c,Trump Meme,TRUMP,0,liquidity_collapsed,
 2026-11-19,trump,bsc,0x4f4e4baa5a18e8302f274aba24c668af6f1a4feb,Trump Meme,TRUMP,0,liquidity_collapsed,
@@ -3536,6 +3537,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-19,binance_cz,bsc,0x4f98f4235e84a8d331b8b1b24bb1c6c96f207777,14K Gold CZ Sun,CZSun,0,none,
 2026-12-19,binance_cz,bsc,0x5e84ab011dc83cac903a884ef075930a204c4d0c,BinanceCat,BINA,0,liquidity_collapsed,
 2026-12-19,spacex,bsc,0x709473264a2d819c744c81985f73322a0d867777,The SpaceX Ape,Djungelskog,0,liquidity_collapsed,-84.0
+2026-12-19,binance_cz,bsc,0x80b3eb766d6076ce6b17a488b8bcddb3ddaac057,币安羊,币安羊,0,liquidity_collapsed,
 2026-12-19,elon_musk,bsc,0xf000552bfb87952d38d1c8e1c402f5ab48f96808,ElonMusk,ElonMusk,0,liquidity_collapsed,
 2026-12-19,elon_musk,bsc,0xf30d2a828bbd8e9bf46fbaf8a814c23dc6907777,埃隆·马斯克,埃隆·,0,none,
 2026-12-19,spacex,ethereum,0x0542378b7e96cf4aa49e876bd27280e101556380,The SpaceX Ape,Djungelskog,0,critical_risk,
@@ -3744,6 +3746,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-21,trump,solana,HepDEMG9tJQrNAxu74WvfQNUe3eiAYqTVeKfDMmGEbJW,Trump Account,ROCKETSHIP,0,none,
 2026-12-22,coinbase,base,0xb200000000000000000000dce95bc20fbcd24d01,Coinbase Duck,DUCK,0,none,
 2026-12-22,trump,base,0xeaf94ea398b66f65a414ed746eaf96ca5833a655,OFFICIAL BARRON,BARRON,1,liquidity_collapsed,
+2026-12-22,binance_cz,bsc,0x00a8b33a1ce0044aebb1cc8b72e3b3c21a0b7777,Binance Goat,BNBGOAT,0,none,
 2026-12-22,elon_musk,bsc,0x064676cc5709e588da336abda4e85732762d6688,ElonMusk,ElonMusk,0,none,
 2026-12-22,binance_cz,bsc,0x3f2d3a32dc95f7135f26c99481cfa9bcaa56c8bc,Binance Classic,BNBC,0,none,
 2026-12-22,binance_cz,bsc,0x4ba06fe8c986591ee94137eeef389f9b43677777,Binance Ball,BNBBALL,0,none,
@@ -3765,6 +3768,8 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-22,google,solana,BEfZ39upUMnvyAugbeq42t6cSXCbnZRfAuPfE6tZEN3o,Google | Official Team,Gemini,1,liquidity_collapsed,
 2026-12-22,xai_grok,solana,BHy8z91H9ARnsd2cXaFrqdTthrHiWGkxi3k9Q37pump,GROKHELIX,Grokhelix,0,none,
 2026-12-22,google,solana,CwjvKNR8vP9EwVnrfQhvRbGkcMktfHtnd6rwjDJfPVfK,Google | Official Team,Gemini,1,liquidity_collapsed,
+2026-12-22,nvidia,solana,CxAtG4eseUVaDDuCSjD8NH5YBg4JdgWwBUe8uZf9wjnr,Nvidia Chip Lock,CHIP LOCK,0,critical_risk,
+2026-12-22,xai_grok,solana,D8Jc296bpnuGZH6Hh7r6gnz2nsoYaq6Taa8iuFHrpump,AdamsGrokBot,GrokBot,0,none,
 2026-12-22,elon_musk,solana,FnzZqs4QXuEtF3WJeo7rnjZKk68qY5ayee9GYGHtNBfQ,Elon Wif Hat,WIF,0,liquidity_collapsed,
 2026-12-22,nvidia,solana,GHXEcbCRi35mc5JNf12tzYUYmVAfEBv2ohhYFc8Sceud,NVIDIA MEME Token,NVIDIA,0,none,
 2026-12-22,xai_grok,solana,GKuSevAybpfKaRR7kjU8aJ15bhLGY4WpFWaaCvdGwJYY,Grok | Official Team,X-Grok,1,none,
