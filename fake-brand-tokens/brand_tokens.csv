@@ -3532,6 +3532,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-19,trump,base,0x6b8f29a2c9deb70e452b4fff748f17d43d023055,OFFICIAL TRUMP,TRUMP,1,liquidity_collapsed,-100.0
 2026-12-19,blackrock,base,0xb200000000000000000000075133e6d661fe9dad,BlackRock,BlackRock,0,none,
 2026-12-19,spacex,bsc,0x0d3a335ae5257b57511dc2f7a05712f6d75e7777,The SpaceX Ape,Djungelskog,0,none,-98.6
+2026-12-19,binance_cz,bsc,0x4c896a67d1c1d8babc8c175b19741fd150127777,币安链bsc不打烊正版,币安链,0,liquidity_collapsed,
 2026-12-19,binance_cz,bsc,0x4f98f4235e84a8d331b8b1b24bb1c6c96f207777,14K Gold CZ Sun,CZSun,0,none,
 2026-12-19,binance_cz,bsc,0x5e84ab011dc83cac903a884ef075930a204c4d0c,BinanceCat,BINA,0,liquidity_collapsed,
 2026-12-19,spacex,bsc,0x709473264a2d819c744c81985f73322a0d867777,The SpaceX Ape,Djungelskog,0,liquidity_collapsed,-84.0
@@ -3742,7 +3743,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-21,spacex,solana,HPdH87ZGN4Kt5YDHhb26ExiWMFxVWyaGDsmzyUdvdgZE,SPACEX GIFT,SPACEX GIFT,0,none,
 2026-12-21,trump,solana,HepDEMG9tJQrNAxu74WvfQNUe3eiAYqTVeKfDMmGEbJW,Trump Account,ROCKETSHIP,0,none,
 2026-12-22,coinbase,base,0xb200000000000000000000dce95bc20fbcd24d01,Coinbase Duck,DUCK,0,none,
-2026-12-22,trump,base,0xeaf94ea398b66f65a414ed746eaf96ca5833a655,OFFICIAL BARRON,BARRON,1,none,
+2026-12-22,trump,base,0xeaf94ea398b66f65a414ed746eaf96ca5833a655,OFFICIAL BARRON,BARRON,1,liquidity_collapsed,
 2026-12-22,elon_musk,bsc,0x064676cc5709e588da336abda4e85732762d6688,ElonMusk,ElonMusk,0,none,
 2026-12-22,binance_cz,bsc,0x3f2d3a32dc95f7135f26c99481cfa9bcaa56c8bc,Binance Classic,BNBC,0,none,
 2026-12-22,binance_cz,bsc,0x4ba06fe8c986591ee94137eeef389f9b43677777,Binance Ball,BNBBALL,0,none,
@@ -3753,6 +3754,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-22,nvidia,solana,3X4tW2MjRuZpDTgSZ4hqimJWLCeZUjhqCrDp6nKJaT9p,NVIDIA MEME Token,NVIDIA,0,liquidity_collapsed,
 2026-12-22,nvidia,solana,3sUuBW1EABdarBvePyqSnDa6huJ5d2ReXHFyz4LEpump,NVDAUSDC,NVDA,0,none,
 2026-12-22,nike,solana,5C4YTP5tj6ubLxXUGJKCnSVuh7g9novx8Htu2Dwppump,Kevin Durant Nike Split,K.D NIKE,0,none,
+2026-12-22,spacex,solana,5EGBa8fFAcMNUygQENFdys4YqaDsHpbQZBVD5bYubbKX,Cranes Against SpaceX,CRANEX,0,critical_risk,
 2026-12-22,google,solana,5W95dNn9HAms12u1oAgTCiqosp3aCT6sSQtMiZz2T6Rz,Google | Official Team,Gemini,1,none,
 2026-12-22,elon_musk,solana,5t2bDCxuGGX4vyZGpHEVeXUH5CshVqsZn2S1TPqG5aiA,Elon Wif Hat,WIF,0,none,
 2026-12-22,trump,solana,8imYwiNc47uLs3ZcWYxTZSfoLCdz2Ynrr8f6W4EUpump,Trump Accounts,Trump,0,none,
