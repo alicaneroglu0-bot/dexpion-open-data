@@ -60,7 +60,7 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**29,334 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-22 10:42 UTC · CC BY 4.0
+**29,334 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-22 11:08 UTC · CC BY 4.0
 
 ## Explore this data without code: Dexpion Data Desk
 
@@ -99,7 +99,7 @@ or with pandas only: `pd.read_csv("hf://datasets/Dexpion/dexpion-new-token-outco
 | column | type | meaning |
 |---|---|---|
 | date | date | UTC day of the entry measurement (YYYY-MM-DD) |
-| group | text | `picks` (shown in the Dexpion Picks list), `watchlist`, `other_liquid` (passed the security checks, not listed) |
+| group | text | `picks` (shown in the Dexpion Highlights list), `watchlist`, `other_liquid` (passed the security checks, not listed) |
 | chain | text | solana, bsc, base or ethereum |
 | token_address | text | token contract address (EVM in lower case, Solana mint as is); use it with `chain` to join other on-chain data |
 | age_hours | number | token age at entry, hours (age of its oldest pool) |
@@ -155,7 +155,7 @@ Not investment advice. Full method: [research report "The first 24 hours"](https
 
 ## Related
 
-- Live list of measured new tokens: [Dexpion Picks](https://dexpion.com/en/picks/?utm_source=dataset)
+- Live list of measured new tokens: [Dexpion Highlights](https://dexpion.com/en/picks/?utm_source=dataset)
 - Check any token contract: [token checker](https://dexpion.com/en/check/?utm_source=dataset)
 - All open data and embeds: [dexpion.com/en/data/](https://dexpion.com/en/data/?utm_source=dataset)
 
