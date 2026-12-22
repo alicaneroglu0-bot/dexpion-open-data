@@ -42,30 +42,30 @@ popular culture: Christmas, Donald Trump, Elon Musk, AI, dogs, cats, frogs. This
 Dexpion's scanner found on **Solana, BNB Chain, Base and Ethereum** since 2026-11-16, matches its on-chain name and
 symbol against 14 themes, and adds what Dexpion measured on it afterwards.
 
-**49,293 new tokens** (8,939 with at least one theme) · updated daily · last update 2026-12-21 UTC · CC BY 4.0
+**50,675 new tokens** (9,231 with at least one theme) · updated daily · last update 2026-12-22 UTC · CC BY 4.0
 (credit: "Source: Dexpion")
 
-Settled weeks (each token at least 7 days old): honeypot or critical risk 12.9% of all new tokens,
-liquidity collapsed 19.8%.
+Settled weeks (each token at least 7 days old): honeypot or critical risk 13.0% of all new tokens,
+liquidity collapsed 19.9%.
 
 | Theme | Tokens (settled weeks) | Honeypot / critical risk | Liquidity collapsed |
 |---|---|---|---|
-| Dogs | 1,877 | 9.9% | 16.5% |
-| Cats | 1,162 | 13.4% | 18.2% |
-| Crypto names | 972 | 13.4% | 20.1% |
-| AI | 774 | 13.4% | 19.8% |
-| Elon Musk | 622 | 14.0% | 18.0% |
-| Other animals | 517 | 10.4% | 20.1% |
-| Frogs / Pepe | 395 | 10.1% | 19.2% |
-| Get-rich slogans | 380 | 10.8% | 21.8% |
-| Christmas | 375 | 13.9% | 17.3% |
+| Dogs | 1,875 | 9.9% | 16.5% |
+| Cats | 1,158 | 13.3% | 18.2% |
+| Crypto names | 962 | 13.6% | 20.2% |
+| AI | 772 | 13.5% | 19.7% |
+| Elon Musk | 619 | 14.1% | 18.1% |
+| Other animals | 518 | 10.4% | 20.1% |
+| Frogs / Pepe | 393 | 10.2% | 19.3% |
+| Get-rich slogans | 378 | 10.8% | 22.0% |
+| Christmas | 374 | 13.9% | 17.4% |
 | Politics | 298 | 7.4% | 35.9% |
 | Big companies | 279 | 15.4% | 10.0% |
-| Countries | 271 | 16.6% | 18.1% |
+| Countries | 270 | 16.7% | 18.1% |
 | New Year | 28 | - | - |
 | Sports | 7 | - | - |
 
-Christmas tokens per week (share of all new tokens): 2026-11-16: 89 (0.8%), 2026-11-23: 78 (0.8%), 2026-11-30: 102 (1.1%), 2026-12-07: 106 (1.1%), 2026-12-14: 321 (3.2%), 2026-12-21: 4 (13.3%).
+Christmas tokens per week (share of all new tokens): 2026-11-16: 89 (0.8%), 2026-11-23: 78 (0.8%), 2026-11-30: 102 (1.1%), 2026-12-07: 105 (1.1%), 2026-12-14: 323 (3.2%), 2026-12-21: 85 (5.4%).
 
 ## Files
 
