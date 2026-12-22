@@ -31,11 +31,11 @@ month,brand,brand_kind,tokens,claims_official,honeypot,critical_risk,liquidity_c
 2026-11,ronaldo,person,15,0,0,0,4,0,0,,15,0,0,0
 2026-11,taylor_swift,person,1,0,0,0,0,0,0,,1,0,0,0
 2026-12,elon_musk,person,203,0,0,28,33,3,35,88.6,161,25,0,17
-2026-12,trump,person,163,10,0,17,50,3,20,,117,36,5,5
+2026-12,trump,person,164,10,0,17,50,3,20,,118,36,5,5
 2026-12,tesla,company,92,9,0,22,20,2,13,,85,3,0,4
-2026-12,spacex,company,93,1,1,19,20,4,28,,62,17,6,8
+2026-12,spacex,company,94,1,1,19,20,4,28,,63,17,6,8
 2026-12,xai_grok,company,169,21,0,9,35,6,26,,145,9,6,9
-2026-12,nvidia,company,101,0,0,12,38,4,12,,94,1,6,0
+2026-12,nvidia,company,102,0,0,12,38,4,12,,95,1,6,0
 2026-12,binance_cz,company,89,0,0,30,22,0,15,,15,74,0,0
 2026-12,apple,company,15,2,0,4,2,0,1,,15,0,0,0
 2026-12,amazon,company,15,0,0,0,2,0,0,,14,1,0,0
@@ -55,7 +55,7 @@ month,brand,brand_kind,tokens,claims_official,honeypot,critical_risk,liquidity_c
 2026-12,disney,company,5,0,0,1,0,0,1,,5,0,0,0
 2026-12,pokemon,company,32,0,0,4,19,0,4,,27,5,0,0
 2026-12,vitalik,person,19,0,0,6,2,2,6,,1,1,0,17
-2026-12,mrbeast,person,37,0,0,4,2,1,4,,37,0,0,0
+2026-12,mrbeast,person,38,0,0,4,2,1,4,,38,0,0,0
 2026-12,saylor,person,6,0,0,0,1,0,0,,6,0,0,0
 2026-12,obama,person,8,0,0,0,3,0,1,,8,0,0,0
 2026-12,putin,person,1,0,0,0,0,0,0,,1,0,0,0
