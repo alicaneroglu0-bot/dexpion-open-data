@@ -3742,6 +3742,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-21,spacex,solana,HPdH87ZGN4Kt5YDHhb26ExiWMFxVWyaGDsmzyUdvdgZE,SPACEX GIFT,SPACEX GIFT,0,none,
 2026-12-21,trump,solana,HepDEMG9tJQrNAxu74WvfQNUe3eiAYqTVeKfDMmGEbJW,Trump Account,ROCKETSHIP,0,none,
 2026-12-22,coinbase,base,0xb200000000000000000000dce95bc20fbcd24d01,Coinbase Duck,DUCK,0,none,
+2026-12-22,trump,base,0xeaf94ea398b66f65a414ed746eaf96ca5833a655,OFFICIAL BARRON,BARRON,1,none,
 2026-12-22,elon_musk,bsc,0x064676cc5709e588da336abda4e85732762d6688,ElonMusk,ElonMusk,0,none,
 2026-12-22,binance_cz,bsc,0x3f2d3a32dc95f7135f26c99481cfa9bcaa56c8bc,Binance Classic,BNBC,0,none,
 2026-12-22,binance_cz,bsc,0x4ba06fe8c986591ee94137eeef389f9b43677777,Binance Ball,BNBBALL,0,none,
