@@ -48,7 +48,7 @@ afterwards: honeypot and critical risk findings, liquidity collapses and the 24 
 | Donald Trump & family | 570 | 30 | 143 | 88.6% |
 | Binance / CZ | 430 | 66 | 67 | 48.0% |
 | xAI / Grok | 372 | 21 | 66 | 71.4% |
-| Nvidia | 362 | 35 | 69 | 57.1% |
+| Nvidia | 362 | 35 | 71 | 58.3% |
 | SpaceX | 276 | 38 | 52 | 70.5% |
 | Tesla | 187 | 29 | 32 | - |
 | Google | 112 | 6 | 38 | - |
