@@ -31,12 +31,12 @@ month,brand,brand_kind,tokens,claims_official,honeypot,critical_risk,liquidity_c
 2026-11,ronaldo,person,15,0,0,0,4,0,0,,15,0,0,0
 2026-11,taylor_swift,person,1,0,0,0,0,0,0,,1,0,0,0
 2026-12,elon_musk,person,206,0,0,28,35,3,36,88.9,163,25,0,18
-2026-12,trump,person,181,10,0,17,56,3,21,,135,36,5,5
+2026-12,trump,person,182,10,0,17,56,3,21,,136,36,5,5
 2026-12,tesla,company,92,9,0,22,20,2,13,,85,3,0,4
 2026-12,spacex,company,97,1,1,19,20,4,28,,65,17,7,8
-2026-12,xai_grok,company,170,21,0,9,36,7,27,,146,9,6,9
+2026-12,xai_grok,company,170,21,0,9,36,7,28,,146,9,6,9
 2026-12,nvidia,company,106,0,0,12,39,4,13,,99,1,6,0
-2026-12,binance_cz,company,90,0,0,31,22,0,16,,15,75,0,0
+2026-12,binance_cz,company,91,0,0,32,22,0,16,,15,76,0,0
 2026-12,apple,company,15,2,0,4,2,0,1,,15,0,0,0
 2026-12,amazon,company,16,0,0,0,2,0,0,,15,1,0,0
 2026-12,google,company,72,51,0,3,37,0,10,,70,2,0,0
