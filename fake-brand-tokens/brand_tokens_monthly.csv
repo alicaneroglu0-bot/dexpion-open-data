@@ -30,7 +30,7 @@ month,brand,brand_kind,tokens,claims_official,honeypot,critical_risk,liquidity_c
 2026-11,pope,person,5,0,0,0,1,0,0,,5,0,0,0
 2026-11,ronaldo,person,15,0,0,0,4,0,0,,15,0,0,0
 2026-11,taylor_swift,person,1,0,0,0,0,0,0,,1,0,0,0
-2026-12,elon_musk,person,208,0,0,28,35,3,36,88.9,164,26,0,18
+2026-12,elon_musk,person,209,0,0,29,35,3,36,88.9,164,27,0,18
 2026-12,trump,person,194,10,1,17,57,3,22,,145,37,5,7
 2026-12,tesla,company,92,9,0,22,20,2,13,,85,3,0,4
 2026-12,spacex,company,97,1,1,19,20,4,28,,65,17,7,8
