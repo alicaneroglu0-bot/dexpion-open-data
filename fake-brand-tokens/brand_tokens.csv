@@ -3779,7 +3779,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-22,nvidia,solana,9hTzh9ZmanJjUnMRKqCZdLMs2w7i3e6WQdFik5NEEptJ,Nvidia Chip Lock,CHIP LOCK,0,none,
 2026-12-22,google,solana,A3GbSQZBAHRWcdQKWsfzz6ZJSXaApkorx8822svJYXpD,Google | Official Team,Gemini,1,none,-97.2
 2026-12-22,mcdonalds,solana,AXo69GPKFqA7xLmh1KGKHp66ebdJ3jgNa7LuuEZdE9Gj,Official McDonald Worker,McWojak,1,none,
-2026-12-22,nvidia,solana,Abywdi8wPWLEHkT2i5YNE5r5UNTHQhZYtWbDCpQsthw6,Nvidia Chip Lock,CHIP LOCK,0,none,
+2026-12-22,nvidia,solana,Abywdi8wPWLEHkT2i5YNE5r5UNTHQhZYtWbDCpQsthw6,Nvidia Chip Lock,CHIP LOCK,0,none,-96.2
 2026-12-22,nvidia,solana,AfWx3GK5sHQp19nBcFPwRrrMakr7tJuJragauzej7MtL,Nvidia Chip Lock,CHIP LOCK,0,none,
 2026-12-22,trump,solana,Ai6jdkS8wwKFSCpv1AMEVuwNdMN4pWbfQoZkU6mipump,Trump Accounts Coin,TAC,0,none,
 2026-12-22,trump,solana,AzrRYio6yXQtq2UxoWAPhiFayGWqLZJPiktHRuT3pump,Builder Trump,Builder,0,none,
@@ -3831,10 +3831,10 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-23,trump,solana,DmQVgTg9MceoHsCPd2XBVGeJCWKQ2c46MdW6t6rbpump,Trump Santa Jet,SANTA FORCE,0,none,
 2026-12-23,trump,solana,DtRW64pdp5npp3sjCEUsb7D55NNPCQBH8UCWourrpump,Trump Santa Jet,SANTA FORCE,0,liquidity_collapsed,
 2026-12-23,trump,solana,EJmYfbJjGXzEkBoVKvQfi3w9mcBQAtsjgdk5YxoPy2sL,Melania Trump,Melania,0,none,
-2026-12-23,nvidia,solana,EtnvY1vQi4oYF4eFtZzCAnKTromFivkaTHCFVx7hzjUZ,NVIDIA MEME Token,NVIDIA,0,none,
+2026-12-23,nvidia,solana,EtnvY1vQi4oYF4eFtZzCAnKTromFivkaTHCFVx7hzjUZ,NVIDIA MEME Token,NVIDIA,0,liquidity_collapsed,
 2026-12-23,xai_grok,solana,Fn6C1XMJvDtyrhqtG8TH4dRkjgcvRnJK11LqPacBRspM,GrokCity,GrokCity,0,none,
 2026-12-23,trump,solana,GRQPk7sjjBnGeekcecjDozWdSpUsdjUjeP7cayc1pump,Trump Santa Jet,SANTA FORCE,0,liquidity_collapsed,
-2026-12-23,nvidia,solana,Gca1fBQKEyiDHVmSHG8Y7Cav7ZEcK9B338TeywP81kpV,NVIDIA MEME Token,NVIDIA,0,none,
+2026-12-23,nvidia,solana,Gca1fBQKEyiDHVmSHG8Y7Cav7ZEcK9B338TeywP81kpV,NVIDIA MEME Token,NVIDIA,0,liquidity_collapsed,
 2026-12-23,coca_cola,solana,HRn5oQzYwF34Ho83eSnTKo3vyoqkGDzjCro4Gk5duwxb,CocaCola | Offical,Coca-Cola,1,liquidity_collapsed,
 2026-12-23,trump,solana,HZBFkdxrkTMa3WP3jNrVzNWg5RuuRCAhosTzjZYspump,Trump Santa Jet,SANTA FORCE,0,none,
 2026-12-23,trump,solana,nppxMEVzT4a2Y4WDy7E1ux6GLWuciYDfjgKSdeapump,Trump Santa Jet,SANTA FORCE,0,none,
