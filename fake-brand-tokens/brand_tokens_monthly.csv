@@ -35,8 +35,8 @@ month,brand,brand_kind,tokens,claims_official,honeypot,critical_risk,liquidity_c
 2026-12,tesla,company,92,9,0,22,20,2,13,,85,3,0,4
 2026-12,spacex,company,97,1,1,19,20,4,28,,65,17,7,8
 2026-12,xai_grok,company,173,22,0,9,37,7,28,,149,9,6,9
-2026-12,nvidia,company,106,0,0,12,39,4,13,,99,1,6,0
-2026-12,binance_cz,company,95,0,0,32,24,0,19,,15,80,0,0
+2026-12,nvidia,company,110,0,0,12,39,4,13,,103,1,6,0
+2026-12,binance_cz,company,98,0,0,32,24,0,19,,15,83,0,0
 2026-12,apple,company,15,2,0,4,2,0,1,,15,0,0,0
 2026-12,amazon,company,16,0,0,0,2,0,0,,15,1,0,0
 2026-12,google,company,73,52,0,3,38,0,10,,71,2,0,0
