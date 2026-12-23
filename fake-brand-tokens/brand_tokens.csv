@@ -3808,6 +3808,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-23,openai,base,0x7b7dc3584a9be2ef0dd5360218dcef42dd64fb07,OpenAI,OpenAI,0,none,
 2026-12-23,binance_cz,bsc,0x33e4c26e7ebfe07b40aaa68fec9094d047977777,Binance Quantum Sheep,BQS,0,none,
 2026-12-23,binance_cz,bsc,0x39910c31b1b4a9ade424ac65a6bc162f52ab7777,Binance Quantum Cat,BQC,0,none,
+2026-12-23,elon_musk,bsc,0x41c6f8a8c850280614b55839f347c1048e7a9841,Elon Fair🐯,ELON🐯,0,critical_risk,
 2026-12-23,binance_cz,bsc,0x632d3e8239ecb5e3243f11442cb17eee627b7777,Binance Quantum Goat,QGOAT,0,none,
 2026-12-23,trump,bsc,0x9df651b4c6fce5122df953fd9771f396542d7777,Trumpcoin,TRUMPCOIN,0,none,
 2026-12-23,binance_cz,bsc,0xa4197c2d6398cad7bbfee34787eef24147fa7777,Binance Bringer,Bringer,0,none,
