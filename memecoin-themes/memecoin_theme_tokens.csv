@@ -351,6 +351,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-11-17T11:00Z,ethereum,0x4d224452801aced8b2f0aebe155379bb5d594381,ApeCoin,APE,other_animals,
 2026-11-17T11:00Z,ethereum,0x80122c6a83c8202ea365233363d3f4837d13e888,Messier,M87,sports,
 2026-11-17T11:00Z,ethereum,0xda5f9959932d57fd227649208660e55de355337a,Mikan Inu,MIKAN,dogs,
+2026-11-17T11:00Z,ethereum,0xf280b16ef293d8e534e370794ef26bf312694126,Asteroid Shiba,ASTEROID,dogs,
 2026-11-17T11:00Z,solana,3SKEM73VhZAAVXNSgkRJxHDJpzNyctwg2E7kPqGQpump,Solana-Chan,SOLANACHAN,crypto_brands,liquidity_collapsed
 2026-11-17T11:00Z,solana,6xJEa6pMd1oPvn9vWTeEtoG9eaczQb8PREKNeKPfojwT,Nexchain Ai,NEX Ai,ai,critical_risk
 2026-11-17T11:00Z,solana,C5bCsAzbXLg1rB2EqJcNbqnrLF8XXcg1v6JTUZffpump,United States Dollar Cat,USDC,cats,
@@ -818,12 +819,12 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-11-19T13:00Z,bsc,0x2a305a21d5ef6084250ca21948349131c457b4a9,🐸Bear Meta V2,🐸BMV,big_brands,liquidity_collapsed
 2026-11-19T13:00Z,bsc,0x5b0f5c0868f716ad0f65670a5844fdd973ce7777,iShares MSCI Japan ETF,EWJB,countries,
 2026-11-19T13:00Z,bsc,0x7a9bdc5ead04e0df83093952a3caa5be143bfdf9,Agent Stock,ASTK,ai,critical_risk
+2026-11-19T13:00Z,solana,2Rn3Aryyxvi7ES9pcPjQiqBLviNWgPDqwndWVfdMpump,Gino the monkey,Gino,other_animals,liquidity_collapsed
 2026-11-19T13:00Z,solana,3kErZdomWPc9gBKfhLegEzu7Z73jYF9mpS9YYo2epump,Claudecoin,CLAUDE,ai,
 2026-11-19T13:00Z,solana,5BJjzKWptQb1QXzMUsAiP2ojA3GhMpfid24qtJwKpump,IPO Cat,IPO,cats,liquidity_collapsed
 2026-11-19T13:00Z,solana,6Tv1TyaLcJhv2uTByd3ZkuskBTqwrEYDYZSiKMLLpump,Cocainu,Cocainu,dogs,
 2026-11-19T13:00Z,solana,7TCYBqHnm2rce6uePDuTmWMobekn8kAbPD1iCDg7pump,Trump $250 Coin,250,politics,liquidity_collapsed
 2026-11-19T13:00Z,solana,9mSmJLK8sCF363CZrgCR2FsVmAu2pgprmVjcXoYepump,dogongta,DOG,dogs,
-2026-11-19T13:00Z,solana,DD9YaiEC1cyrztQ5aGSbwZZkRGxRm7Mh3Y7b2kfFpump,Wifhat,WIF,dogs,critical_risk
 2026-11-19T13:00Z,solana,G6mzTrYugL6nh3A2y6UwN2DxGQQ9hSdWzY44MAXspump,Claude-Chan,クロード,ai,liquidity_collapsed
 2026-11-19T13:00Z,solana,kwVdSEHPLRUDWGgsn9Eb4PBPfAyLKBHcmh5WTgosq84,Black Cat,BLACK CAT,cats,
 2026-11-19T14:00Z,solana,3bBAb871XgcuNZxs9R3VH5AZQuDUbMaJHKCXzbYMpump,Skynet Inu,SI,dogs,
@@ -2913,7 +2914,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-11-26T21:00Z,solana,HsFD89FV3sHrpkcLN3F9YkzjAGEecdDwGSmq9tQsuZTG,Ape Or Die,APE,other_animals,liquidity_collapsed
 2026-11-26T22:00Z,solana,3RNBDtoKGV5KnjQNiQbsVvZdgPfVMEWxEbfa92depump,Total horse,SURV,other_animals,
 2026-11-26T22:00Z,solana,B4vg9PaGiEamivDhBW85N8vPmGr9JJw5yyzjaaQ4pump,SpaceX Kids,babyX,elon_musk,
-2026-11-26T22:00Z,solana,CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump,Cate Inu,CINU,dogs,
+2026-11-26T22:00Z,solana,CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump,Cate Inu,CINU,dogs,critical_risk
 2026-11-26T22:00Z,solana,FQvmDVXB19sD1gLuZj1JDxFdnHipRWVCKDQchu69pump,beer o clock,cool dog,dogs,
 2026-11-26T22:00Z,solana,HSkTx959Fk4Uhx44CjqMAtzMcBj3Ed6h12M9jVy4pump,just an inu,inu,dogs,
 2026-11-26T22:00Z,solana,MB1VZiQ9K3sGpFCEiQuNE6mcqma7fKBihhSohYeC31t,Encrypted Cat,hCat,cats,
@@ -4911,8 +4912,12 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-04T13:00Z,solana,35SBs6vD9nEFZRRdr7vXRw9RsvSrE1CmnTebRv7dpump,Claude | Official,Claude AI,ai,
 2026-12-04T13:00Z,solana,3vnwia53MMv6hZ7rJ6PnVsvbKszkqFmWT3FfPGu2FNVd,Musk’s No Restock,NORESTOCK,elon_musk,
 2026-12-04T13:00Z,solana,6b5T7eCV9gjkLfFRavjDBXgcJUUh1dRq4Z1npb4KMxrk,Musk’s No Restock,NORESTOCK,elon_musk,
+2026-12-04T13:00Z,solana,8D8LnkyHQpr6JyaGKAQLNdpZDrn4DSSD3hFzeNHBg5cD,The Quantum,MUSK,elon_musk,
+2026-12-04T13:00Z,solana,8ZL9bGWDUV8ggsHJi7WwswSuNzkEtU9DhnLUKLTxbeVk,Elon Reigns Again,Tesla Throne,elon_musk,
 2026-12-04T13:00Z,solana,BDFDYV3H1f4HNYeCk3ix6Ur4y8pF2BQRp91APMNy2wwS,Poisonous Rabbit,毒うさぎ,other_animals,critical_risk
+2026-12-04T13:00Z,solana,CpCy8xNBsmTFn27A2yoaL4U5tqf3bHdcBQgzSUvLpump,The Hero We Need,ELON,elon_musk,
 2026-12-04T13:00Z,solana,DbMdmtVPzRCUPTBTh6YKKxgGxe8hcip3E97f6QDqpump,Pepe Phase Shift,PEPHASE,frogs_pepe,
+2026-12-04T13:00Z,solana,GA1iGwojbhyk65xSEbCYJpv9xjQBNowxMVWDLo79pump,Quantum [AI],Quantum,ai,liquidity_collapsed
 2026-12-04T13:00Z,solana,HdBK8TwVdnTnAdkUv52pQKoQ3hbmfzVfszLV7gUspump,Claude | Official,Claude AI,ai,
 2026-12-04T13:00Z,solana,HheqT61yx1HiVc7P3MpvZjuJFZa9TqnSpWErDqt9L4RR,The Quantum,MUSK,elon_musk,
 2026-12-04T14:00Z,bsc,0x9597cbd05f0c3a15d322f66b7d036d561e5dd76d,Jupiter Meta Data Token,JMDT,big_brands,critical_risk
@@ -4955,7 +4960,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-04T18:00Z,solana,B9MwcQEJEg1HDG5UJ4K81BwDvJe5djXmE5q2SHKipump,red ape,rAPE,other_animals,
 2026-12-04T18:00Z,solana,Db25X9hAsNMfPgrfe6eL3KcaZajtfgPHfPGSyQE6s48H,Practical Quantum Safe Bitcoin,PQSB,crypto_brands,
 2026-12-04T18:00Z,solana,DjngadvixLoFxyj7KXxjyDw3UMTPnGHuAcbwnYPEK6wV,Quantum Cat,QTC,cats,
-2026-12-04T18:00Z,solana,EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU,Anonymous Pepe,Zpepe,frogs_pepe,
+2026-12-04T18:00Z,solana,EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU,Anonymous Pepe,Zpepe,frogs_pepe,critical_risk
 2026-12-04T18:00Z,solana,GWCBSCxpfg7gW8EKxkDpPo3yWoDa3bZxVYThmw9Apump,BITCOIN PRIVACY,BTP,crypto_brands,
 2026-12-04T18:00Z,solana,GX5MF3i2pm1KCYFahikXB9H6fMpQwQ1w8bz22zDhpump,Quantum Inu,QI,dogs,
 2026-12-04T18:00Z,solana,J6ymnXfFr6De5Qx9r8W7vFmD9LrKMJdN587kNabRpump,🐸 Moon Frog,$MFRG,frogs_pepe;get_rich,
@@ -5098,9 +5103,14 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-05T08:00Z,base,0x0000006238e3c7797ae71827da303560bae1b125,Brazilian Real Stablecoin,BRS,countries,
 2026-12-05T08:00Z,bsc,0x228ee08b4de93f657f98150d436d97df9b174444,SpaceXCoin,SpaceXCoin,elon_musk,liquidity_collapsed
 2026-12-05T08:00Z,bsc,0x37bbc92732ab65ec8ef23bc1675360b10c777777,ETH-BSC Ethereum Token,以太坊,crypto_brands,
+2026-12-05T08:00Z,solana,52ZHF6cUJeswfsTpeFWKGNjQtWepaToqACGRGCZMC9aF,brohowtheFUCKDOBITCOINSWORK,bro,crypto_brands,
+2026-12-05T08:00Z,solana,6jbPSbCzmUtCpCy2vFKvm7179kK9P5V8jbPMWzS1CCt,brohowtheFUCKDOBITCOINSWORK,bro,crypto_brands,
+2026-12-05T08:00Z,solana,82g2CHqqczfbgBniE9JiS7CrVmokEq2rGJ8FKZm8L7ex,brohowtheFUCKDOBITCOINSWORK,bro,crypto_brands,
 2026-12-05T08:00Z,solana,8KoziJDoSgQMKYh7U9aMxxwt9zaGgQvnJT3KXWELzkyK,brohowtheFUCKDOBITCOINSWORK,bro,crypto_brands,
 2026-12-05T08:00Z,solana,BEQtw5nt5BrV5KgXA1ZgryFPEv1cTKGJhQwdgRrhpump,Wounded Bitcoin,Woundcoin,crypto_brands,
+2026-12-05T08:00Z,solana,D3hU7JLvnkr2hGitp72KiR7Wh8fVjzPyUrNApSn9QKvf,brohowtheFUCKDOBITCOINSWORK,bro,crypto_brands,
 2026-12-05T08:00Z,solana,D8YbkA5jRbbRfAxMa2PUaCHKWoQugZ8yNqAbrGtbpump,bottomcoin,BTC,crypto_brands,
+2026-12-05T08:00Z,solana,D9QYM3FqVt1tygtXwvCc7YLEcpXsuyxMAUoccHEipump,Bitcoin vs Singularity,BvS,crypto_brands,
 2026-12-05T08:00Z,solana,ErrjgdbBCUtGDG6TyMs9ooYNhFaauRpoANJBja6JU3s9,brohowtheFUCKDOBITCOINSWORK,bro,crypto_brands,
 2026-12-05T08:00Z,solana,FhwaTWNvzfVvkCNVcJVMcUBM2EyuHyDiCwaPPm2rNsAH,brohowtheFUCKDOBITCOINSWORK,bro,crypto_brands,
 2026-12-05T08:00Z,solana,tDoL4MSLHcUP9DenSt9jx9HMoHkbdYKvZTQWtAaLfq2,brohowtheFUCKDOBITCOINSWORK,bro,crypto_brands,liquidity_collapsed
@@ -5457,7 +5467,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-07T02:00Z,solana,CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump,Bitcoiner,BITCOINER,crypto_brands,
 2026-12-07T02:00Z,solana,CbNh2AC3e18DR33rbBVZwX669GPjA5fpTjYodQRX1T8w,Barking Puppy,BP,dogs,
 2026-12-07T02:00Z,solana,CcYH8AqQd4RC17MPxpiajCt8BTxjFKpH4iEDm9ZZtFGD,Bitcoiner,BITCOINER,crypto_brands,liquidity_collapsed
-2026-12-07T02:00Z,solana,CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH,Bitcoiner,BITCOINER,crypto_brands,
+2026-12-07T02:00Z,solana,CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH,Bitcoiner,BITCOINER,crypto_brands,critical_risk
 2026-12-07T02:00Z,solana,DDRMdKBuZtzcTYHbtVv9xrmwqsLEKzK3BFEKJPhJrA67,Bitcoiner,BITCOINER,crypto_brands,
 2026-12-07T02:00Z,solana,Dxbv4Ly3NYS8dBNov7rVWHq76GNtrwAr1psrLHbNETCH,Anime Bitcoin,ABTC,crypto_brands,
 2026-12-07T02:00Z,solana,EsL5Pr3ESL9jZztTWXbwjFpzizttwCWDiia6huTjpump,Baby Hippo,LULU,other_animals,
@@ -5615,10 +5625,13 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-07T17:00Z,solana,64JcAWsgYLhp9cnZjVM5kXjJD2gXPTymttKgmNGourp,Santa Hat,SANTAHAT,christmas,critical_risk
 2026-12-07T17:00Z,solana,6S3eH3dMHHspgWDiPZ4wwcWS3dfqYzcEsUbjugUMpump,Musk vs. Musk,MUSKVS,elon_musk,
 2026-12-07T17:00Z,solana,8Ln5K996rBLNrFcMN43Sg2bq3KM2tEVvr99CR9ug6g9k,Barking Puppy,BP,dogs,
+2026-12-07T17:00Z,solana,8jP16T3DrVfLKEm6EcA6CEF1mDSWsvADDuupL69Qnyoa,Merry Grinchmas,GRINCH,christmas,
 2026-12-07T17:00Z,solana,8jaq5zdFmKRWa649M3HwJpM4h1QqH4SVYZjkU63Rpump,Grok Nakamoto,Nakamoto,elon_musk,liquidity_collapsed
+2026-12-07T17:00Z,solana,9C2mj6NKG191MUpUovPQXWErZ6mVZEteNsSpzcmJpump,BillieTopCoin,BTC,crypto_brands,liquidity_collapsed
 2026-12-07T17:00Z,solana,AK5NouyD1geS6jMgpSJYidsxnL2CmNL1wbmS2bF7K48s,PumpFrog,PumpFrog,frogs_pepe,
 2026-12-07T17:00Z,solana,BN6FfkLzpTzaHSLnpiqz6oxShJeV3n7FNzuh5QGXpump,Practical Quantum Safe Bitcoin,PQSB,crypto_brands,
 2026-12-07T17:00Z,solana,BXkNWNkGgAMVaiHgypQne9VykpM9GKgSSFs39futpump,MOOn,MOON,get_rich,
+2026-12-07T17:00Z,solana,DYxkEXXXSLXgeRjKLUXc3ww8nbTPYfPgpsTx4XAJpump,Muse Inu,MI,dogs,
 2026-12-07T17:00Z,solana,GnjrH727oWd4LBqJTFLiMkHbQNn83KFzHH7BafTNpump,Solana is dead,DS,crypto_brands,
 2026-12-07T17:00Z,solana,H3KH1SE4s3ZKfq6cWe7tHKzpQA3o5EomtBcJU2X7R2gL,Private Quantum Cat,PQC,cats,critical_risk
 2026-12-07T17:00Z,solana,H63g1uYb9xVoaQPjD2fnxzyncYd6oYnvShaqhxboC999,Bitcoiner,BITCOINER,crypto_brands,
@@ -5983,16 +5996,20 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-09T01:00Z,ethereum,0x2c340993eefc7d95ca1d78ea77b4299bf96fe14b,Vitalik Pepe,VEPE,frogs_pepe,
 2026-12-09T01:00Z,ethereum,0x6a2dd05b5eff6d59ffdc72bb2ca64cd61d360f1f,pepelik,PEPELIK,frogs_pepe,
 2026-12-09T01:00Z,ethereum,0xdd9b6747ade875d64abe41df59f2234d84667549,pepelik,PEPELIK,frogs_pepe,liquidity_collapsed
+2026-12-09T01:00Z,solana,26KPng51iVtJGTLGL5KhHQLJhF5XvgeuVs2GujRWpump,Neuralink Kinova,KINOVA,ai,
 2026-12-09T01:00Z,solana,2qyjdYkdYXKpYB4QbLD2i9MUNxctBk1xHmX1mjzqPLpQ,The Bitcoin Cult,₿,crypto_brands,liquidity_collapsed
 2026-12-09T01:00Z,solana,3X6eJhrqSUSnfbmuNoaQtd7k2YhHDxeCRHEkAoUQ8she,Party of America,POA,countries,liquidity_collapsed
 2026-12-09T01:00Z,solana,4xqucoPfrTnU889VqYau1s5iCnNee1hfwJKiYgdDpump,AMERICA PARTY,AMERICA,countries,
 2026-12-09T01:00Z,solana,6T4APpNuJvwCP1BzC73bcm1ebPZqPFFUN7R78odyzQoj,Party of America,AMERICA,countries,
 2026-12-09T01:00Z,solana,78SRckk2kwh7D9zENUzYytk9zkHy16nde7bocNRXZDzG,AI Agent Army,AGENT,ai,
 2026-12-09T01:00Z,solana,7mpx3SGhvj3SpJzjM7dE3TkY6YT9JRzYYhC5L4THpump,Bitcoin Maxi,MAXI,crypto_brands,liquidity_collapsed
+2026-12-09T01:00Z,solana,86dhEnSLEwgp7h6rT4Ygj7rcvGwD9nQ119QPAwPDUoE7,The Bitcoin Cult,₿,crypto_brands,
 2026-12-09T01:00Z,solana,8AUBUjdKbQ53h4nj67Hd4a2gYcDsDVBSnAPsa7Q6PDT8,AI Agent Army,AGENT,ai,
 2026-12-09T01:00Z,solana,9EBnYGah8mFvuYRaFp7KnPv2yHGdscwk1D6z4b5Fpump,Nano Cat,NANO,cats,
+2026-12-09T01:00Z,solana,AfwCvMD34w2ZoLEir5ekbryGPvmqt4BKFJrhRzRkpump,The American Party,AMERICA,countries,
 2026-12-09T01:00Z,solana,Ccmxyk5WMEPdwUBUgYBRCHDazoLrqp9W1Gjd993qaN8R,Barking Puppy,BP,dogs,
 2026-12-09T01:00Z,solana,D7QVV6hX38Jje1GPXoJoivDBtXEPwmiSdHhYeCK5pump,Whopper Cat,WCAT,cats,liquidity_collapsed
+2026-12-09T01:00Z,solana,DXaznkAyuSQX5pTYuUGpi14zicKBPujF5eYdZj5umC8U,Barking Puppy,BP,dogs,
 2026-12-09T01:00Z,solana,FUCmK486DsS5gpesc9gBWDWnBUy5FEpSYiC2UADgpump,Puppycoin,PUPPY,dogs,liquidity_collapsed
 2026-12-09T01:00Z,solana,FoNw7w4GP5o4ANpN794tM79o7662xHWRLem9MZ4xg55n,America Party,AMEP,countries,
 2026-12-09T01:00Z,solana,HWNnWLv4KcpRuV57WHUyNSGyTVPHyp7kewCPVEY29mRs,Anime Bitcoin,ABTC,crypto_brands,
@@ -6167,6 +6184,8 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-09T17:00Z,solana,3xUG9ZzvYLeE9QAxs7tvmEnyCKG8CFh2fQNEuFgEpump,dogcoin,DOG,dogs,
 2026-12-09T17:00Z,solana,4wHiiaYaPYuiobiwu9n72HekhSLhvpQG4P1geATm6ipG,Barking Puppy,BP,dogs,
 2026-12-09T17:00Z,solana,5ZFjRswH5cDG8ZbGRqUq8vJyKcz2tC4nV8Jr4d2qysss,GoogleInu,$GI,dogs;big_brands,
+2026-12-09T17:00Z,solana,69sSHnxoPVqadT5mnhoKesH3MhEPsz13PgQkktaemoon,Gem,GEM,get_rich,
+2026-12-09T17:00Z,solana,7rt9tmDGELKFonJe2Q3HeC3MZ5xuix2V67KRj6e68ELZ,Quantum Cat,QC,cats,
 2026-12-09T17:00Z,solana,8VYWv4je4PqcQuCWaTJFL5G7E8FsuMCBXNn3Cnnopump,Buffer Dog,BUFDOG,dogs,
 2026-12-09T17:00Z,solana,8bCmQxnzQ5XF6RiFFEXLsoA3Wrtiry1VLp22PSTFjc2N,Dog.exe,Dog.exe,dogs,
 2026-12-09T17:00Z,solana,AB9uarWfMF2RvfGbYPVRmva7rT1BqdqRRe8wpZzwpump,SpaceX,SpaceX,elon_musk,no_market
@@ -6176,7 +6195,9 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-09T17:00Z,solana,FMfbkRm4Zw55bLTuxmdjeamhcBGJUpY5u4YnwCfh7LLR,Dog.exe,Dog.exe,dogs,liquidity_collapsed
 2026-12-09T17:00Z,solana,FtLCdAsLuBbKbWuYChjqDCr9L8p3GECQB2sJZsGzpump,Repost Inu,RINU,dogs,
 2026-12-09T17:00Z,solana,Fu5jFNsXxA3QHBrsLELJ3tJ1YzZdtR7SdDqieRp7Dkvb,Barking Puppy,BP,dogs,
+2026-12-09T17:00Z,solana,Fz8amdNLgy9sg8QEuY2hFRUk7gbcYZtkKaiWQ5Appump,Bitcoin Cat,BITCAT,cats;crypto_brands,
 2026-12-09T17:00Z,solana,G4JWMQYkthm8SHebva8VpBDd8vVduoV1SCeGMwEiCczg,Gemini Mini,Mini,ai,
+2026-12-09T17:00Z,solana,GZQB1AvEPTKcSdL4A6xgeKyUeSkS2bZmRbA5ui9sWM7m,Cat Trust,CATTRUST,cats,critical_risk
 2026-12-09T17:00Z,solana,GzwziWqshjUokeGQ9GnhNmJ7Y5k1LSvh9sWTMyeJ32mf,Dog.exe,Dog.exe,dogs,
 2026-12-09T18:00Z,base,0xef0dafb687ec29d0b58c6d239289768b54c72201,Agency Inu,AI,ai;dogs,
 2026-12-09T18:00Z,bsc,0xff0fbd84381c97deee0aae1ddd17ce27317f7777,iShares MSCI Japan ETF,EWJB,countries,
@@ -6573,6 +6594,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-11T09:00Z,solana,4h9BcfHfj4ef1n8wukvWfmJZYx5T8z2xDPeJcqQkSEnd,Claude | Official,Claude AI,ai,critical_risk
 2026-12-11T09:00Z,solana,EfzZAKX81Fso3BRN2LzJJTLstQvxCf9bSnDdssVMWXe,OpenAI | Official Team,Open AI,ai,
 2026-12-11T09:00Z,solana,FoioRByMuc4AF9AeLt32ypdoMdT76FmbR6ekCsQmNV9k,MOONCAT,MOONCAT,get_rich,critical_risk
+2026-12-11T10:00Z,solana,2rYYxKmRQUo9J9d2eDcGKQBAnf2rbog5qSzDbDQrsFMc,The Bull Cat,BULLCA𝖳,cats,critical_risk
 2026-12-11T11:00Z,base,0x0a04350192448360658141c12651d35ba5f32b07,OpenAI,OpenAI,ai,
 2026-12-11T11:00Z,bsc,0x2b7b65d006e6ec47ff688c36afaa8045a2547777,DOGE人生,DOGE人生,dogs,
 2026-12-11T11:00Z,solana,14f144sRpQB7mCGke2WFAUZujY636mwbnDTUZXVYpump,PTO Cat,PTOCAT,cats,
@@ -6806,7 +6828,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-12T06:00Z,solana,7JpgrkG2S3ZcxcP7ABTcPwhdHYZMxjSVeyuKpLMWpump,Infinite BTC Glitch,BTCGLITCH,crypto_brands,
 2026-12-12T06:00Z,solana,7aCouTbxUGJExSAebfgyLJWwwMaWvPHPR1bZBTDTQBTC,Quantum Purple Bitcoin,QPBTC,crypto_brands,
 2026-12-12T06:00Z,solana,8TkvZ7R4fM1XRGJD24NA84vGtpXoNBvyER1xcaBKpump,The Bitcoin Bull,ADAM,crypto_brands,
-2026-12-12T06:00Z,solana,97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH,The Bitcoin Bull,ADAM,crypto_brands,
+2026-12-12T06:00Z,solana,97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH,The Bitcoin Bull,ADAM,crypto_brands,critical_risk
 2026-12-12T06:00Z,solana,9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump,The Savior of Bitcoin,CLAVICULAR,crypto_brands,critical_risk
 2026-12-12T06:00Z,solana,DsvfaKhc7rJ24YibQWDJpffPbWxCzNSvpdvRvXaB7R78,Volume Cat,VCAT,cats,critical_risk
 2026-12-12T06:00Z,solana,HK4MxbR3EU3MkK7C3PJ2YjN3xi2uPhu585ed3QQQETCH,Genesis Cat,GENESISCAT,cats,
@@ -7001,10 +7023,14 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-13T03:00Z,solana,Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump,Cat Take Over,CTO,cats,
 2026-12-13T03:00Z,solana,J1QB13UF6ZFxFVsKD5AksyDtzCx5KuDJPpm6V1AWpump,Quantum Doge,QOGE,dogs,
 2026-12-13T04:00Z,bsc,0x9bafb44d7cc9394465a96ef0637f6cbce8e47777,Binance AI,BIBI,ai;crypto_brands,
+2026-12-13T04:00Z,solana,2mYyqNas1hGsJ4kFo6zHVkWdnxHzXZbFB855v9A9pump,Volume Inu,Vinu,dogs,
 2026-12-13T04:00Z,solana,2vV8RHzudprYR7mwoFz6i3HFAsq2bYuWgnM8WDXHkxkk,Bitcoin,BTC,crypto_brands,
 2026-12-13T04:00Z,solana,5d1fHASd3k9Q5g6gmkf1sNNUaFABpyrtnCKj2xpspump,Bitcoin Pepe,BITPE,frogs_pepe;crypto_brands,
+2026-12-13T04:00Z,solana,6TJHjfDsVAEk69fdbW4ehUNEAvTqdvUDHfncVLSdpump,Bitcoin Pepe,BITPE,frogs_pepe;crypto_brands,
+2026-12-13T04:00Z,solana,CxbEELaVPH5A4FqgbrFzpRuzjXEoKLrze17DAaCNpump,Bitcoin Pepe,BITPE,frogs_pepe;crypto_brands,
 2026-12-13T04:00Z,solana,Dbdr3D9cd9ffSpmNzU2JmqoibfBhwnsbbawxdLM4pump,GPT-6.3 Astra,GPT6.3,ai,liquidity_collapsed
 2026-12-13T04:00Z,solana,E3cM7whTu8rW7P6n69Gvr6st2bvZuSo14FKSt4nLwem2,Claude | Official,Claude AI,ai,
+2026-12-13T04:00Z,solana,EdzNDv1t6HUqafMHbaBY9y3Z6bYm96CMiPV4pR6bkxjg,The Rich,RICH,get_rich,
 2026-12-13T04:00Z,solana,ExFCewAeTp6VFAiH1cY2MLw5jaCBW2h3K77zdsSLpump,Santa's Sack,SACK,christmas,
 2026-12-13T04:00Z,solana,FMz8BHMa5MFQ3DRTpj8zsRC2EDP8koVAiQbkuAdvu2cx,brohowtheFUCKDOBITCOINSWORK,BRO,crypto_brands,
 2026-12-13T04:00Z,solana,FeMv1o2wMJeq5FG9NwHJf8m4wT6d9MZ3h9UM9bufqsR8,BitCoin,BC,crypto_brands,
@@ -7188,11 +7214,13 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-14T03:00Z,solana,34Ma8P2tGg43H28WsaCfV9S8L3p5q4KSAh5roL3RTsFX,Kittehcoin,MEOW,cats,liquidity_collapsed
 2026-12-14T03:00Z,solana,3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump,Adélie Penguin,ADELIE,other_animals,no_market
 2026-12-14T03:00Z,solana,6ZLsotxHW68ETfv6ZYjUNcTHBkDHYmvbJZZcUqgZpump,The Darwinian Lion,LION,other_animals,
+2026-12-14T03:00Z,solana,74XuYFimwkCroCyAq71Px9bLFZmQ7o4XyHGkMFJLfX75,Anonymous Dog,BDOG,dogs,
 2026-12-14T03:00Z,solana,77fxab9n6HELvodZFpHoBzXGjAmKE3A6j1LkJzzvpump,bee tea sea,BTC,crypto_brands,
 2026-12-14T03:00Z,solana,7TRwQy5ezwhWWUCn7vL3wXLhfaCDdNn8dwc2xrpuLPuX,BTC-Chan,BTCCHAN,crypto_brands,liquidity_collapsed
 2026-12-14T03:00Z,solana,8xm19vfQ4xvSTqbd78YEcDnNY3kpj2CmGMybF2hq7bzs,Grok | Official Team,Grok,elon_musk,
 2026-12-14T03:00Z,solana,AM4ScydHiwvKPph2ABPxwdbMJ3vnUk6BavNAAeSDGucz,Grok | Official Team,Grok,elon_musk,liquidity_collapsed
 2026-12-14T03:00Z,solana,APPnC8VGAYNhtRHRmfovC49aR49S3bAbNx8eUzExypYq,zk256 AI Agent,zk256,ai,
+2026-12-14T03:00Z,solana,AVoKy5b6B4TbrjZbPdDd8SNT8mHvuGnDeqVU6ytchhvi,Anonymous Dog,BDOG,dogs,
 2026-12-14T03:00Z,solana,CT7YEfuKJUei64crqgyVyy7HqGvuwkF4EuAejFBTpump,Safe Inu,SI,dogs,
 2026-12-14T03:00Z,solana,CbncPsiUoPeu8GRECKe5eipGnkLAyBkLnmhnGZdqeGoE,Anonymous Pepe,BPEPE,frogs_pepe,
 2026-12-14T03:00Z,solana,CjPvDfeuwbmRFNLK8MHUMs4oE5inZFx8C8uK7FtVpump,MAGNIFICENT INU,MI,dogs,
@@ -7201,6 +7229,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-14T03:00Z,solana,EEQAhGoDQXwFt7ooM8pBbGaimVSmH3DmZHTxSK8X3PrQ,BTC-Chan,CHAN,crypto_brands,liquidity_collapsed
 2026-12-14T03:00Z,solana,Gv5pv7yFkdeVoqnKUQn5qsh3zuSoLbcAL5ikqQ9XHmN,ANIME BITCOIN,ANIME,crypto_brands,liquidity_collapsed
 2026-12-14T03:00Z,solana,H2Ev9tgVgnPWTLndcoB1XTRoDGEDEK1HFU9qZAym7vKg,zk256 AI Agent,zk256,ai,
+2026-12-14T03:00Z,solana,neZ7Fv21HgpooY98wqFGCdDoK9C23ca9a89gthppump,NFL Legends,NFL,sports,
 2026-12-14T04:00Z,solana,8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump,Bitcoin Cat,BCAT,cats;crypto_brands,
 2026-12-14T04:00Z,solana,99zdPc6Erpcmynt5PWryZiZ5zhkkSULYfKRY2ewTpump,Quantum Doge,QOGE,dogs,
 2026-12-14T04:00Z,solana,B7FNt1a4VRZL2kCsL9F8K4qeRKkBBtjJVru4XCcbETCH,Bitcoin Bob,BOB,crypto_brands,
@@ -7288,7 +7317,6 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-14T14:00Z,solana,H44QVLABu1xJjfXMUvzTR5xCKwTwxERGjk1165Jfpump,A Rabbit,AR,other_animals,
 2026-12-14T14:00Z,solana,HB62NZ7DSTFZ8ZDD8r8Q1zwjZResZSD3ZKTHqP6ppump,AI Messiah,MESSIAH,ai;sports,
 2026-12-14T14:00Z,solana,nADvtp2Z5Yt9ArRzxAEQhxnNtXLeeJPGF9wuGSqpump,American Bitcoin Reserve,ABR,crypto_brands;countries,no_market
-2026-12-14T15:00Z,bsc,0x82e439f721f629cbf1bc439964207fd2863a1e93,Amazon Coin,$AMZN,big_brands,no_market
 2026-12-14T15:00Z,solana,7bgbrrWufnVhng6odwrBqq2bmopCF1JjQcDTBqfWpump,SUPER VISION,Tesla Vision,elon_musk,critical_risk
 2026-12-14T15:00Z,solana,Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH,ANONYMOUS DOG,BDOG,dogs,critical_risk
 2026-12-14T15:00Z,solana,G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH,ANONYMOUS DOG,BDOG,dogs,critical_risk
@@ -7365,7 +7393,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-14T20:00Z,solana,F2HWaNnM8AkXW5CFQPXoy2tPtLxAofxBZrsxr7Mapump,SANTABIT,SANTABIT,christmas,
 2026-12-14T20:00Z,solana,FC1o25KV5FLSqqacBSex5EJ59wFbcfstwkEDdbRhpump,Punch the monkey,PUNCH,other_animals,
 2026-12-14T20:00Z,solana,FVD8T3py8USVN79ezZMtHREWupo6njcNrXZ4mSSnfZZy,Penguin Quantum Coin,PQC,other_animals,
-2026-12-14T20:00Z,solana,GExNEg3KSdTuAQJiKmSiA3ZUzwhsgBcV6ae57VFadg5P,Doxxed Cat,DCAT,cats,
+2026-12-14T20:00Z,solana,GExNEg3KSdTuAQJiKmSiA3ZUzwhsgBcV6ae57VFadg5P,Doxxed Inu,DINU,dogs,
 2026-12-14T20:00Z,solana,JByLy3KWDBD359GzjJLRBHCm9MsNNUoo3a4tguFyP7or,Claude | Official,Claude AI,ai,liquidity_collapsed
 2026-12-14T20:00Z,solana,KnttVUHxCRdoWZUByCTXgawmqcQEauj9NjmTorhpump,American Bitcoin Reserve,ABR,crypto_brands;countries,liquidity_collapsed
 2026-12-14T21:00Z,base,0x0bc423a442d676cb48f5df6b3ca8c36f0accc20e,Grindr Cat,GRNDCAT,cats,
@@ -7382,8 +7410,11 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-14T22:00Z,solana,2yrThuVeKMVod6V6Ddha2wFexDCVvPSjLva3iBMSBvAe,Claude | Official,Claude AI,ai,liquidity_collapsed
 2026-12-14T22:00Z,solana,4JMkFaH2UVeTWLNGrht7qU9tVunrjEa7KTzwWNQWpump,SonicBaldWIFBuildInuAIQuantumDog,SOLANA,crypto_brands,
 2026-12-14T22:00Z,solana,5WitwiGoMe1EvTnmhHv4fnzyos7DBtAKaFAbdckDpump,MoonChacha,MCH,get_rich,
+2026-12-14T22:00Z,solana,6VtvFaB1KUqhW2hYACqKfgvPiU5BhVbB172Lh2dwpump,Hold Hold Christmas,HOMC,christmas,
+2026-12-14T22:00Z,solana,9NXFGtiKi8gDfX8CUfcKLHeVNsyNKeEJoeM9Jav4YBhZ,Claude | Official,Claude AI,ai,
 2026-12-14T22:00Z,solana,ESTyLKJZfff2a1xFomdUKkMCsdsKHvBFDjAPqnQqpump,AI Compute War,COMPUTE WAR,ai,critical_risk
 2026-12-14T22:00Z,solana,FFkxkr2XLve2MS6U1ERXfKYpacABv3MTorrVeWEBjDGa,Doxxed Cat,DCAT,cats,
+2026-12-14T22:00Z,solana,JDQNpYVN583XcPsie3mk2912pByydYXjz7YzWkrBpump,Doxxed Cat,DCAT,cats,
 2026-12-14T22:00Z,solana,KYfF2uKEdamWQseoF7FnSq6u2gG2fLtdsVUnLDJpump,Sleepy Trump,SLPT,politics,
 2026-12-15T00:00Z,base,0x2219fc7e804a1fc4b71e3da2e1bbaf52f07c42d5,World Bitcoin Reserve,WBR,crypto_brands,liquidity_collapsed
 2026-12-15T00:00Z,base,0x2719f21bfff7c2838ce86cf2bfe6f88f46aea324,United States Bitcoin Reserve (USBR),USRB,crypto_brands,liquidity_collapsed
@@ -7663,7 +7694,6 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-16T09:00Z,base,0xb20000000000000000000091693586c163588126,CLANK INU,CLANK,dogs,
 2026-12-16T09:00Z,solana,14k7uEYeyqifW25YRPtNSsnWTQ6wEwkTmEtmVfjG3iKA,Tesla Super Intelligence,TESLA SI,elon_musk,liquidity_collapsed
 2026-12-16T09:00Z,solana,2tZWNZvHNvUFPh9L3j4uiTAKjHKHMM5FPeRaciR2Wxxm,Pepe's Library,LIBRARY,frogs_pepe,
-2026-12-16T09:00Z,solana,4WLYEq6kiT1p6iMnxVQ2ykgHG6kv9tn2VTZbguVGx1pB,Calla Cat,CCAT,cats,
 2026-12-16T09:00Z,solana,4uTE8WRWq5r8LMxCAV6r8RfDEfpHVRwYy9DeXvvZRc8q,Tesla Super Intelligence,TESLA SI,elon_musk,
 2026-12-16T09:00Z,solana,BRQCpSmifPjsvh2UVBT4WSbbzsjH6RBvN5f5dp7fahwC,Pepe's Library,LIBRARY,frogs_pepe,
 2026-12-16T09:00Z,solana,HBowv1VbhZ3BxdAkWbBJXP729qE93eV8cjP7ag2dT999,Pepe's Library,LIBRARY,frogs_pepe,
@@ -7686,7 +7716,6 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-16T14:00Z,bsc,0x69da83d4043252aee78c9c5f257ec44536471933,PEPEAI,PEPEAI,frogs_pepe,critical_risk
 2026-12-16T14:00Z,ethereum,0x104516f9c356728bb3384e4b119ca28c6e70ae32,Vitalik's New Dog,Sharik,dogs,critical_risk
 2026-12-16T15:00Z,base,0x08c47762e9209f922381c5af02cea51ecea8cccc,Based Santa,BASEDSANTA,christmas,
-2026-12-16T15:00Z,base,0x9b2aa19839c38c442eda11e58b31088f6f2fb5a9,CLANK INU,CLANK,dogs,
 2026-12-16T15:00Z,base,0xb20000000000000000000016c5d3a97d9a61b728,Based Santa,BASEDSANTA,christmas,
 2026-12-16T15:00Z,solana,3qsQ2MQzGs8tFVPEvWAJDrAwRvCovx3kgVAXaGikpump,$GTA6 Coin Solana,GTA6 Coin,crypto_brands,critical_risk
 2026-12-16T15:00Z,solana,5u9QXJCw7CFmNaS8njnEkuXZsUZrpuLQ7dgAdux6yEDp,Anonymous Pepe,zPepe,frogs_pepe,
@@ -7698,7 +7727,6 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-16T15:00Z,solana,Bw2jPEpGeVssWmpSk6zUck88dLZRXPzy6cRfBBmepump,Post Quantum Cat,PQC,cats,liquidity_collapsed
 2026-12-16T15:00Z,solana,CDaDYKJE3F9PDqV9waj4CyW3zWmR8Gt2TFKuuGsJpump,Quantum Cat,PQC,cats,
 2026-12-16T15:00Z,solana,F6CCxS5BovSj3SjX4uC8e3hvf9KnnstUJTPwft49pump,Anonymous Pepe,zPepe,frogs_pepe,
-2026-12-16T15:00Z,solana,FYT5Ts9TCXPqySbHA2d1s3TjaWSnm3AEDZ8qkfxkaMBs,Bitcoin Dog,BDOG,dogs;crypto_brands,
 2026-12-16T15:00Z,solana,HzVubdwYTw8LFgdrMJ3sV8gn9uSucNe8HQ6jcRJ7A5PJ,A Merry Christmas,AMC,christmas,
 2026-12-16T16:00Z,base,0x07711116922a95721e905aaad3ad3672585e1d8e,Woof Agent,WOOF,ai,
 2026-12-16T16:00Z,base,0x414b5744bc54ed8b4b8b7bd6a790771aea2a1201,Agency Inu,AI,ai;dogs,
@@ -7823,7 +7851,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-16T22:00Z,solana,96djc6itgL9aATMvrhmrPdh4VHSjvnmaT7XHNgiN9Zpt,Blanda Cat,BCAT,cats,
 2026-12-16T22:00Z,solana,9vFVeiQzMcsj8iANQ8ybUjrVRGQbiwMDDrT27rJLuoea,Artificial Goodbo,AGI,ai,
 2026-12-16T22:00Z,solana,AnxEPgT9dArW6FFpzZypwDLBJnubX4GPFhBgYef4PJ6E,Shielded Cat,🛡️,cats,
-2026-12-16T22:00Z,solana,FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump,Brok on Bitcoin,BROKBTC,crypto_brands,
+2026-12-16T22:00Z,solana,FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump,Brok on Bitcoin,BROKBTC,crypto_brands,no_market
 2026-12-16T22:00Z,solana,LUdqUhZuhFdpE5Emdt9wjaLSwT4bZ587L7BgGwZpump,Elon C,ElonMusk,elon_musk,
 2026-12-16T23:00Z,ethereum,0xa894b2823e1e666407e6f96f8916a72a2e9adb92,Circle Wrapped Bitcoin,cirBTC,crypto_brands,liquidity_collapsed
 2026-12-16T23:00Z,solana,7E9iC1MNYcPE1s25B95f9DWDUd7wY6A2CZ89ZBD9pump,50% DOWN IN 49 DAYS.,Nvidia Crash,big_brands,critical_risk
@@ -7888,7 +7916,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-17T05:00Z,solana,BprermUkhTvrngK2KmeUqwEWphDUhNJhn7SDGRMDALGW,Tesla Super Intelligence,TESLA SI,elon_musk,liquidity_collapsed
 2026-12-17T05:00Z,solana,Ccsz5FHir9HLMUReqF9aHybvm6QZSU9X6e4AuqLSpump,A Horse Everyday,Horse,other_animals,
 2026-12-17T05:00Z,solana,EEvDX5mfHjFmooxdBMqRcPsRfMC1WnDZFmXQYCWnWhL5,PuPPy,PuPPy,dogs,
-2026-12-17T05:00Z,solana,EYEtN5XiTr65cEevKDCDciJY3Fi6PikeoKgrkTfLeBhg,Skynet Inu,SI,dogs,
+2026-12-17T05:00Z,solana,EYEtN5XiTr65cEevKDCDciJY3Fi6PikeoKgrkTfLeBhg,Skynet Inu,SI,dogs,critical_risk
 2026-12-17T05:00Z,solana,F6fzzFAub9RHbdMtg1FTdKGGZDPkzf2mLojfsHpnfY4r,NVIDIA MEME Token,NVIDIA,big_brands,liquidity_collapsed
 2026-12-17T05:00Z,solana,FyoEgheuhPQCKcKqvsopgJSWtVTSuW8qVpkHM1qFnEcW,Grok | Official Team,X-Grok,elon_musk,liquidity_collapsed
 2026-12-17T05:00Z,solana,G69GteEqHy7hRqcSS2PXHLesiCtf467BXQBFwNT4pump,Fishtral,Fishtral,other_animals,
@@ -8277,7 +8305,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-18T12:00Z,solana,9RgPeT76cQek7UBDxfigcPfzWA37Srv72nyX4DuJjFsA,QUANTUM SAFE BITCOIN,QBTC,crypto_brands,critical_risk
 2026-12-18T12:00Z,solana,A3NzfK17UQUVB7ozimeUo1sFDGcpvwe9buz4SQMGQGWo,Roaring Kitty,Donut,cats,
 2026-12-18T12:00Z,solana,AB5KKjmEsLmCAJzLa2RqJgaodsoR31b7M63dVyHopump,GRINCH 2,GRINCH,christmas,
-2026-12-18T12:00Z,solana,DcobMYV2Ey7DF9HsgYSK2FzzxWACjy8BQ7P3wSgU5ZYu,Skynet Cat,SCAT,cats,
+2026-12-18T12:00Z,solana,DcobMYV2Ey7DF9HsgYSK2FzzxWACjy8BQ7P3wSgU5ZYu,Skynet Cat,SCAT,cats,critical_risk
 2026-12-18T12:00Z,solana,E4JcosJpW1Zg1a3gN8ABcCcP8wfRdw8tNeHLLZZpSAwc,Roaring Kitty,Donut,cats,
 2026-12-18T13:00Z,base,0x178f3ef8ad68479741e41a8068b3910d6cf8d2f5,WOOF AGENT,WOOFAGENT,ai,
 2026-12-18T13:00Z,base,0xb2000000000000000000000b0ed1fdbdb66a3e01,CLANK INU,CLANK,dogs,
@@ -8312,6 +8340,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-18T17:00Z,ethereum,0xc1123b0b341ce4ff00e0768e0c5b65b8b221598f,Cult of Pepe,CULT,frogs_pepe,honeypot
 2026-12-18T17:00Z,ethereum,0xfa6c0088f99b8a5394363b1f9f9a7c0cb337f9d8,Floki Santa,FLOKIMAS,christmas,critical_risk
 2026-12-18T17:00Z,solana,2uFuAH4YPGu2E6g3mo323SbMhzEpXjorixvp2a8fc7XL,NVIDIA MEME Token,NVIDIA,big_brands,
+2026-12-18T17:00Z,solana,48cyCKhnq26Z9r8sQ9aQgN7wcEKJiqg3fbrfe3VPpump,SpaceX Shares,SPACEXSHARES,elon_musk,liquidity_collapsed
 2026-12-18T17:00Z,solana,4BG5ayBrVxTepibbm7rpziFneFHopDLzXzytckbjpump,santamis,SANTAMIS,christmas,
 2026-12-18T17:00Z,solana,6WS2aVTQLt7LHieQGByFFyuhuV4nNdeUJn9yiHKJVBif,Bitcoin Catboy,BTCAT,crypto_brands,
 2026-12-18T17:00Z,solana,717y4rdAXVebMNQwJfmFZ96mK4WXYfewGeiYwvVkpump,Christmas  Grok 4.8,GROK4.8,christmas;elon_musk,
@@ -8785,7 +8814,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-20T14:00Z,solana,HTEr8jEKnAemyY1FzuxCSENDYdeLKbxDcCDcaBjEbT9Z,ANIME BITCOIN,ANIME,crypto_brands,
 2026-12-20T14:00Z,solana,NNMvUcUdfohDT9d8cnauRwB8BLnyUL6wv82FyLoYzdk,Google | Official Team,Gemini,ai;big_brands,liquidity_collapsed
 2026-12-20T14:00Z,solana,kSGHXhBaGrgwfaBh1tUPjZqZ6nn5FeoP1JWmspWpump,Hay-Powered Agent,HAYGENT,ai,
-2026-12-20T15:00Z,base,0x0ab21f9c0141647fda3224da0d24e1eca5b5d4a7,ACR,American Crypto Reserv e,countries,
+2026-12-20T15:00Z,base,0x0ab21f9c0141647fda3224da0d24e1eca5b5d4a7,ACR,American Crypto Reserv e,countries,liquidity_collapsed
 2026-12-20T15:00Z,base,0x0dbcd027f6f4190b0c94e56d98d5c158a2889a58,United States Bitcoin Reserve (USBR),USRB,crypto_brands,liquidity_collapsed
 2026-12-20T15:00Z,base,0x0efd0e05981c55d461e1e2cdab995c411df76544,World Bitcoin Reserve,WBR,crypto_brands,liquidity_collapsed
 2026-12-20T15:00Z,base,0x16569e361c68666f6c9b5cc28ca384b9a443a5a2,Bitcoin Reserve America (ABR),BRA,crypto_brands;countries,
@@ -8829,6 +8858,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-20T18:00Z,bsc,0x4da6bbadefdc3c444bf0de8336298ce316b49999,DOGEAI,DOGEAI,dogs,critical_risk
 2026-12-20T18:00Z,bsc,0xeb959f45076be776942b3cb3ce706a2eb0207669,fish,fish,other_animals,liquidity_collapsed
 2026-12-20T18:00Z,ethereum,0x042f2ba36696b0a895b6e0ce051560b88a9ef49d,XMAS,XMAS,christmas,
+2026-12-20T18:00Z,ethereum,0xf0babe04202ac9d7537c6c30423f7666eb81537c,Pepe's Christmas,PEPEMAS,christmas;frogs_pepe,
 2026-12-20T18:00Z,solana,BQsBvPESctJBSVMoQ9dDCskjhPxsTSQFKw4BbgrQkHzs,Claude | Official,Claude AI,ai,
 2026-12-20T18:00Z,solana,BbjtFtYSusVrF97oGJuNgSYEHyQt9KG7rySA7syxdmZp,Christmas Santa Claus,SANTA,christmas,
 2026-12-20T18:00Z,solana,EBbyR4jVSwjpPYTu25L3CBP3eAiQxyKEf1dHRs5Fpump,Rein In AI,REINAI,ai,
@@ -8927,7 +8957,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T01:00Z,solana,HAZ1u3W9N21yVvt1FhJTLrharbYR4sFM3ZAPM1qz96YB,NVIDIA MEME Token,NVIDIA,big_brands,
 2026-12-21T01:00Z,solana,Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump,Xmas Pepe,XEXE,christmas;frogs_pepe,
 2026-12-21T02:00Z,bsc,0x7168a4fd760705de3ee9df944d17d7ad5d6de46c,BinanceCoin,BINA,crypto_brands,critical_risk
-2026-12-21T02:00Z,bsc,0x80c5c3e6d1fe5a5f0a130db5749eb88fb6497777,Mooncat,MOONCAT,get_rich,
+2026-12-21T02:00Z,bsc,0x80c5c3e6d1fe5a5f0a130db5749eb88fb6497777,Mooncat,MOONCAT,get_rich,liquidity_collapsed
 2026-12-21T02:00Z,solana,3vkx9CKuEWYj3bDvhrexmFFEKwZEDaB83ojpPpc34rQ5,Disney Christmas 2026,DISNEY,christmas;big_brands,
 2026-12-21T02:00Z,solana,5Mb8t1ATqvBoysg6uUUeruAfXDAswQ3Vdt7CB5sopump,A Horse Everyday,Horse,other_animals,
 2026-12-21T02:00Z,solana,Abb2VR5SxvMUCjNE7eCeP6sJ2koCew8v54LYxfFqpump,Solana Beach,BEACH,crypto_brands,
@@ -8936,15 +8966,15 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T03:00Z,bsc,0x3cd03c642b5be9c6a2435c434ecee8c286587777,moon,MOON,get_rich,
 2026-12-21T03:00Z,bsc,0x85e8abcd0e2c5c6358fc03675c267e44b241c1de,SKYAI IN BINANCE,SKYAI,crypto_brands,
 2026-12-21T03:00Z,ethereum,0x0d223c6794047c1dedd92c57bf67ea3283880d7b,Pepe's Christmas,PEPEMAS,christmas;frogs_pepe,critical_risk
-2026-12-21T03:00Z,ethereum,0x4206931337dc273a630d328da6441786bfad668f,Dogecoin,DOGE,dogs,
+2026-12-21T03:00Z,ethereum,0x4206931337dc273a630d328da6441786bfad668f,Dogecoin,DOGE,dogs,liquidity_collapsed
 2026-12-21T03:00Z,solana,3Woxh6c2qqA7GfL3r9XJSosTPM3mDzJxQWtzMqWYJP7E,Frogboy Memes,FROGBOY,frogs_pepe,
 2026-12-21T03:00Z,solana,4XfYgrsTUM4y9Qx8i7JQnDT4REvC7uyEtedw8Ra9pump,Itsudatte My Santa!,MYSANTA,christmas,critical_risk
 2026-12-21T03:00Z,solana,4vttdpVKSPhUUVukTXb3oZcdwZVwT3D57hbaEv4jpump,AI Doomers,Doomers,ai,
 2026-12-21T03:00Z,solana,5WHsZrS1KnmPUoud99bWAyCYkt1AdaMx95aCcgMRpump,Cash Pepe,CashPepe,frogs_pepe,
-2026-12-21T03:00Z,solana,5nM1iz7gKmXHTcMpzwcwQM5oPpj1ACxbGKietBkPTZgn,chinamaxxing,chinamaxxing,countries,
+2026-12-21T03:00Z,solana,5nM1iz7gKmXHTcMpzwcwQM5oPpj1ACxbGKietBkPTZgn,chinamaxxing,chinamaxxing,countries,liquidity_collapsed
 2026-12-21T03:00Z,solana,66bG4sW4njm5X7r1n8pHZD6uLs2dCBBTQNA3He5Fpump,USS SOLANA⁠,SOLANA,crypto_brands,
 2026-12-21T03:00Z,solana,7thWMjYMrmXRmyjNWCPAb88L4EAqQuWHSVe1acQVM56v,SPACEX GIFT,SPACEX GIFT,elon_musk,
-2026-12-21T03:00Z,solana,8cELd9gbPSTP2QGCuSngV24XhcbGmRE41i8pRVcvpump,merry christmas,christmas,christmas,
+2026-12-21T03:00Z,solana,8cELd9gbPSTP2QGCuSngV24XhcbGmRE41i8pRVcvpump,merry christmas,christmas,christmas,liquidity_collapsed
 2026-12-21T03:00Z,solana,AxtM1YiMh9gyvPiofZHU9dxbbsKdmuNzA5vpatXCyyvk,SPACEX GIFT,SPACEX GIFT,elon_musk,
 2026-12-21T03:00Z,solana,EU4J9gMz1p7MrQPXdM1vTZbYKhfJ23kcQvtoZeyfp6U2,Christmas Money,X-Miss$,christmas,critical_risk
 2026-12-21T03:00Z,solana,EWZTJvubfe37vKdkatHJbfUGQ6SYRevzDQymv6zzwFKw,Doom Cat,DOOMCAT,cats,
@@ -8956,15 +8986,15 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T04:00Z,solana,5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u,Classic Cat,CCAT,cats,critical_risk
 2026-12-21T04:00Z,solana,5za2Q8f1zgRYJsSyvhUCshPMysrLgW4f7mCWnbFvFeKL,Artificial Gooner Intelligence,AGI,ai,
 2026-12-21T05:00Z,bsc,0xd6efae653dc3b30cee61e330766126d6f2bd7777,The GOAT builder,CZ,crypto_brands,
-2026-12-21T05:00Z,ethereum,0x0283948ad963e270b94080d64677a6cc6ccb1a15,Floki Santa,FLOKIMAS,christmas,
+2026-12-21T05:00Z,ethereum,0x0283948ad963e270b94080d64677a6cc6ccb1a15,Floki Santa,FLOKIMAS,christmas,critical_risk
 2026-12-21T05:00Z,solana,2moXNjaTt6szGsvV2wReBQhUimZqmAeyz8m9gg4owJYf,SPACEX GIFT,SPACEX GIFT,elon_musk,
 2026-12-21T05:00Z,solana,36tMxhCrphW6oPiGMGo6wNwgxppG6bnXzpwwt3iGmqus,SPACEX GIFT,SPACEX GIFT,elon_musk,
-2026-12-21T05:00Z,solana,3rETa73nKFXW1nzzYDvxL66b6QGMTafoZrQywiyEpump,I think I found a gem,GEM,get_rich,
+2026-12-21T05:00Z,solana,3rETa73nKFXW1nzzYDvxL66b6QGMTafoZrQywiyEpump,I think I found a gem,GEM,get_rich,liquidity_collapsed
 2026-12-21T05:00Z,solana,3yLqTgyjs6Hn2R4wrAZ3u4WW5hYVpEsDdzqU2tRxpump,The Grinch,Grinch,christmas,
 2026-12-21T05:00Z,solana,5G5BH23ubrBRSGHat3uekTumjYyyhjbJjAYz26ampump,A Horse Everyday,Horse,other_animals,
 2026-12-21T05:00Z,solana,7DUie2sqyf1gU5mKdF5yWQuacBFMQP67vvXA1dP1pump,alien inu,AI,ai;dogs,
 2026-12-21T05:00Z,solana,81v6i7teX5FekR2jhpvpGpprsNFqK3E1Jfr87drBpump,Dogemas,DOGEMAS,dogs,
-2026-12-21T05:00Z,solana,CZJeWzdu5N4d1kkbZEwKEWWsHLoWzSMa5GNCEjj6pump,The Retarded Cat,MeiMei,cats,
+2026-12-21T05:00Z,solana,CZJeWzdu5N4d1kkbZEwKEWWsHLoWzSMa5GNCEjj6pump,The Retarded Cat,MeiMei,cats,liquidity_collapsed
 2026-12-21T05:00Z,solana,DuopC2ZuH4xSvENArZ5NVc3ttWHnHYuDFWhVGjzMh3Nv,Classic Pepe,CEPE,frogs_pepe,
 2026-12-21T05:00Z,solana,FWzeujnUMQFjyZUDgmcYhEuYukjjkjHk2cGHPabJui6S,Solana Classic,SOLC,crypto_brands,
 2026-12-21T05:00Z,solana,Fzea7yVr62VezZTvqLbv4XZ8yxtnqNGhA6h5uxzcXDqp,Classic cat,CCAT,cats,
@@ -9018,7 +9048,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T11:00Z,solana,3oLYArxRPUBPt4HPmj6M5x7sFQ6HiSUvzRvSJVvMeoAF,Santa Pepe,SPEPE,christmas;frogs_pepe,
 2026-12-21T11:00Z,solana,4sPNRCpHNCPo5uZWKchW3UbA6Lw82RJ9qWkMssQCKXaz,Starbucks Corporation,STARBUCKS,big_brands,
 2026-12-21T11:00Z,solana,5geCsKmSsh97kfGYbKnhqR7y1t4d1wL1Hpap5V33Fea2,Claude | Official,Claude AI,ai,liquidity_collapsed
-2026-12-21T11:00Z,solana,66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH,Bitcoin Cat,POPCAT,cats;crypto_brands,
+2026-12-21T11:00Z,solana,66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH,Bitcoin Cat,POPCAT,cats;crypto_brands,critical_risk
 2026-12-21T11:00Z,solana,7oXbxdDob9a3eC2ooP2sE8xAme5m1kA2yMBssF8XfmfV,Santa Pepe,SPEPE,christmas;frogs_pepe,
 2026-12-21T11:00Z,solana,7umUTHsTkLsje9cyeyheRotqV9NjiUWjKcHVeYphBAGS,china coin,CHINA,countries,
 2026-12-21T11:00Z,solana,7vFTcWW8iTu2VK9mZeyNKT2pW6ye1HmAEw36SdLGPLES,Claude | Official,Claude AI,ai,liquidity_collapsed
@@ -9026,29 +9056,29 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T11:00Z,solana,8gmzuup6XkZCQmZS5dmyVsriEZhWheLaYV6czjZZpump,OG Santa,OGSanta,christmas,
 2026-12-21T11:00Z,solana,9S6zmSTc5WhupHMwQDYePnGt1Q4QrayNoxtto4jSpump,$ASTRODOGE,ASTRODOGE,dogs,
 2026-12-21T11:00Z,solana,9rRjyy2NC9Pn6pgD2y27397RbpkVspDMDvVxwu7Zi8Jz,SpaceX - Backpack Securities,SPCX,elon_musk,
-2026-12-21T11:00Z,solana,Ahk36xrkRUENEDtDbgB8XaY6RuZN3TcK2rDsa1j4pump,SantaMusk,SantaMusk,christmas,
+2026-12-21T11:00Z,solana,Ahk36xrkRUENEDtDbgB8XaY6RuZN3TcK2rDsa1j4pump,SantaMusk,SantaMusk,christmas,liquidity_collapsed
 2026-12-21T11:00Z,solana,BSw8WUxATporguQVskCVW7LzQiffDuVP5nhCaiYk5TPd,Pepe,Pepe,frogs_pepe,
 2026-12-21T11:00Z,solana,BXFZMjTC1Ukqexebiufxg8DD1mZtzV4T1J8W49g88SGM,Solana Classic,SOLC,crypto_brands,critical_risk
 2026-12-21T11:00Z,solana,CH6J5PvCE24SPdR5motn9rCitGPu1WksVbZWcH7h4KeR,Starbucks Corporation,STARBUCKS,big_brands,
 2026-12-21T11:00Z,solana,DvtzomXjLJpxvHSLRptALHRKEJocD7D7G1JMBJDKpump,Freaky ah,kittylick,cats,
 2026-12-21T11:00Z,solana,E3b3uRNQ3CskWaAsFJFRxWKWhyp9mAZKx3iib8WBAgok,NVIDIA MEME Token,NVIDIA,big_brands,liquidity_collapsed
-2026-12-21T11:00Z,solana,GwUXaADAPnoPNEbCv5Guo8MgjVPbxQUfCA4rYpywpump,Bee Toilet Commander,BTC,crypto_brands,
+2026-12-21T11:00Z,solana,GwUXaADAPnoPNEbCv5Guo8MgjVPbxQUfCA4rYpywpump,Bee Toilet Commander,BTC,crypto_brands,liquidity_collapsed
 2026-12-21T11:00Z,solana,HSQLMYyQ4C5yXtfbwhVziA5NTDJCiqcy6VEvyP9wh8aw,SpaceX - Backpack Securities,SPCX,elon_musk,
-2026-12-21T11:00Z,solana,ch8zDxndmgaunTLp1MQbjS6WjXV9nxTRp5C6z1dpump,Santa Network,SANTA,christmas,
+2026-12-21T11:00Z,solana,ch8zDxndmgaunTLp1MQbjS6WjXV9nxTRp5C6z1dpump,Santa Network,SANTA,christmas,liquidity_collapsed
 2026-12-21T11:00Z,solana,p9YZKSG1G1HQYojezLziSbooKoVh4riK3GGgqKJpump,Zipko the Duck,ZIPKO,other_animals,
 2026-12-21T12:00Z,bsc,0x0e59fa60ab2d21a02a83413186d7895797b20d22,quantitative AI,QuantAI,ai,liquidity_collapsed
 2026-12-21T12:00Z,solana,EHLzvKaaZ8MAyhg5dPTxw9VrkBduvakECHSMkBeDVSPV,The Grinch,GRINCH,christmas,
 2026-12-21T12:00Z,solana,EWmVRSMoW7JRUTg9LRm8VChYeQQeNs6dsBtCxs5JBv6w,The Grinch,GRINCH,christmas,critical_risk
 2026-12-21T13:00Z,bsc,0xcb5b72efee7caeebdf77e3c1b606d4608b0c3794,DEGERA AI,DEGERA,ai,liquidity_collapsed
-2026-12-21T13:00Z,solana,7adoQ9o3Qoi4wgpXeMzCuTM3TmvnAhnPN3NFNoQNJqq8,Solana Classic,SOLC,crypto_brands,
+2026-12-21T13:00Z,solana,7adoQ9o3Qoi4wgpXeMzCuTM3TmvnAhnPN3NFNoQNJqq8,Solana Classic,SOLC,crypto_brands,liquidity_collapsed
 2026-12-21T13:00Z,solana,FmMSdU2FvDah1RaJPtV4ZhmW6BPooU8PTzrRAgEEjBCk,Solana Classic,SOLC,crypto_brands,
-2026-12-21T13:00Z,solana,G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump,PROJECT 2027,P27,new_year,
+2026-12-21T13:00Z,solana,G6j9kwezpNDrt9b6ahm9XVpX7dyLjMaxvPT28Exwpump,PROJECT 2027,P27,new_year,critical_risk
 2026-12-21T14:00Z,bsc,0x5175eda29877384ac7bedd93f86154c4d59e7777,ShibLaunchpad,屎币,dogs,
 2026-12-21T14:00Z,bsc,0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238,ARIA.AI,ARIA,ai,
 2026-12-21T14:00Z,bsc,0x72e4db6c1c4fc88d372ec19991339d9a1d27f2bc,⚡Lambo Bull,⚡LAMB,get_rich,critical_risk
 2026-12-21T14:00Z,bsc,0xb65f6829a077175fb6c569310b867ba1f49d7777,Chinese quants,中国量化交易员,countries,
 2026-12-21T14:00Z,bsc,0xf68e43f698f7b4f6991e116b1dda8a8d1c55ce7d,QUANTUM PEPE,QPEPE,frogs_pepe,
-2026-12-21T14:00Z,solana,3EWKMRJBayFCgrYsto6i3CbJs191xA85c9V5KuTSpump,GPT-ADA,ADA,ai,
+2026-12-21T14:00Z,solana,3EWKMRJBayFCgrYsto6i3CbJs191xA85c9V5KuTSpump,GPT-ADA,ADA,ai,liquidity_collapsed
 2026-12-21T14:00Z,solana,3Ka5FCFRNBpNdVZKVqZ3927kaS3Skg9zvTjd2EUQKi1j,Anthropic AI,Anthropic,ai,
 2026-12-21T14:00Z,solana,3ytKs8Ea7775LHqZvZtTuPrqACTKe6Y1KPkXR1dxuTrd,Santa Pepe,SPEPE,christmas;frogs_pepe,
 2026-12-21T14:00Z,solana,4pE4SGQFSC1C5iLvfx2ayNMgztds6Q7GV9fiJVeXASCm,Santa Pepe,SPEPE,christmas;frogs_pepe,
@@ -9081,7 +9111,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T16:00Z,solana,7jbk2e6GiBuUDG48orznKgMGS7k75TeAw5w1wRxvzcDm,compute inu,CI,dogs,
 2026-12-21T16:00Z,solana,7uYTZvezH41wkB8N44PUoxviSuekpyxqmiTe2MEi5Zjs,GPT-ADA,ADA,ai,
 2026-12-21T16:00Z,solana,8ADev4AUaujVXxxELthz3q6n1EdqAaFMeUuHFkRERXSu,GPT-ADA,ADA,ai,
-2026-12-21T16:00Z,solana,8aZvVLuHC4kw4tA3MuMZoUHyzn9s1cbUDTRjpHdWkfS3,Solana Classic,SOLC,crypto_brands,
+2026-12-21T16:00Z,solana,8aZvVLuHC4kw4tA3MuMZoUHyzn9s1cbUDTRjpHdWkfS3,Solana Classic,SOLC,crypto_brands,liquidity_collapsed
 2026-12-21T16:00Z,solana,8cfNzLyHn3LisVGk86stCRfs8oXpho5UjYki1SQ4mRDQ,Solana Classic,SOLC,crypto_brands,
 2026-12-21T16:00Z,solana,8do3RkkDXQpgtcEAo1eHXpTAb8BQNUyxzvDsmfT1EhCg,Santa Pepe,SPEPE,christmas;frogs_pepe,
 2026-12-21T16:00Z,solana,9FJixQ4JWmXHjCLWDppRKT9vfhbvZXWES89HzdfYFeTU,Solana Classic,SOLC,crypto_brands,
@@ -9097,7 +9127,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T17:00Z,base,0xb200000000000000000000c232aa3519f6958737,Base Panda,BASEPANDA,other_animals,
 2026-12-21T17:00Z,base,0xb200000000000000000000f5e8b6963b1bb13bab,Quadra Agent,QUANT,ai,
 2026-12-21T17:00Z,bsc,0xecc99056bffaeb76c6e1fb14d8e200e26cc2398e,ShibLaunchpad,屎币,dogs,liquidity_collapsed
-2026-12-21T17:00Z,ethereum,0x1961cde6b62f5438663e4139be91ded6c298846e,Pepe,PEPE,frogs_pepe,
+2026-12-21T17:00Z,ethereum,0x1961cde6b62f5438663e4139be91ded6c298846e,Pepe,PEPE,frogs_pepe,liquidity_collapsed
 2026-12-21T17:00Z,ethereum,0x47f445f15c1239c00feaf82164675625f63bf432,Momo the Cat,MOMO,cats,
 2026-12-21T17:00Z,solana,42pzASsJew91gZFEnY1nB4Hi3N8qSSJH67F9YRo7Xm4V,Santa Pepe,SPEPE,christmas;frogs_pepe,
 2026-12-21T17:00Z,solana,4egGCdQ7z34aiYTjxzvCAHCJc4jHNTvTKJfbHHkbVoHt,MIT + NO CLAUDE,MITNC,ai,
@@ -9110,10 +9140,9 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T17:00Z,solana,deqoueK8aADo3SZYBjB3KV2Z8NaQwJYVNeGs685GNCU,Solana Classic,SOLC,crypto_brands,
 2026-12-21T17:00Z,solana,dj32WX6vXXR4FbL9BHDcP6uEtYCkDDQ8ctqmyG3pump,PROJECT 2027,P27,new_year,
 2026-12-21T18:00Z,base,0x61388a1406ab5cdbcab99aadc3a8c9286aae5001,Juno Agent,JUNO,ai,
-2026-12-21T18:00Z,solana,5EMXTznTXshfcx9S1MU8KRhKcCTftcz9pJgiD7f6J1Ko,MIT + NO CLAUDE,MITNC,ai,
 2026-12-21T18:00Z,solana,B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump,Santa Cheese,SANTACHEESE,christmas,
 2026-12-21T18:00Z,solana,H7fQ5nGu8JWXPd2q5is3pNhsGcwacFV11192R6wUKhna,Santa Pepe,SPEPE,christmas;frogs_pepe,
-2026-12-21T18:00Z,solana,fZcxYpjYVStXE84XzZeAr7Hh8mi7Q9ehLbWN9xgpump,Shibetoshi Inu,SI,dogs,
+2026-12-21T18:00Z,solana,fZcxYpjYVStXE84XzZeAr7Hh8mi7Q9ehLbWN9xgpump,Shibetoshi Inu,SI,dogs,liquidity_collapsed
 2026-12-21T19:00Z,base,0xb20000000000000000000029a4b755e2c796dad5,Agent Q,AGENTQ,ai,
 2026-12-21T19:00Z,base,0xb200000000000000000000b550714c9ae708f1b8,Quadra Agent,AgentQ-001,ai,
 2026-12-21T19:00Z,bsc,0x1e00a001e5e942c100bb605fef81149d61541f1b,Floki Santa,FLOKIMAS,christmas,liquidity_collapsed
@@ -9171,7 +9200,7 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T21:00Z,solana,8pF8KkWei9GsF297mbDCpGyW74ef7jV8frqoYYYZrkSs,Santa Pepe,SPEPE,christmas;frogs_pepe,
 2026-12-21T21:00Z,solana,ApjSdnKuxybgX5W5otPRKYyNawvA5wtS9tda43UGf7Jg,The Collector Cat,Donnie,cats,
 2026-12-21T21:00Z,solana,CBfAvDQ9LJeHp5mR6BnTujBkeD5Gfnnyv71h5ZQnpump,Classic Dog,CDOG,dogs,
-2026-12-21T21:00Z,solana,CUzyWWeTJpRTLXZnwpfgKy5gXKDyB3Yw79WdSxzi7D2T,Bitcoin Classic,BTCC,crypto_brands,
+2026-12-21T21:00Z,solana,CUzyWWeTJpRTLXZnwpfgKy5gXKDyB3Yw79WdSxzi7D2T,Bitcoin Classic,BTCC,crypto_brands,liquidity_collapsed
 2026-12-21T21:00Z,solana,DKAkMEU4RFrfgdgdSPFMK4kyHLzaG34J983x8v17pump,Cristiano Ronaldo,Cristiano,sports,
 2026-12-21T21:00Z,solana,DRCvnQpwEW2xDRFJsaZY79zeRYx4qqhMxFWsRiDGpump,ElonMusk&SPCX Kids Shares,SPCX SHARES,elon_musk,
 2026-12-21T21:00Z,solana,DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,Bonk,Bonk,dogs,
@@ -9179,11 +9208,11 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T21:00Z,solana,EE17q8ZBhNyKNHpiHS16YsFW3P6h6EY8CUJNhx5Kpump,Cristiano Ronaldo,Cristiano,sports,
 2026-12-21T21:00Z,solana,EFdLfMdPF5kLhzTtn8kdcK5CHpwQidk6NXcK3fnWETCH,Bitcoin Classic,BTCC,crypto_brands,
 2026-12-21T21:00Z,solana,EHLTTgibLRh51VMUzBH8oVdGVfYB2dxNwmGBNJ6npump,SHIBA’S CHRISTMAS,SHIBMAS,christmas;dogs,liquidity_collapsed
-2026-12-21T21:00Z,solana,ENLsstgecri4uu4WqfFnbQ8UPSiCMVabj5QWdP8Xpump,Solana Classic Pay,PAY,crypto_brands,
+2026-12-21T21:00Z,solana,ENLsstgecri4uu4WqfFnbQ8UPSiCMVabj5QWdP8Xpump,Solana Classic Pay,PAY,crypto_brands,liquidity_collapsed
 2026-12-21T21:00Z,solana,FBSGqsVNq1XJQ81MgRYpWkKin2WYowBVDaJWinM4u37c,Santa Claus,Santa Clau,christmas,
 2026-12-21T21:00Z,solana,GH48Mu55LRb7kKDADVNFUF9uFi8y7n2Fgxu9kJC2gZuG,Trump Xmas Duo,Trump Xmas,christmas;politics,
 2026-12-21T21:00Z,solana,HepDEMG9tJQrNAxu74WvfQNUe3eiAYqTVeKfDMmGEbJW,Trump Account,ROCKETSHIP,politics;get_rich,
-2026-12-21T21:00Z,solana,HunSrpshdskVt2MwayAGHYFH4VS1c8JAxYu5LYUKpump,Christmas Tree,TREE,christmas,
+2026-12-21T21:00Z,solana,HunSrpshdskVt2MwayAGHYFH4VS1c8JAxYu5LYUKpump,Christmas Tree,TREE,christmas,liquidity_collapsed
 2026-12-21T21:00Z,solana,PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m,Pepe,PEPE,frogs_pepe,
 2026-12-21T21:00Z,solana,dfw6x5WeF94tSLBkDxA9A5VWhJAExxyR6xBgweagQ1v,Solana Classic,SOLC,crypto_brands,
 2026-12-21T21:00Z,solana,gwBsw8adumY9RytXDSvGwSDsdahdGfBokzLunwQVCjf,Frontier Inu,FI,dogs,
@@ -9204,15 +9233,15 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T22:00Z,solana,C2GQcBz69LihQs3wfUVd56Z6FRgBYW1WJFxPEW7hpump,dogemas,DMAS,dogs,
 2026-12-21T22:00Z,solana,CD9p468cocQaAh2FwkbVt8x1VxSzxXjVQoBtfyT81bPP,Solana Classic,SOLC,crypto_brands,
 2026-12-21T22:00Z,solana,CQirN4QPxVsChBJmSKQVEQki8zpjGD3ZQnE2i245pump,Christmas Santa Claus,SANTA,christmas,
-2026-12-21T22:00Z,solana,DgedbC2om17iLJBgiojPyLr56scpHqSTPEmKWbKBpump,Ethereum Classic,ETHC,crypto_brands,
+2026-12-21T22:00Z,solana,DgedbC2om17iLJBgiojPyLr56scpHqSTPEmKWbKBpump,Ethereum Classic,ETHC,crypto_brands,liquidity_collapsed
 2026-12-21T22:00Z,solana,EMKhec9ZWx9nyNUpozicvRan8uPKnLcGq6vUoH97frA7,A Merry Christmas,AMC,christmas,critical_risk
 2026-12-21T22:00Z,solana,Eaqw4oP1pLYLRYFASQk4xBrCUAqgJ8wbb3FAZZvZ5YX4,Solana Classic,SOLC,crypto_brands,liquidity_collapsed
-2026-12-21T22:00Z,solana,G6queH5BKRJYqzdScB4xD4nLFQm7zdQJfSxwMHyxpump,tiger,tiger,other_animals,
+2026-12-21T22:00Z,solana,G6queH5BKRJYqzdScB4xD4nLFQm7zdQJfSxwMHyxpump,tiger,tiger,other_animals,liquidity_collapsed
 2026-12-21T22:00Z,solana,GTPPWNMC9fSu4pYdzKnS1xSbUiFCkmg9TkjNmxXFbdCg,Solana Classic,SOLC,crypto_brands,
 2026-12-21T22:00Z,solana,Gpgv51UfipeHC2oeU8DKbiDbkXGi1PvdH1jsqygCETCH,The Bitcoin Mascot,BITTY,crypto_brands,
 2026-12-21T22:00Z,solana,dtqJyagzk4mk831x3T752iKAofACMyBy75mXuJppump,Magic Christmas Tree,XMASTREE,christmas,
-2026-12-21T23:00Z,bsc,0x4a7d144be9f9b07a203c67b1303bdb759aa27777,BNB CLASSIC,BNBC,crypto_brands,
-2026-12-21T23:00Z,bsc,0xadd75ead820392b77fda17518b8cc6b87b977777,Solana Classic,SOLC,crypto_brands,
+2026-12-21T23:00Z,bsc,0x4a7d144be9f9b07a203c67b1303bdb759aa27777,BNB CLASSIC,BNBC,crypto_brands,critical_risk
+2026-12-21T23:00Z,bsc,0xadd75ead820392b77fda17518b8cc6b87b977777,Solana Classic,SOLC,crypto_brands,liquidity_collapsed
 2026-12-21T23:00Z,bsc,0xf03e60edcc6ce2776963b54f0bc118cac4fb7777,BNB Classic,BNBC,crypto_brands,
 2026-12-21T23:00Z,solana,47QBdj1k8zPcJPqUP5Surx9tBJx2TtiQ1sdtjdKCUdTU,Frogboy Memes,FROGBOY,frogs_pepe,liquidity_collapsed
 2026-12-21T23:00Z,solana,4Ef5PocEe6WXEGxZdWGPe27G5SRmhYGFDDe22xgiTETH,Ethereum Classic,ETHC,crypto_brands,
@@ -9230,3 +9259,356 @@ first_seen_utc,chain,token_address,name,symbol,themes,dexpion_flag
 2026-12-21T23:00Z,solana,GK6bPxbqc9EqnSrdSQUFRbTTdjYm19SJyiEcEACWq9AV,Frogboy Memes,FROGBOY,frogs_pepe,liquidity_collapsed
 2026-12-21T23:00Z,solana,GjTpsk9emA7uifmJASq2CxrPZ45RNAZxdhTLTGCjETCH,CAT•AT•THE•DOOR,RUNA,cats,
 2026-12-21T23:00Z,solana,Hbf65AaW9nAAhZ93i2HzmkxJhLWohNuJ631xsfdFpump,Christmas Tree,XMASTREE,christmas,
+2026-12-22T00:00Z,bsc,0x3f2d3a32dc95f7135f26c99481cfa9bcaa56c8bc,Binance Classic,BNBC,crypto_brands,
+2026-12-22T00:00Z,ethereum,0xbf86a14961cb41bd1b98a00b860dda7902cd85fe,Ethereum Classic,ETHC,crypto_brands,
+2026-12-22T00:00Z,solana,2LqHojDS2sr6iJTVyjZTY2iNeaMfsp8MLYAwgyyqyn8T,Solana Classic,SOLC,crypto_brands,
+2026-12-22T00:00Z,solana,4wS6kPud7wsuZDkmtUkANwvpcYZARw3Y7xrC3YySpump,Christmas Is Coming,CHRISTMAS,christmas,
+2026-12-22T00:00Z,solana,BPHio1ZCXLt4JvWrazTPyQnFD7Qku9TLg2mcNtH9vbp3,Bitcoin Classic,BTCC,crypto_brands,
+2026-12-22T00:00Z,solana,EHZViQxvuma2LZj1xFwCvqAPBKkyHQjqnLz7nZjdpump,Solana Classic,SOLC,crypto_brands,
+2026-12-22T00:00Z,solana,EwEeXiimsuuDMg4rmLEFK4yGpY23GLhQSS6VrTs3hFgv,Solana Classic,SOLC,crypto_brands,
+2026-12-22T00:00Z,solana,FwjTPKwojdv8ceEHfTXoWTJPmuFNs2Q4XhyeYtBUCijV,Frogboy Memes,FROGBOY,frogs_pepe,
+2026-12-22T00:00Z,solana,G3rrxR9WaMHDVpyG2sEbgEC5qvExDy4f2eXZxmM1EKM6,Solana Classic,SOLC,crypto_brands,
+2026-12-22T00:00Z,solana,G9XrSAgYvsKS4wyu5gER3PaqnNmzGxFzXNJF1UF6ETCH,Bitcoin Classic,BTCC,crypto_brands,liquidity_collapsed
+2026-12-22T01:00Z,base,0x1779326b9bfd6e771245f56baf5a1f34e88fa201,Dog in Suit,CUDDLES,dogs,
+2026-12-22T01:00Z,bsc,0x6e2ab8caff305b9fc9e29137bf14be4641ffa654,Santa Llau,Santa Clau,christmas,liquidity_collapsed
+2026-12-22T01:00Z,bsc,0xdf31091fb0cb77f675cb5383e846bfabceebac34,Bundle Cat,BUN,cats,
+2026-12-22T01:00Z,ethereum,0x64460ca8d1aed4fb6293e9c97fac5058fc7bf709,Santa Inu,SI,christmas;dogs,
+2026-12-22T01:00Z,ethereum,0xb23c279bb45d5d72814f524e992e1b14a45745ac,Santa Inu,SI,christmas;dogs,
+2026-12-22T01:00Z,solana,3s5VzNYzpE74JFL4aZNScDQdSK3BEQ8SDVwx3xXqBJ1T,Solana Classic,SOLC,crypto_brands,
+2026-12-22T01:00Z,solana,4fRA3LWvwFM5SqLqiM9GH3ziAvfnSAdyiGoJVaeh4ZgA,Santa Optimus,SANTAMUS,christmas,
+2026-12-22T01:00Z,solana,79hYZSkxBDWHwYoKssiaWFaVKEN7kuv8XdK8Bc3xpump,ruby is on spcx rocket??,RUBY,get_rich,
+2026-12-22T01:00Z,solana,7FRsyUFcGu7fC9cR5dNuRxNHWLweroNjmW9qPwe19LwB,Solana Classic,SOLC,crypto_brands,
+2026-12-22T01:00Z,solana,8qRbUBenRko6ZBZ9T8nUaonmQ3yHA25td1UX9HJBpump,ruby is on spcx rocket??,RUBY,get_rich,
+2026-12-22T01:00Z,solana,CUMEW1YCu5gqgjdriyjKRguigoGfqbabQnRuHiTipump,cahcat,cat,cats,
+2026-12-22T01:00Z,solana,CpSYTM7JKS3DbwxdeRWJiEW5oTTBkQCoJN1xKzFMpump,Agent Commons,AgentCommons,ai,
+2026-12-22T01:00Z,solana,zJNaBPwgA7yrxwFk8tnyV1wmgttjBSnKzDKTEqPpump,ruby is on spcx rocket??,RUBY,get_rich,
+2026-12-22T02:00Z,ethereum,0x1b1f783a4662b84001ade75707e46eabdf36b880,The Sled Dog,TOGO,dogs,
+2026-12-22T02:00Z,solana,2pe4YWPN51AiARfUNwpriAau9hDjDH5CRbr8Gxzypump,Santa Inu,SI,christmas;dogs,
+2026-12-22T02:00Z,solana,8imYwiNc47uLs3ZcWYxTZSfoLCdz2Ynrr8f6W4EUpump,Trump Accounts,Trump,politics,
+2026-12-22T02:00Z,solana,AzqTF59Hi2TsCFaqAbSNqefkzboEeqNrXBFKzFfLpump,Crime Cat,CCAT,cats,
+2026-12-22T02:00Z,solana,GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump,Santa Pill,SANTAPILL,christmas,
+2026-12-22T02:00Z,solana,T9UMzDijiXQPXWQve3A6VskU2dUWiobSn5ToHFKpump,Pepe's Christmas,PEPEMAS,christmas;frogs_pepe,
+2026-12-22T03:00Z,base,0x56794c9dddedca7e174705ab845bc4873b0e9201,Dog in Suit,CUDDLES,dogs,
+2026-12-22T03:00Z,base,0x5cda0e1ca4ce2af96315f7f8963c85399c172204,Wrapped Coinbase Global Inc ST0x,wtCOIN,crypto_brands,
+2026-12-22T03:00Z,base,0x93d686daefd626ccbef489d08cf356a9a61ebb01,Joseph Lubin's Cat,CUDDLES,cats,
+2026-12-22T03:00Z,base,0xb200000000000000000000dce95bc20fbcd24d01,Coinbase Duck,DUCK,other_animals;crypto_brands,
+2026-12-22T03:00Z,base,0xfc915d848e7acbb82f7acf6c4d9d21f4820dc001,BTC Faucet,BTCFaucet,crypto_brands,
+2026-12-22T03:00Z,bsc,0x203fca108f96d9dcdefd46b458119030543886bc,Classic Cat,CCAT,cats,
+2026-12-22T03:00Z,solana,2QTMXfyYdbvUX16AEgwEPMuWGXn8FCDw3TRWUCo4xYTp,Santa Rally,SANTA,christmas,
+2026-12-22T03:00Z,solana,3X4tW2MjRuZpDTgSZ4hqimJWLCeZUjhqCrDp6nKJaT9p,NVIDIA MEME Token,NVIDIA,big_brands,liquidity_collapsed
+2026-12-22T03:00Z,solana,47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump,Santa Pilly,SPILLY,christmas,critical_risk
+2026-12-22T03:00Z,solana,5C4YTP5tj6ubLxXUGJKCnSVuh7g9novx8Htu2Dwppump,Kevin Durant Nike Split,K.D NIKE,big_brands,
+2026-12-22T03:00Z,solana,5W95dNn9HAms12u1oAgTCiqosp3aCT6sSQtMiZz2T6Rz,Google | Official Team,Gemini,ai;big_brands,
+2026-12-22T03:00Z,solana,5XP6VHnuuEKtia1nTxdB1q7UmDqfnxEpkkaE4sVB7G8S,Solana Classic Index,INDEXC,crypto_brands,
+2026-12-22T03:00Z,solana,6qrdPFcnLkBfW1pDZ3eA6USSMUNFDAbHrRGGbfKTpump,MoonGoat,MGOAT,get_rich,
+2026-12-22T03:00Z,solana,7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump,Solana Cash,SOLCASH,crypto_brands,critical_risk
+2026-12-22T03:00Z,solana,BEfZ39upUMnvyAugbeq42t6cSXCbnZRfAuPfE6tZEN3o,Google | Official Team,Gemini,ai;big_brands,liquidity_collapsed
+2026-12-22T03:00Z,solana,CWLQZcWY9K12NNUf2HjYCuHd17FHMMQFo8aqQ8vjhPwg,Christmas Tree,XMASTREE,christmas,
+2026-12-22T03:00Z,solana,CwjvKNR8vP9EwVnrfQhvRbGkcMktfHtnd6rwjDJfPVfK,Google | Official Team,Gemini,ai;big_brands,liquidity_collapsed
+2026-12-22T03:00Z,solana,E9tULndmQvCAWMv5UqvJarMHM6g86JsUowdXMH6Ppump,Pepe's Christmas,PEPEMAS,christmas;frogs_pepe,
+2026-12-22T03:00Z,solana,ED9kSJXMSuSqwWoDqqRBXDsYaXEJiDARkEboGx5Vpump,Christmas Santa Claus,SANTA,christmas,
+2026-12-22T03:00Z,solana,GHXEcbCRi35mc5JNf12tzYUYmVAfEBv2ohhYFc8Sceud,NVIDIA MEME Token,NVIDIA,big_brands,
+2026-12-22T03:00Z,solana,GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump,SANTA SWEENY,SWEENY,christmas,critical_risk
+2026-12-22T03:00Z,solana,Hv4qufr5DGAn1QbBkqZDPA8WGGs4NwqtLLvbRAxgwS4q,Google | Official Team,Gemini,ai;big_brands,
+2026-12-22T03:00Z,solana,JCKa6XdN1KaYX17cRmFpKduAN46jNFPdm7mgfZ2E16D4,NVIDIA MEME Token,NVIDIA,big_brands,
+2026-12-22T04:00Z,solana,4FC93TZ7AjDTrniTyZHEFAFQm62mSVpZAkucA12KFHh7,Santa Rally,SANTA,christmas,critical_risk
+2026-12-22T05:00Z,base,0xfc251178352151d81002acd0d82a6a9d09f1a501,auntdot.eth,auntdot,crypto_brands,
+2026-12-22T05:00Z,bsc,0x064676cc5709e588da336abda4e85732762d6688,ElonMusk,ElonMusk,elon_musk,liquidity_collapsed
+2026-12-22T05:00Z,ethereum,0x9202d950351db3e261a29acd961fd6c9d03d8731,Elon's New Pet,Olga,elon_musk,critical_risk
+2026-12-22T05:00Z,solana,1Y9FF4QSqw3FCVKTajNkHq7mu89rtMHApWaZPMWfsQU,Solana Classic,SOLC,crypto_brands,
+2026-12-22T05:00Z,solana,2dagr4RnmHSiv66SyCtsJamVZfnRMvA9JX9bSE9DzcXF,Santa Optimus,SANTAMUS,christmas,
+2026-12-22T05:00Z,solana,2mVhwRuDPGSDBEfMftAWmv6E1UWwzvjZyfvB9EwjEtqG,Solana Classic,SOLC,crypto_brands,
+2026-12-22T05:00Z,solana,4EbKmm1kECQUEfsHiu4NG5LkPD7RcLKNxdMUspCu9zhV,Starbucks Corporation,STARBUCKS,big_brands,
+2026-12-22T05:00Z,solana,4kmCA2yL9nq3CrGN3kouTZV25ewP97MRiuJXMuowpump,Raydium Cat,RAYCAT,cats,
+2026-12-22T05:00Z,solana,5tzsbSn5cEYhU2uMYMgt5Ww7SLA2s6WK6GcNjcztz1kT,Santa Claus,Santa Clau,christmas,liquidity_collapsed
+2026-12-22T05:00Z,solana,7b46ZqEHr1pKqRkrv9oq8xZ1Ag5r5wcuzxhhgC8MPwur,Classic Cat,CCAT,cats,
+2026-12-22T05:00Z,solana,7d2fnYGcSB2YiBkqafXJeQ1QpDzCnxwgEhijuUgNXxVE,Santa Rally,SANTA,christmas,liquidity_collapsed
+2026-12-22T05:00Z,solana,8DfoFtEVqkXCktKXGhw7YPra6aWTLkFuBopcn1uoVXpd,Solana Classic,SOLC,crypto_brands,
+2026-12-22T05:00Z,solana,8evtgS9V4Ek9HGtaAWbk1uhoSDMXpY5xdxNfsKTEvp5t,Growing Agent,GROW,ai,
+2026-12-22T05:00Z,solana,AXo69GPKFqA7xLmh1KGKHp66ebdJ3jgNa7LuuEZdE9Gj,Official McDonald Worker,McWojak,big_brands,
+2026-12-22T05:00Z,solana,BneowNBCjcLSakXeJCvQZua8fXUmPsHgXofkVo5nJvhD,CNN Cat,CNN,cats,
+2026-12-22T05:00Z,solana,C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump,The Chosen Cat,Light,cats,critical_risk
+2026-12-22T05:00Z,solana,D3EsqFWFAdkcbmmGrby1o97uNPES4hPBP3LsSxaiBaZX,Santa Claus,Santa Clau,christmas,liquidity_collapsed
+2026-12-22T05:00Z,solana,FXih156P1GbsNNzqdigTFPXb8MrXr2b2Z2pWVMyaBLAh,Solana Classic,SOLC,crypto_brands,
+2026-12-22T05:00Z,solana,GKuSevAybpfKaRR7kjU8aJ15bhLGY4WpFWaaCvdGwJYY,Grok | Official Team,X-Grok,elon_musk,
+2026-12-22T05:00Z,solana,HqKRDzHcT3E7ih3v7RcCJLXyc8fe5n67gwWjWn1Jkgws,Santa Claus,Santa Clau,christmas,liquidity_collapsed
+2026-12-22T06:00Z,bsc,0xab307ec8025e394383483a5849321f031b4b7777,OpenAI Voyager,GPT-Ada,ai,
+2026-12-22T06:00Z,solana,4Ljd9CMLVdyrQxjmXKXhwpDobsXkR8EcK8SuE2FEpump,Alon Christmas,ALONMAS,christmas,
+2026-12-22T06:00Z,solana,8R84zSwE6NuQgtJSTQwiDTXzZd2x6yuwBqwPFwRqdsdn,Santa Rally,SANTA,christmas,liquidity_collapsed
+2026-12-22T06:00Z,solana,9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS,Fiesta Dog,FIESTA,dogs,critical_risk
+2026-12-22T06:00Z,solana,9sZJYfqbSqdEMNNuDqifZK3JCdLwAGjLtqfttqmpump,Post-Quantum Agents Network,PQANET,ai,
+2026-12-22T06:00Z,solana,CToiu1Mv26wPyRFxbv92kYwWBrsJNDMfPDCU1dEbpump,A Horse Everyday,Horse,other_animals,critical_risk
+2026-12-22T06:00Z,solana,F7TJmrq87HCyTiEGDMxDworV79Np5dvMyqbBjoGKpump,Cat + Sock,COCK,cats,
+2026-12-22T06:00Z,solana,i8xTctTK7X5VABTd4BgWWTSFMFvYLQPVUECGZKfpump,Santa Claws,CLAWS,christmas,critical_risk
+2026-12-22T07:00Z,bsc,0x29e81b69f97668798901de3bc1889b339abc8d47,Mooncat,MOONCAT,get_rich,liquidity_collapsed
+2026-12-22T07:00Z,ethereum,0x30267ecfe5cab034fca49dfe089c33c421fb6fb4,Santa Pepe,SANTAPEPE,christmas;frogs_pepe,critical_risk
+2026-12-22T07:00Z,solana,2S3BphGiFyAH7zLni54PjEP7M5BiyFnx2mCD9ZsmbfCo,Elon Wif Hat,Elon,elon_musk;dogs,critical_risk
+2026-12-22T07:00Z,solana,578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump,FROGBOY MEMECOIN,frogboy,frogs_pepe,
+2026-12-22T07:00Z,solana,5t2bDCxuGGX4vyZGpHEVeXUH5CshVqsZn2S1TPqG5aiA,Elon Wif Hat,WIF,elon_musk;dogs,
+2026-12-22T07:00Z,solana,A3GbSQZBAHRWcdQKWsfzz6ZJSXaApkorx8822svJYXpD,Google | Official Team,Gemini,ai;big_brands,
+2026-12-22T07:00Z,solana,FnzZqs4QXuEtF3WJeo7rnjZKk68qY5ayee9GYGHtNBfQ,Elon Wif Hat,WIF,elon_musk;dogs,liquidity_collapsed
+2026-12-22T08:00Z,base,0x018a7f78544a8bdef9a9ff20ee6de545f6b4e703,Shiba's Christmas,SHIBMAS,christmas;dogs,
+2026-12-22T08:00Z,bsc,0x4ba06fe8c986591ee94137eeef389f9b43677777,Binance Ball,BNBBALL,crypto_brands,
+2026-12-22T08:00Z,bsc,0xab9e860000ba8ef84066f7ccbf9a0326de8bfe59,Cat Star Max🍔,CAT🍔,cats,liquidity_collapsed
+2026-12-22T08:00Z,solana,2kkF1eoSAs18CSeAScc8YHRg71ZoNygGQmULXFK4tuqk,Fiesta Dog,FIESTA,dogs,
+2026-12-22T08:00Z,solana,3V1ZMRpLFU335kUD32nnQTxyUoz26XpYsXcw4jngN1q2,Grok | Official Team,X-Grok,elon_musk,
+2026-12-22T08:00Z,solana,4Hxh1NseNKgcbVCG4Fxduyaw3vZYPUPPUXLTRjC9DioN,Fiesta Dog,FIESTA,dogs,
+2026-12-22T08:00Z,solana,5pvF21K1XXQEmUTmzzRSNuyipmPMPEC6wGLQhrG2pump,MonkeyCoin,Monkey,other_animals,
+2026-12-22T08:00Z,solana,6y41HcUmiq9MFbwffiBPa6NFtzaZoX64xEfmCVpXYsRZ,Fiesta Dog,FIESTA,dogs,
+2026-12-22T08:00Z,solana,7qpTJ9awJfHoVjmAg4sD4LVoQSm7tZswom616AdivX1T,Fiesta Dog,FIESTA,dogs,
+2026-12-22T08:00Z,solana,92smqituJBipaq4uNH7YRw5PsZrMQT2yWZZhP2PyBwNh,FROGBOY MEMECOIN,FROGBOY,frogs_pepe,
+2026-12-22T08:00Z,solana,A3Z1t2WWmz2N2dyUj2NqEmBArdogVoj2Wriq9xDUBShG,Fiesta Dog,FIESTA,dogs,
+2026-12-22T08:00Z,solana,CwbiTXKoHzRT6Fr7FAW99sKhqc2n5vg7CFLkgKegtKvp,Fiesta Dog,FIESTA,dogs,
+2026-12-22T08:00Z,solana,DR77MNqo1Gr4d45BMKvwYo7wV8LSe5WC6cV3XfZ4PR6n,FROGBOY MEMECOIN,FROGBOY,frogs_pepe,
+2026-12-22T08:00Z,solana,ECE5NPWUgSJikEowZUdz2DGE1NPDazrPcSrhRHehpump,SOLSAVER | Solana Recovery,SOLSAVER,crypto_brands,
+2026-12-22T08:00Z,solana,EF8o4W59a8xGPTPpy5NymPBK7P4vAT3DCnVDVce9MLfp,Christmas Asset,CA,christmas,
+2026-12-22T08:00Z,solana,Em1UT19TEWqLtFc4b3HWZdBD1J6YcuiMBfXpfXEo7ysS,Fiesta Dog,FIESTA,dogs,
+2026-12-22T08:00Z,solana,F5RYASqFtcn15GSSjQri9mYKEQTjdw4nhoVoVjvQDets,Fiesta Dog,FIESTA,dogs,
+2026-12-22T08:00Z,solana,FmWFR55MGVnhRQ6xHsa84Lr4P564Y7AXyq4MGVBwJ9L7,Fiesta Dog,FIESTA,dogs,
+2026-12-22T08:00Z,solana,Gd6G1W9947hC8i7kpvmeLJytK7xTpCSdA6z1HajkHMfe,Fiesta Dog,FIESTA,dogs,
+2026-12-22T08:00Z,solana,Gp8wUAa89SSv3T1k3YNjKQUEKsMmyD5AtwFPdgZJocq3,FROGBOY MEMECOIN,FROGBOY,frogs_pepe,
+2026-12-22T08:00Z,solana,NKEda5nHhNGgjrE9nDdMvaEmkmJ96qqxzBVZEcKmjSg,NIKE - Backpack Securities,NKE,big_brands,
+2026-12-22T09:00Z,base,0x2d6cf7746c855719997750c533b08de6a225bf01,Just a Christmashat,Christmashat,christmas,
+2026-12-22T09:00Z,base,0x5c80f3e6983621c868e7c16a4e730c2522869201,just a Christmas hat,HAT,christmas,
+2026-12-22T09:00Z,base,0x74731c817ca040bbb168a449ae78ecedc1629201,just a Santa hat,Santahat,christmas,
+2026-12-22T09:00Z,base,0x809a8b9834569e2cd6c28b2eb465d50fabaf7b01,just a Christmas hat,Christmahat,christmas,
+2026-12-22T09:00Z,solana,49wqbLPkX9XP3Hj22mwQNB3wjpEEZVYocnfNSPFXg9Td,Mndset AI,MND,ai,
+2026-12-22T09:00Z,solana,75wJBVzK9P57rg6ZRvWXbUBUEQ43tGGT2cEZwgPaPNFA,Fiesta Dog,FIESTA,dogs,
+2026-12-22T09:00Z,solana,E878HTkzPwWt2mU6gpq4RZoHNEr42TpPMPrMPqv6dPPt,MonkeyCoin,Monkey,other_animals,
+2026-12-22T09:00Z,solana,EFbA7yGc8eE3As5GRmLCW815Hcu2HSDzTkUYtgWpump,Solana Classic,SOLC,crypto_brands,
+2026-12-22T10:00Z,bsc,0x108c5b2cef5042582e54fe249470d030025551f4,Santa Pilly,SPILLY,christmas,liquidity_collapsed
+2026-12-22T10:00Z,solana,5veeftBa3tStoxR9P8SUWFAJxFCoPc9ogio2B2tjpump,Bitcoin Classic,CBTC,crypto_brands,liquidity_collapsed
+2026-12-22T10:00Z,solana,7ZTXL1NbQm3pxavKEd35VKgHocCuhWfEb3QUdMagpump,green cat,GrenCAT,cats,
+2026-12-22T10:00Z,solana,83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump,Pump.fun LLM,PILLY,ai,
+2026-12-22T10:00Z,solana,9hTzh9ZmanJjUnMRKqCZdLMs2w7i3e6WQdFik5NEEptJ,Nvidia Chip Lock,CHIP LOCK,big_brands,
+2026-12-22T10:00Z,solana,9mLsqiSZNVoFZuMsjXHr1RWhdo83NF7sFYrBNHz9pump,Christmas Coin,XMAS,christmas,
+2026-12-22T10:00Z,solana,Af3S8JB3879je3KzJdpMr4nKRqJSmQ4wpMbGiVQTpump,PROJECT 2027,P27,new_year,
+2026-12-22T10:00Z,solana,DGKWQyNhrfenzHSZs1vd9yYaYDyMNwaZJ6yCLxWPR9Zm,Fiesta Dog,FIESTA,dogs,
+2026-12-22T10:00Z,solana,DPuc6Bop6zAqk5bijaTSkknCrwPqysFcSxVgqGFQ8eok,Fiesta Dog,FIESTA,dogs,
+2026-12-22T10:00Z,solana,Gkwr6C1Hh6YiJJSxKszdGMFPBBrLa5bseLXvzx1gpump,Milk Ai,Milk,ai,liquidity_collapsed
+2026-12-22T11:00Z,solana,3Ghxye21DcdXuBRJxxyFXFcPW9edYLhFnGUMrJTSpump,Korean Pepe,페페,frogs_pepe;countries,liquidity_collapsed
+2026-12-22T11:00Z,solana,Ai6jdkS8wwKFSCpv1AMEVuwNdMN4pWbfQoZkU6mipump,Trump Accounts Coin,TAC,politics,
+2026-12-22T11:00Z,solana,Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ,Super Specialized Inu,SSI,dogs,
+2026-12-22T11:00Z,solana,DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump,Super Specialized Inu,SSI,dogs,
+2026-12-22T11:00Z,solana,FggAgmdTHKse69RVUgnVgLRQvG1HYt8ECxydkqHWpump,DeepSeek,DeepSeek,ai,critical_risk
+2026-12-22T12:00Z,base,0x7ff7b77f94eb7d30934d7043d28eb955bcf91801,Super Specialized Inu,SSI,dogs,
+2026-12-22T12:00Z,base,0xb2ece50941cb83883b47d73138ab327bdd82909d,The Last Polar Bear,Grinch,christmas,
+2026-12-22T12:00Z,base,0xeaf94ea398b66f65a414ed746eaf96ca5833a655,OFFICIAL BARRON,BARRON,politics,liquidity_collapsed
+2026-12-22T12:00Z,bsc,0xc3d770ac86d96d0486524ce446558c7fb1391586,Santa Doge,SANTADOGE,christmas;dogs,liquidity_collapsed
+2026-12-22T12:00Z,bsc,0xecf661424e74ff8f5d019cd5c908451195bef87b,👑Doge Meta,👑DOGE,dogs;big_brands,critical_risk
+2026-12-22T12:00Z,ethereum,0x64f44194251a92e8649899e0567ad95bf9e3edf4,Floki's Christmas,FLOKIMAS,christmas,critical_risk
+2026-12-22T12:00Z,solana,6YjxLB2wfkgZytGE9vxhx9P8xxh3tSgCXuUz1eGLpump,DeepSeek,DeepSeek,ai,
+2026-12-22T12:00Z,solana,9mRTWqgfuW7GraP8aVzyabTAowWQekqQ6ZpjmdGepump,Toly the solana bull,Toly,crypto_brands,
+2026-12-22T12:00Z,solana,A3Kp3GwyaoPtY8DHwAHRwF2y1jNucmk1ZvK6yQmYpump,Toly the solana bull,Toly,crypto_brands,
+2026-12-22T12:00Z,solana,APDefRFn5xasDLjCKCZQ93pivZnmachGE434xu8s9R8L,Fiesta Dog,FIESTA,dogs,
+2026-12-22T12:00Z,solana,BLq9JYzn1rJ3vq63oijW9A8T9e82A4gfiNtKXEimWnjD,Bunk Cat,BCAT,cats,
+2026-12-22T12:00Z,solana,BkeWGLXAZqRAXCwcvqcf8yXSRq29ygYfnKg8s1WDpump,DeepSeek,DeepSeek,ai,
+2026-12-22T12:00Z,solana,CwfY7cPKLb5aVp2kwfAUaBdP5tcdMLtzPkCUGJT7FMWb,Super Specialized Inu,SSI,dogs,
+2026-12-22T12:00Z,solana,FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler,The Last Polar Bear,Grinch,christmas,
+2026-12-22T12:00Z,solana,FqtTWBiW412BtgVFTshNmXNK49teb1LUzTg7CN2W1HtW,Santa Optimus,SANTAMUS,christmas,
+2026-12-22T12:00Z,solana,GGrVnEDDV6nCw52yX3q9GHo7uWGNjeb2XXiTfxVUpump,LLM Bay,LLMBAY,ai,
+2026-12-22T12:00Z,solana,ZpcocJwKqmiVcFrb6haNbS3dKL8cLCc5mp6vJ6jRAho,CALLINU,CALLINU,dogs,critical_risk
+2026-12-22T12:00Z,solana,i9pNRF4HiZKZRkLFxALSweQaDxui4vZiTp1owASV1ZF,Fiesta Dog,FIESTA,dogs,
+2026-12-22T13:00Z,base,0x6a29295c21bd3310eb1bc38172de4cd2544398a4,Super Specialized Inu,SSI,dogs,
+2026-12-22T13:00Z,bsc,0x00a8b33a1ce0044aebb1cc8b72e3b3c21a0b7777,Binance Goat,BNBGOAT,crypto_brands,
+2026-12-22T13:00Z,bsc,0xb14b1b7f2f550909ff562b7cdcf1fdd009633e28,MOONCAT,MOONCAT,get_rich,liquidity_collapsed
+2026-12-22T13:00Z,bsc,0xcd897cbdac50273cf12d69aaffa6a94251d27777,GrinchX,GrinchX,christmas,
+2026-12-22T13:00Z,solana,3Uy5Cjyp687zxnt3uYi1uBPRJeteU1scDQTWksJkpump,Oatmeal,Popcat,cats,
+2026-12-22T13:00Z,solana,4L6Xg41px4dKAoTQKCG71nQ1GFuMC2W59n4L8tzspump,Aluminum,AI,ai,
+2026-12-22T13:00Z,solana,5EGBa8fFAcMNUygQENFdys4YqaDsHpbQZBVD5bYubbKX,Cranes Against SpaceX,CRANEX,elon_musk,critical_risk
+2026-12-22T13:00Z,solana,8MCz7YrBq1h8UmBdm1S2Zh3NJXx8BLzDmqHPbYfNpump,DeepSeek,DeepSeek,ai,
+2026-12-22T13:00Z,solana,9AZYExujba4YB1gWawFrPZhruDrt8bKZ3LGJ4xEREoga,The Last Polar Bear,Grinch,christmas,
+2026-12-22T13:00Z,solana,9NB6wygLh2kYJEzwSJjp921QyT9ceBQBujaLTAcspump,DeepSeek,DeepSeek,ai,
+2026-12-22T13:00Z,solana,9r1fn72R1G918qUqn6CY9KSS28FY3Nn4j46KtrHev5Bb,The Last Polar Bear,Grinch,christmas,
+2026-12-22T13:00Z,solana,BjzdHxHbju8drcGvQK3cV6CAtd3Kc17nnSkLGYqmpump,Grinchmas,Grinchmas,christmas,
+2026-12-22T13:00Z,solana,BrVwV1Xzz65nCriJHKXK826TPjDriQaA8HvsBDFUpump,Loneliness,Grinch,christmas,
+2026-12-22T13:00Z,solana,CwMsYoTuzCbVqoWsPwUXoW3nr92hsMVyMNmr1A5JU97b,Solana Classic,SOLC,crypto_brands,liquidity_collapsed
+2026-12-22T13:00Z,solana,CxAtG4eseUVaDDuCSjD8NH5YBg4JdgWwBUe8uZf9wjnr,Nvidia Chip Lock,CHIP LOCK,big_brands,critical_risk
+2026-12-22T13:00Z,solana,D68PkmTSsutMvP2k9JxGsLD1H38MxhuynxpgzSKRZaAY,DeepSeek,DeepSeek,ai,
+2026-12-22T13:00Z,solana,EUmcRPLQPmNAUA38Jj5PyNYtvK5UptcnaeWiNvFNwnEc,Santa Optimus,SANTAMUS,christmas,liquidity_collapsed
+2026-12-22T13:00Z,solana,HMkDRWKBcCnvyb7yL6xcggguW8QvMpuqd7ynowrbZXWX,Solana Classic,SOLC,crypto_brands,
+2026-12-22T13:00Z,solana,hMxYdVoqpZbrTe47K19o177wHgW23rY2WkvB9X13hEk,The Last Polar Bear,Grinch,christmas,
+2026-12-22T13:00Z,solana,kF7g95ffTioTFumGGvbFeBWsPJzz2p1PvvetRXaRefh,Santa Optimus,SANTAMUS,christmas,liquidity_collapsed
+2026-12-22T14:00Z,bsc,0x0305193ccdd57578b59b9c2de528ef99de665001,Office Inu,OI,dogs,
+2026-12-22T14:00Z,bsc,0xe546e9e0a1d3267a60f36f2d9494c851ed18ee62,ROCKET CAT,RCAT,cats;get_rich,
+2026-12-22T14:00Z,bsc,0xf102371c200b7aa34d823275ff38afc90c407777,Office Inu,OI,dogs,
+2026-12-22T14:00Z,ethereum,0xfe51d3f3a0345eed01fe4ada8c03579c509e698d,The Last Polar Bear,GRINCH,christmas,
+2026-12-22T14:00Z,solana,26kwwWzAUjouanC8WDB3Njpiho9RLCPsVXQWJi6AUUdw,Solana Classic,SOLC,crypto_brands,
+2026-12-22T14:00Z,solana,2VbmGbhfXLQyALKXp8VMaoLeWffwZZGRXinw5zBj1Ca8,Solana Classic,SOLC,crypto_brands,
+2026-12-22T14:00Z,solana,4aeZAPZpYxpvGCy1rNHZnv2YcMN1hYxeFrVFoWyXpu8J,The Holy Penguin,Vasya,other_animals,
+2026-12-22T14:00Z,solana,5ariGWrXRFJihmxwemuybHTjyRN7GPKxwm1wvwYanWvb,The Last Polar Bear,Grinch,christmas,
+2026-12-22T14:00Z,solana,6QLMPVaS6ATCba7xRf2Jw9f8x5cfXi1b8nq4uiufXdNc,Between Breaths,GRINCH,christmas,
+2026-12-22T14:00Z,solana,8NTkf7c8gGuQyGzWvL7xAozYeeUBNKP3U9Krha4P98sN,The Last Polar Bear,Grinch,christmas,
+2026-12-22T14:00Z,solana,8eofuxxZuGoJeRTGEW2iZzVmpEufXS6JoekLtSU4pump,Money Agent,MONEY,ai,
+2026-12-22T14:00Z,solana,AbxeB1UsKFhPrxY43bjjoZ9VKKuobm625XfjmMwPm2P1,The Last Polar Bear,Grinch,christmas,
+2026-12-22T14:00Z,solana,AfWx3GK5sHQp19nBcFPwRrrMakr7tJuJragauzej7MtL,Nvidia Chip Lock,CHIP LOCK,big_brands,
+2026-12-22T14:00Z,solana,BAW35EixN6rHGij2LyjMouuncx5iMLR1M1ENTN35mSqV,The Last Polar Bear,Grinch,christmas,
+2026-12-22T14:00Z,solana,BoiESMTqu5Ph3CzTaHrmtNvjaNVkuDHmaWFZzSXEnDGF,Google | Official Team,Gemini,ai;big_brands,
+2026-12-22T14:00Z,solana,Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump,The Last Polar Bear,Grinch,christmas,
+2026-12-22T14:00Z,solana,EZTXuJkVED7iVSYfqekWQ1qw1ajJ6F1Nf95qea37pump,Crack Dog,CRACK,dogs,
+2026-12-22T15:00Z,base,0xb20000000000000000000046c36ad8e8ff3c706b,Quadra Agent,QUANT,ai,
+2026-12-22T15:00Z,bsc,0x8bdfcd7d1d4354df1954c02d7dbbd6cb5bc67777,4BULL AI,4BULL,ai,
+2026-12-22T15:00Z,ethereum,0x51e1e41bf6f2ad9e7db56f6b4783a591f9378cca,The Last Polar Bear,GRINCH,christmas,
+2026-12-22T15:00Z,ethereum,0xd71153f361701f2bc55eb230d18ca30b06220a0c,The Last Polar Be,GRINCH,christmas,critical_risk
+2026-12-22T15:00Z,solana,6FWWz6LMqCZcr45rj24drJQUQEaYcyUn37jAj6x6qvsp,The Last Polar Bear,Grinch,christmas,
+2026-12-22T15:00Z,solana,7NAYXQPdq5hHykPabrHtkj2cXVm3ABaz1KACskPXEtXF,The Last Polar Bear,Grinch,christmas,
+2026-12-22T15:00Z,solana,7vDSkZJuW4yGQEmDvNHHWkmrhyQNC3u2oGF3wT6Z7Lz9,Trump Savings,TYCOON,politics,
+2026-12-22T15:00Z,solana,9naAQe3TinKMzhTJCC7TrPeHzTc2SLRqn7qGP7wZ3rXq,Paper Inu,PI,dogs,
+2026-12-22T15:00Z,solana,BTjUsGVG6oYaG64v8AMxjMtmnA3di2mxc6dAfac7w13q,The Last Polar Bear,Grinch,christmas,
+2026-12-22T15:00Z,solana,CibNdvsjUKzofNQnTDWLoFRDLhq3duLdZYhbn4iBpump,SANTA EPSTEIN,SEPCOIN,christmas,
+2026-12-22T15:00Z,solana,D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T15:00Z,solana,D8zmqZvXgXYuDq2u3jQPKqFvu9MC1Rzq6KJRSMhbob8P,The Last Polar Bear,Grinch,christmas,
+2026-12-22T15:00Z,solana,FDAdAJ6BkA14CuEaPEJ9JdbuCJgMJ1mcKJksraDv1iS6,Solana Classic,SOLC,crypto_brands,
+2026-12-22T15:00Z,solana,Ft5af5mjUKC5a5fikzrq64RbUrqrmoeQ9pRJqLgFktfH,The Last Polar Bear,Grinch,christmas,
+2026-12-22T15:00Z,solana,HQoTcuRsYfQBojym9QKa4h2f9ChN7k7AZF1DYAGtewKt,The Last Polar Bear,Grinch,christmas,
+2026-12-22T16:00Z,base,0x0b2c1319c6890320f0482ee6b9f17bebd0244d01,Killer Santa,KILLERSANTA,christmas,
+2026-12-22T16:00Z,base,0xb2785609ac3b2b93b43e36cd4d5d612eaf435501,Predict Agent Market,PAM,ai,
+2026-12-22T16:00Z,base,0xe629d10af87a35324a62f2be7d08508d06753611,Predict Agent Market,PAM,ai,
+2026-12-22T16:00Z,bsc,0x51dbd137bdf90e1f234415e60b5495b87ce57777,The Last Polar Bear,Grinch,christmas,
+2026-12-22T16:00Z,solana,49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump,Santa Grinch,SGRINCH,christmas,
+2026-12-22T16:00Z,solana,4VqqkAvs5aswtKUxCuweYoFg7Mnq4D96w3WQFeY8zRRF,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T16:00Z,solana,56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump,MonkeyCoin,Monkey,other_animals,
+2026-12-22T16:00Z,solana,5SLajBc7gR4pPpzhsyQ48znDcN4BHhRhxLjbDyS49TQc,Paper Inu,PI,dogs,
+2026-12-22T16:00Z,solana,6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump,Between Breaths,GRINCH,christmas,critical_risk
+2026-12-22T16:00Z,solana,6xU4ise8AqoixAWS6KJL3WHyHyS9RnEZWVxYN62gpUQy,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T16:00Z,solana,8Qm1MxKiQC5Z7CU7Ptza6somEB8QijAxHKAq5L9FNJut,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T16:00Z,solana,A2TpeqpdM9ehMiQYFf5h9viPc2f7yzdcHXsBQw9PzH1S,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T16:00Z,solana,Abywdi8wPWLEHkT2i5YNE5r5UNTHQhZYtWbDCpQsthw6,Nvidia Chip Lock,CHIP LOCK,big_brands,
+2026-12-22T16:00Z,solana,BNk6v8WpGJnAcXqsgAHJsmwECav3sYHzAhxPa7uMJxr3,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T16:00Z,solana,C2Hg47vHCcMQbo6a169hhhhTTfARW1evQrYT8syu3bmV,The Last Polar Bear,Grinch,christmas,
+2026-12-22T16:00Z,solana,CC71g9Su9ickFBw3ZAh1DffLwnvFpnaCU6MAyQhb3wVe,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T16:00Z,solana,Dm66G5NmkRhhqtYFngxhhWRZVSauU6ypQB1qpuupump,Strategic Oil American Reserve,SOAR,countries,
+2026-12-22T16:00Z,solana,EbqqGZaMnR2eukTHesrPH8mgH6q7KhYFdPiwnDCNpump,SpaceX,SpaceX,elon_musk,
+2026-12-22T16:00Z,solana,FmQ5Gyt4TeQx1zjnfTKfY3PG7jHeT5xPsfF7ZTtcgAjh,The Holy Penguin,Vasya,other_animals,
+2026-12-22T16:00Z,solana,H993gS4o3w1mpnoUxWoLrboN4Mssqr5H8Zce81rcpump,Solana Classic,SOLC,crypto_brands,
+2026-12-22T16:00Z,solana,J4gy8PF19KG14gB6HUKCwRqTVYhuQbkL4UjBwLY1Esuv,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T16:00Z,solana,LJzKrWNPshV7LjWcaFD8BbktztMaXs5PE4ggbNYpump,BitcoinDNS,BDNS,crypto_brands,
+2026-12-22T16:00Z,solana,zFk4B2BZBtwi4aNDiPu7MGKktDbmiwi4BfQHy7Bv9t5,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T17:00Z,base,0x24bddd7abed56e98fb5d80c1621a75591f09cccc,Nesoma Agents,NESOMA,ai,
+2026-12-22T17:00Z,bsc,0xbcb8e55f00000fe2d36e324e893b440539a27777,iShares MSCI Japan ETF,EWJB,countries,
+2026-12-22T17:00Z,solana,2pudBzDPamjabJXd2sKmjZdPSDDtHQcPHNgFJjbRpump,Artist Inu,AI,ai;dogs,critical_risk
+2026-12-22T17:00Z,solana,2s2noyrTjRsFbTuXzNaWx3KXozNwdUmAuzP54486pump,Trump Santa Jet,SANTA FORCE,christmas;politics,
+2026-12-22T17:00Z,solana,4BxNJ2zfCffaCsyb7KrSnvBLDSKupcNVGoCao5anpump,Trump Santa Jet,SANTA FORCE,christmas;politics,liquidity_collapsed
+2026-12-22T17:00Z,solana,5E25LVhfzdEwNCd33RPU3TuERXgcHKdcibHeHPiPAJL7,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T17:00Z,solana,5X1XV5ababJ9kvpBjsDVsgHLzBmgFmTpHQTAp9PLwwyj,The Holy Penguin,Vasya,other_animals,liquidity_collapsed
+2026-12-22T17:00Z,solana,62ETgkYJd3JYqmHe8BYdAQZqNNFctk61Yxs2fkWxQ8dY,MonkeyCoin,Monkey,other_animals,
+2026-12-22T17:00Z,solana,6DbfsvtxesnhhbjwQn2a638N8CrH1dUEuET7my2Vpump,Christmas Shopping Torture,XMASTORT,christmas,critical_risk
+2026-12-22T17:00Z,solana,6F3xTr7CWi8S2dRzvF9K77kuBD5Bb5ru5VxLrwTTDgXo,The Holy Penguin,Vasya,other_animals,
+2026-12-22T17:00Z,solana,7WoJeBeBuLFNWrGAvktdaaVe39pNAGfAPMJ9fmDYaHTX,The Holy Penguin,Vasya,other_animals,
+2026-12-22T17:00Z,solana,7dvJEaDAxwxKqUunztPQxSfUodixxCtmct4yegW78aju,The Last Polar Bear,Grinch,christmas,
+2026-12-22T17:00Z,solana,82QPvCdjcgx1e4NvqiPhvNKw6JXTbWcY8PmYXBdqpump,Trump Santa Jet,SANTA FORCE,christmas;politics,
+2026-12-22T17:00Z,solana,8JxP35jRxU6ASh9Xs4vqijJsWn5fK5a79AfJ4EaYpump,The Last Polar Bear,Grinch,christmas,
+2026-12-22T17:00Z,solana,BJnEPwELBb7jBoL4YJDTKGY7SmTq2Bd9AX2BjgLBowM8,Nvidia Chip Lock,CHIP LOCK,big_brands,liquidity_collapsed
+2026-12-22T17:00Z,solana,BrbFVUYziiyv8J5pGgmoA2fToynYaPa5ZbwhHsQ1zPT,Layer 2 Ethereum,L2E,crypto_brands,
+2026-12-22T17:00Z,solana,C3wUBfjUEW4so97rZNpNrJY6qGJQQK55zXmdNMtLpump,Solana Classic,SOLC,crypto_brands,
+2026-12-22T17:00Z,solana,FWhzVRvjpCyrGsUGFD213rDwLW7vq9NaNpRZmondLseB,The Last Polar Bear,Grinch,christmas,
+2026-12-22T17:00Z,solana,HKmFPfAAmWHEr7MMVn8FtiHYvbcwcGGxye4fMwSgpump,Solana Prime,SOLP,crypto_brands,
+2026-12-22T17:00Z,solana,PreZad18qfPtbxNpMtMuAuX2zVpvkEU8DnJx56faCWd,Figure AI PreStocks,FIGUREAI,ai,critical_risk
+2026-12-22T17:00Z,solana,dwyjhLfS8L8bbWBKgqS3BPRCdPdUCzuJyzMBB1iVYYF,Santa Optimus,SANTAMUS,christmas,
+2026-12-22T18:00Z,base,0xb200000000000000000000108921498ea1bad3af,Quadra Agent,AgentQ,ai,
+2026-12-22T18:00Z,bsc,0x8129bc079e4bd112ed2cb61f82adaae09271814d,Santa Grinch,SGRINCH,christmas,liquidity_collapsed
+2026-12-22T18:00Z,solana,3Wrdx7uiwzCF5cbEVDK5kLbCb441E7ZiQvCv4aUupump,The Last Polar Bear,Grinch,christmas,
+2026-12-22T18:00Z,solana,4DPLRPNrk2F4kGpUu42gabnygZctV6nm6eKtaz7CNSAT,The Last Polar Bear,Grinch,christmas,
+2026-12-22T18:00Z,solana,65gH23yxzE6SGnDmaATJEV3HPCSWX9V5Jiso93LTj91w,Nvidia Chip Lock,CHIP LOCK,big_brands,
+2026-12-22T18:00Z,solana,6V7fHagq8Q5bSiGCX31vAs2q2CfuTJVQPeZaJCpxpump,Solana Wrapped,wSOL,crypto_brands,
+2026-12-22T18:00Z,solana,7BkVQLNCwzLKZZx1SsnargKa2RnTwwFkr3WNqbVKpump,Trump's Party,Xmas Rave,christmas;politics,liquidity_collapsed
+2026-12-22T18:00Z,solana,7yX6gAMUPMxYhSZK9SZy6djHTsuG1eTR9jwkKiktqXxh,The Last Polar Bear,Grinch,christmas,
+2026-12-22T18:00Z,solana,8Px9utYg9s6BhiuQmCv95NfGZkFMFKL3eYQJKeH7pump,Certificate Of Coin,SpaceXCoin,elon_musk,
+2026-12-22T18:00Z,solana,8Q4Ku1nZoK4eqZWmB15iEiTjAtMU3N6ZDNNKzoWLpump,Santa Claus,Santa,christmas,liquidity_collapsed
+2026-12-22T18:00Z,solana,AzrRYio6yXQtq2UxoWAPhiFayGWqLZJPiktHRuT3pump,Builder Trump,Builder,politics,
+2026-12-22T18:00Z,solana,CHNWecWSHKDxBAXRv2njZDA2cZN4xDaZ6v7ae3nasnr4,Solana Robinho,SOLR,crypto_brands,
+2026-12-22T18:00Z,solana,DPrfaqpwisxAjpo4Ai3rALXB6STZMmQdPHDfmP9JiRRc,Solana Classic,SOLC,crypto_brands,
+2026-12-22T18:00Z,solana,F6LB3aTfySzkeRhWyuUL2AP3imEQnzg2ZvBhYr6Zpump,Trump's Party,Xmas Rave,christmas;politics,
+2026-12-22T18:00Z,solana,HVePk27BnKp3GHPLCT2fEvTs7Grs3hDY4jqRSFRkpump,The Amazon Monkey,ELIZABETH,other_animals;big_brands,
+2026-12-22T18:00Z,solana,HcJDihb62DZo7pPEQEPqk5vNvWSYuFVRXXnwV1gQpump,The Last Polar Bear,Grinch,christmas,
+2026-12-22T18:00Z,solana,J3U8hN3w8oKSdrat632o2ZVEcmoyPYpqFxcAnC59pump,Frosty the  Christmas Snowman,SNOWMAN,christmas,
+2026-12-22T18:00Z,solana,iRjyPzC7x2UJNmk36ezrrLKXr7ca2UFoh5qY16znHNH,The Last Polar Bear,Grinch,christmas,
+2026-12-22T18:00Z,solana,nTAo5qzf4ruj3KLg3tL9ZsTiKT8XKBYpUJFu5bVpump,Santa Claus,Santa,christmas,
+2026-12-22T19:00Z,ethereum,0xf709f6e1b7467d24934feb2ff2abcc69586bad54,The Last Polar Bear,Grinch,christmas,
+2026-12-22T19:00Z,solana,BEp8fv1mnGBe8S459jLmoNehRQPY82gwx9CWBZ9Bpump,Xora AI,XORA,ai,
+2026-12-22T19:00Z,solana,H5HtJxikFexiRqyHnaJVKyKxAYXLPsh2BidAT8Wnpump,Bitcoin Classic,BTCC,crypto_brands,critical_risk
+2026-12-22T19:00Z,solana,HVMAfzVtqoFB2z95w1wJnmmx7k8NBSwgXVD3AQkrpump,claude's company,c/c,ai,liquidity_collapsed
+2026-12-22T20:00Z,base,0x76f7674aa43801a9403b55e7c314b247a32ecba3,MoonX,MNX,get_rich,
+2026-12-22T20:00Z,base,0xb200000000000000000000f10a457134a901281a,MoonX,MNX,get_rich,
+2026-12-22T20:00Z,solana,2c8wT5f6vqWErrgitkJFyTwS6r1pgn56WjGkuw22pump,Trump Xmas Duo,Trump Xmas,christmas;politics,
+2026-12-22T20:00Z,solana,2yne4GCea3EeLb1cGaCog75hJFsSA2xkobt3ZUuRpump,The Last Polar Cat,Grumpy,cats,
+2026-12-22T20:00Z,solana,3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump,Bitcoin Classic,BTCC,crypto_brands,
+2026-12-22T20:00Z,solana,5UWAWzr1n2Zpany1mX1PNEEkcthdGeV4SQrgBNiFpump,The Last Polar Bear,Grinch,christmas,
+2026-12-22T20:00Z,solana,5ytzr5LQy5FCCh7hMt8SshpRxvT4FWKsurGkrU2WecAc,Solana Classic,SOLC,crypto_brands,
+2026-12-22T20:00Z,solana,6AehuhdxaPMGRX66U4KpDmnTadQ5z368M5VQXnWSpump,Recursive Super Inu,RSI,dogs,
+2026-12-22T20:00Z,solana,6cgw9gkCXVmbh81sxdijQw9XgNdJqrAC28b7grcipump,The Last Polar Cat,Grumpy,cats,
+2026-12-22T20:00Z,solana,7xszbrrhrjdGGHPUy5UaQvXdun42qj2o4H1tniMzpump,MoonGoat,MGOAT,get_rich,
+2026-12-22T20:00Z,solana,9eYDyechVNnyjrEiBpB63JmM6jNfjhrNfJsPCPakpump,Santa Claus,Santa,christmas,
+2026-12-22T20:00Z,solana,ARzu6h3VjFGHTPMty3PttJoFCqUZDSw6QMFpBcb9LSyn,Anthropic AI,Anthropic,ai,
+2026-12-22T20:00Z,solana,BTCWP3DKgQqAog2nKt1npTjNzH8QcQz1XTYRKQJBr27Q,Bitᴄᴏin,BTC,crypto_brands,liquidity_collapsed
+2026-12-22T20:00Z,solana,BUSycnHrfEQXetbH2MYbPwvKfnqoxuN7TJWn7h4rpump,Dogecoin⁠,DOGE,dogs,
+2026-12-22T20:00Z,solana,Ct6kEwPdArhuuukFsNajnSwNHH1Erunzm75NfCFdpump,Quantum Inu⁠,QI,dogs,
+2026-12-22T20:00Z,solana,Dp9CizBRf4FtwiRnNhu3mipwga1dV3vYk9D32TZtpump,RogueInu,RI,dogs,
+2026-12-22T20:00Z,solana,Dv26UNvBGhKjcUGSTCcqau89jgiXNzADRfqGx6Lwpump,Rogue Super Inu,RSI,dogs,
+2026-12-22T20:00Z,solana,F4zDkgRifoiVoom3AvGFnwVyXxDH8XG3ggf4aADBpump,Santa Claus,Santa,christmas,
+2026-12-22T20:00Z,solana,FAH5EYdTkJjTyHsSBZbe3UD2fYSWq6hC67Pjdaqzpump,elon-san,ELON-SAN,elon_musk,
+2026-12-22T20:00Z,solana,GBE86LckYz9QM6sCvfCdUUFgpWzK7xro9xi3wXmPpump,Nietzschean Claude,Claude,ai,
+2026-12-22T20:00Z,solana,GXgkvnjPipxee6c8ce3C1VgsxrongH3Z36A5nEGLpump,OG Polar Bear,Grinch,christmas,
+2026-12-22T20:00Z,solana,GZduXsd2QUFkwVPJGaFCUGK2UJ5qKDbHrARNbDcgpump,Santa Claus,Santa,christmas,liquidity_collapsed
+2026-12-22T20:00Z,solana,HW9nGmaNSjz1RD3Sbi5NKDmRJKUS48t85jsxVFMLbtcf,Post-Quantum Cat,PQC,cats,
+2026-12-22T21:00Z,ethereum,0x760a9667838f0e155e42d688ced033a0aafd4713,The Last Polar Bear,Grinch,christmas,critical_risk
+2026-12-22T21:00Z,solana,28Jrkofy6b7gfbiYA23Ko8rAVWnpwsYXjPzju9AZpump,grok bot group book,grokbook,elon_musk,
+2026-12-22T21:00Z,solana,5aLvBdMYLRNHdLJVBrtFgLZdDPmmKSXJ2L4qQwMEvYY1,Privacy Horse,pHORSE,other_animals,
+2026-12-22T21:00Z,solana,779FRQj4tHYm6FX1SZ7iAzAgGWwzsgjdYcTmxDQ5pump,Solana2,SOL2,crypto_brands,
+2026-12-22T21:00Z,solana,Aon8cZqmf1uamYswqCM5mxc3MYYn2gVqhxrTCvxtLVWk,Tachyon Cat,TCAT,cats,
+2026-12-22T22:00Z,base,0x81d1e99094ed67eead0ad17b59641efd977cffa3,Christmas The Stonks,CHRISTMAS,christmas,
+2026-12-22T22:00Z,base,0xb2000000000000000000008501b13360000cb2ec,Coinbase Wrapped ZEC,cbZEC,crypto_brands,
+2026-12-22T22:00Z,ethereum,0xa2e3356610840701bdf5611a53974510ae27e2e1,Wrapped Binance Beacon ETH,wBETH,crypto_brands,
+2026-12-22T22:00Z,solana,2FF6q3Ji7HxzvpRqmzDZf7boGzb5FnBK5J2KpxAgkDQP,sophisticated cat,SCAT,cats,
+2026-12-22T22:00Z,solana,2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv,Anonymous Shiba,ZSHIB,dogs,
+2026-12-22T22:00Z,solana,374JBsRTJNZnwGcvyCwZQx1X1jAWrmaeavUkzYNTpump,Sophisticated cat,scat,cats,
+2026-12-22T22:00Z,solana,3SY5kUvWHYh5G4myrAzsRNwEwv8XPQeKXw5VzPXcpump,Frosty the  Christmas Snowman,SNOWMAN,christmas,
+2026-12-22T22:00Z,solana,3ZRcKuJVFrEefnESj9QzsZ8Wpni96Y4YLGC7Sop51iWj,The Last Polar Cat,Grumpy,cats,
+2026-12-22T22:00Z,solana,4d9FEAmYMeQ7Ttebjfo7wr6njQkGY3UWbYMJ6svKpump,Santa Claus,Santa,christmas,
+2026-12-22T22:00Z,solana,5EqqG2FxpJpL4eVetAi9auoTjQ8J1hBu7inFDJ8WPvL,Solana Classic,SOLC,crypto_brands,
+2026-12-22T22:00Z,solana,6KPSUxSUYfZ9kQETjt5u4s9Rwqo4sHaJGBtNQq3Fpump,Sophisticated Inu,SI,dogs,
+2026-12-22T22:00Z,solana,6Xyi8XteR74nnpS1QvJq73c4KR5o14u5AzFvqMSP54eQ,GRINCH,Between Breaths,christmas,
+2026-12-22T22:00Z,solana,6roJuwpYH814rXR3igX3sfGruKh29URbXQdYpmyPpump,Santa Hat Strategy,SSTR,christmas,
+2026-12-22T22:00Z,solana,7o5YjUZ8JVnRatJutvXbXtL61PeyT4kJLRdKhuXjpump,Trump's Party,Xmas Rave,christmas;politics,
+2026-12-22T22:00Z,solana,8b95ykh7C4QNjDuq5YrGSgkHLnyGJsLvi81VjyWX3TTp,Solana Classic,SOLC,crypto_brands,
+2026-12-22T22:00Z,solana,DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW,Post Quantum Inu,KISHU,dogs,
+2026-12-22T22:00Z,solana,EL7kBssXVNoW8MkTjXn6rgEcwaCxyGvaEhBHtSgSqubm,Santa Hat Strategy,SSTR,christmas,
+2026-12-22T22:00Z,solana,EXsWSyrDRN4tJfTcPVWjRcuFQBsmieUt1ZoCjtfepump,Trump Xmas Duo,Trump Xmas,christmas;politics,
+2026-12-22T22:00Z,solana,FQBbimv7oydAn8VkKyHmjxfawGD2nJ4CBnFBuomvoYJS,The Last Polar Bear,Grinch,christmas,
+2026-12-22T22:00Z,solana,G6Vh221Q9bpBBSjSU8aa9rRUTCGWh72CPeRyGwULpump,AI cure cancer,AIDOCTOR,ai,
+2026-12-22T22:00Z,solana,GK7dP5r5HDrcBkebh1bPuVtAK37JJu9qxzLcyEQvsjN5,Solana Classic,SOLC,crypto_brands,
+2026-12-22T22:00Z,solana,HzQuef6ZCbZbyTCUk184LUi7ZeqhwYnws5UAnJnvpump,Christmas Ass Token,CAT,christmas;cats,critical_risk
+2026-12-22T22:00Z,solana,J3uHkio3Ne9VsA8eEmhrbBgYk1hVWcW3fzrY72Kqpump,Spacexcat,scat,elon_musk,
+2026-12-22T22:00Z,solana,ZBCRpPjwDxEtcyWVR4xXGhVMhJxwAD81s4WUQGj3Zzw,Between The Privacy Horse,Dario,other_animals,
+2026-12-22T22:00Z,solana,ss7a9MsSJg3vDL1sbzZeHEPWz3v4jiiYkT8qZy7pump,Public Cat,pCAT,cats,
+2026-12-22T23:00Z,bsc,0x5d8122ae2d3bf7613791e09719e084df32df97a5,Bonk Rich🏆,BONK🏆,dogs;get_rich,
+2026-12-22T23:00Z,ethereum,0x4911645f55b4506a1820202aa0e92bd14e729223,Pepe's Christmas,PEPEMAS,christmas;frogs_pepe,
+2026-12-22T23:00Z,solana,2gAjYWfmi3FnN6fLfRturuRzfSzkroR62sTdE2Kqpump,Pepe Classic,PEPEC,frogs_pepe,
+2026-12-22T23:00Z,solana,3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE,Anonymous Inu,ZINU,dogs,
+2026-12-22T23:00Z,solana,4NZF1KDFv6Dv3Z9ZsQJ5y28NqWLAQNgvQtiDyjYGpump,POst quantum dog,PQD,dogs,
+2026-12-22T23:00Z,solana,4uxP6Vx5cMjfaRGw7urZd1BdxcL84pXtB17AKhSRpump,Post Quantum Inu,KISHU,dogs,
+2026-12-22T23:00Z,solana,6ZJX3jxCnFx139JiLrhiDZTQgY4bJEEL8xXJXpiBd4vB,Post Quantum Inu,KISHU,dogs,
+2026-12-22T23:00Z,solana,78fi3rJy6Sm3iChqJk8JscoV8mnDLaCYF9b1UYBR1VRi,Anonymous Shiba,ZSHIB,dogs,
+2026-12-22T23:00Z,solana,7crQfx8QoF9XMCf6QVdznGW9mwARn31uf1kTZRvqpump,secret inu,SI,dogs,
+2026-12-22T23:00Z,solana,93KngaxMX3eh2jgpcK5KunA5USkUU5VMT6m7BSDettFd,Post Quantum Inu,KISHU,dogs,
+2026-12-22T23:00Z,solana,AQWq1hmZxCuPrd7RGBYCdAbLcHeApxrjwvwfYDoHpump,Christmas Tree,XMASTREE,christmas,
+2026-12-22T23:00Z,solana,B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU,dog in hood,dih,dogs,
+2026-12-22T23:00Z,solana,BBnRGx8HiiXcu7EqRFynFEtKzqCNiGdq3TdR4gGTzbt1,Santa Hat Strategy,SSTR,christmas,
+2026-12-22T23:00Z,solana,BvjmNk2AZb6Gz3iyTuV9J1tVTsoRJcmpxPrM9qQwpump,Merry Christmas,Christmas,christmas,
+2026-12-22T23:00Z,solana,CbvCq3gPUNpbd9D5er7KA4e3dPSEACg76w6tva9xcPvS,Post Quantum Inu,KISHU,dogs,
+2026-12-22T23:00Z,solana,D5foSgtU54QtguyCNiAG6B85wc2pixnwpDmeshkFpump,Neuralink Blindspot,Neuralink,ai,
+2026-12-22T23:00Z,solana,E5kmLaVdjYD8nSGFFbvJen3ecggbHXNNRhRSnbYpump,SANTA CLAUDE,DARIO,christmas;ai,
+2026-12-22T23:00Z,solana,EYEQaPEneEWTS2E6A7ju14BBBuS6kqz3E2JFbJLRcodK,POst quantum dog,PQD,dogs,
+2026-12-22T23:00Z,solana,Edo8WMGj3ydGHc5qjNyaDwFEMDtk41TLUBpdFmdbfP6M,The Last Polar Bear,Grinch,christmas,
+2026-12-22T23:00Z,solana,EfuZQXv8vKwSQVUKga39SMzN9fuNNpQBPWZRXa6RSrL9,Santa Hat Strategy,SSTR,christmas,
+2026-12-22T23:00Z,solana,Fnsw8wgHkgLixMGAh4mNX4KtqXdNGL25CjaHcsPJ6NHU,CHECK CAT,CHECKCAT,cats,critical_risk
+2026-12-22T23:00Z,solana,Fu514qbq1kTsDApkfDcwER1sN3dCsv37njjJM2G6q6uC,Post Quantum Inu,KISHU,dogs,
+2026-12-22T23:00Z,solana,G9uh3WuNi4KR4fVzeBHq2e2TGXgzZz5M9UGo3r6bpump,Trump's Party,Xmas Rave,christmas;politics,
+2026-12-22T23:00Z,solana,GNsJQ4WyAninXnHCowBweeU7ehow2Bkx7p2m3PQjeSpc,The Last Polar Bear,Grinch,christmas,
+2026-12-22T23:00Z,solana,GZhtLyjrFxif8Q9CbTtvZvJsScnRhkDkcsKH7c1vpump,Christmas Is Coming,CHRISTMAS,christmas,
+2026-12-22T23:00Z,solana,H6oYvX1LepTbrWQq9hQFRdmnWDgK2m8sGXQC5wKfpump,Trump's Party,Xmas Rave,christmas;politics,liquidity_collapsed
+2026-12-22T23:00Z,solana,H8rmcsUbbdohSyvdymMw5LvazwhrZ27ihtNArMad7sWQ,The Last Polar Bear,Grinch,christmas,
+2026-12-22T23:00Z,solana,HJLLdxhcdLh4qzePBgDvchT1Ln7L5XFeBGytz29UKoq2,Post Quantum Inu,KISHU,dogs,
+2026-12-22T23:00Z,solana,HMemCX6dg7srG5pyTanZnfjKU9pitukZx3vifQZxpump,Anonymous frog,ZPEPE,frogs_pepe,
+2026-12-22T23:00Z,solana,HU4qwGZuqNzuTmfd1Q5k7WnDPh59WH2dA4YBXDMvrC6F,Christmas Ass Token,CAT,christmas;cats,
+2026-12-22T23:00Z,solana,HzEKQpgjziz9dj8MsMURT2Rq8FxReyks7V5aW55azfvu,Momma Cat,MOMMA,cats,
