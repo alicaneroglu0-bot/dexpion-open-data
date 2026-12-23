@@ -3537,8 +3537,10 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-19,binance_cz,bsc,0x4c896a67d1c1d8babc8c175b19741fd150127777,币安链bsc不打烊正版,币安链,0,liquidity_collapsed,
 2026-12-19,binance_cz,bsc,0x4f98f4235e84a8d331b8b1b24bb1c6c96f207777,14K Gold CZ Sun,CZSun,0,none,
 2026-12-19,binance_cz,bsc,0x5e84ab011dc83cac903a884ef075930a204c4d0c,BinanceCat,BINA,0,liquidity_collapsed,
+2026-12-19,binance_cz,bsc,0x6fe68f92447fac1a4de85b89138b82309db08e8a,善绵绵,币安不打羊,0,liquidity_collapsed,10.6
 2026-12-19,spacex,bsc,0x709473264a2d819c744c81985f73322a0d867777,The SpaceX Ape,Djungelskog,0,liquidity_collapsed,-84.0
 2026-12-19,binance_cz,bsc,0x80b3eb766d6076ce6b17a488b8bcddb3ddaac057,币安羊,币安羊,0,liquidity_collapsed,
+2026-12-19,binance_cz,bsc,0xa81450737f3fbe8c43c6f851cdb2546aa0b4fcce,善绵绵,币安不打羊,0,liquidity_collapsed,75.4
 2026-12-19,binance_cz,bsc,0xcdff00e41597d6df526728b6589a24fdbc050164,币安支付,币安支付,0,critical_risk,
 2026-12-19,elon_musk,bsc,0xf000552bfb87952d38d1c8e1c402f5ab48f96808,ElonMusk,ElonMusk,0,liquidity_collapsed,
 2026-12-19,elon_musk,bsc,0xf30d2a828bbd8e9bf46fbaf8a814c23dc6907777,埃隆·马斯克,埃隆·,0,none,
@@ -3747,7 +3749,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-21,spacex,solana,HPdH87ZGN4Kt5YDHhb26ExiWMFxVWyaGDsmzyUdvdgZE,SPACEX GIFT,SPACEX GIFT,0,none,
 2026-12-21,trump,solana,HepDEMG9tJQrNAxu74WvfQNUe3eiAYqTVeKfDMmGEbJW,Trump Account,ROCKETSHIP,0,none,
 2026-12-22,coinbase,base,0xb200000000000000000000dce95bc20fbcd24d01,Coinbase Duck,DUCK,0,none,
-2026-12-22,trump,base,0xeaf94ea398b66f65a414ed746eaf96ca5833a655,OFFICIAL BARRON,BARRON,1,liquidity_collapsed,
+2026-12-22,trump,base,0xeaf94ea398b66f65a414ed746eaf96ca5833a655,OFFICIAL BARRON,BARRON,1,liquidity_collapsed,-100.0
 2026-12-22,binance_cz,bsc,0x00a8b33a1ce0044aebb1cc8b72e3b3c21a0b7777,Binance Goat,BNBGOAT,0,none,
 2026-12-22,elon_musk,bsc,0x064676cc5709e588da336abda4e85732762d6688,ElonMusk,ElonMusk,0,liquidity_collapsed,
 2026-12-22,binance_cz,bsc,0x3f2d3a32dc95f7135f26c99481cfa9bcaa56c8bc,Binance Classic,BNBC,0,none,-62.0
@@ -3803,16 +3805,23 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-22,spacex,solana,J3uHkio3Ne9VsA8eEmhrbBgYk1hVWcW3fzrY72Kqpump,Spacexcat,scat,0,none,
 2026-12-22,nvidia,solana,JCKa6XdN1KaYX17cRmFpKduAN46jNFPdm7mgfZ2E16D4,NVIDIA MEME Token,NVIDIA,0,none,
 2026-12-23,spacex,base,0x0bf817f87a5f789c12b5183c18ef82531fc79664,SpaceX,SPCX,0,none,
+2026-12-23,openai,base,0x7b7dc3584a9be2ef0dd5360218dcef42dd64fb07,OpenAI,OpenAI,0,none,
+2026-12-23,binance_cz,bsc,0x39910c31b1b4a9ade424ac65a6bc162f52ab7777,Binance Quantum Cat,BQC,0,none,
+2026-12-23,trump,ethereum,0xb590edda6d635401089ab465da2d620df538e43c,Trumpcoin,TRUMPCOIN,0,honeypot,
 2026-12-23,elon_musk,ethereum,0xc2fcaeafe1a4a780702cbbedd55d6cacd75ffab7,ELONMAS,ELONMAS,0,none,
 2026-12-23,nvidia,solana,3fZ7wgRmqmgZUS34JPKp4zWubtT7xYxJw3HBmb2kpump,The Nvidia Bull,NOAH,0,none,
+2026-12-23,xai_grok,solana,5KbnvZmPc1mst5GkuQ4gwmsBKnw8UJ6s2nZVYopWpump,GrokCity,GrokCity,0,none,
 2026-12-23,trump,solana,5cmpTfiNseG5qqLP4S4RWyLG9hp3MKHSPofs5RSTpump,Trumpmas,TRUMPMAS,0,none,
+2026-12-23,trump,solana,6NJgTNpuPNy2yQXF6rwyVkuoJxaPsE6DX5FS9mn3w3QR,MELANIA TRUMP,MELANIA,0,none,
 2026-12-23,trump,solana,6NcdhMQ7pWuWraAMXEHBnHZ3GvMSkckx4MSfNu6Bpump,Melania Trump,Melania,0,none,
 2026-12-23,trump,solana,AMm8ziKJeg7Y8f5MunizaPv5WBAM7duoJjHXRcUupump,Trump Santa Jet,SANTA FORCE,0,none,
+2026-12-23,trump,solana,B23NmoYZP8xXQyTxxnGJ6dfDPCHBpgfJiz7DYkdRpump,MELANIA TRUMP,MELANIA,0,none,
 2026-12-23,nvidia,solana,BdgyvfPJsCkvsXCTF45K8iHFZ3rNX3mKJvGarVM9S1Vb,Nvidia Chip Lock,CHIP LOCK,0,none,
 2026-12-23,elon_musk,solana,DWhQBUMpWYpSiproW8719qauKpRxXTx9nPb122DZpump,Elon's New Dog,PEARL,0,liquidity_collapsed,
 2026-12-23,trump,solana,DmQVgTg9MceoHsCPd2XBVGeJCWKQ2c46MdW6t6rbpump,Trump Santa Jet,SANTA FORCE,0,none,
 2026-12-23,trump,solana,DtRW64pdp5npp3sjCEUsb7D55NNPCQBH8UCWourrpump,Trump Santa Jet,SANTA FORCE,0,liquidity_collapsed,
 2026-12-23,trump,solana,EJmYfbJjGXzEkBoVKvQfi3w9mcBQAtsjgdk5YxoPy2sL,Melania Trump,Melania,0,none,
+2026-12-23,xai_grok,solana,Fn6C1XMJvDtyrhqtG8TH4dRkjgcvRnJK11LqPacBRspM,GrokCity,GrokCity,0,none,
 2026-12-23,trump,solana,GRQPk7sjjBnGeekcecjDozWdSpUsdjUjeP7cayc1pump,Trump Santa Jet,SANTA FORCE,0,liquidity_collapsed,
 2026-12-23,trump,solana,HZBFkdxrkTMa3WP3jNrVzNWg5RuuRCAhosTzjZYspump,Trump Santa Jet,SANTA FORCE,0,none,
 2026-12-23,trump,solana,nppxMEVzT4a2Y4WDy7E1ux6GLWuciYDfjgKSdeapump,Trump Santa Jet,SANTA FORCE,0,none,
