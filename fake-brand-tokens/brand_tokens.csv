@@ -3243,7 +3243,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-15,vitalik,ethereum,0x1694957c722753132a5b05d38a4bde50f7c56eca,Vitalik WarTime,WARTIME,0,none,-97.2
 2026-12-15,vitalik,ethereum,0x5e594fed242c0117ad3779a1fc4eec3156a81e6d,Vitalik War Mode Coin,VWMCOIN,0,liquidity_collapsed,
 2026-12-15,elon_musk,solana,22dUDDD6nXsSKBPifdjbE1uDA8ErmA6UVLi5CuXaL4Ev,ElonMuskCoin,EMC,0,liquidity_collapsed,
-2026-12-15,openai,solana,26cq2Viiam2KDyziuinJQ4AfKkVVxQZZ5MuKfRjH34dQ,ChatGPT,ChatGPT,0,none,-92.7
+2026-12-15,openai,solana,26cq2Viiam2KDyziuinJQ4AfKkVVxQZZ5MuKfRjH34dQ,ChatGPT,ChatGPT,0,no_market,-92.7
 2026-12-15,nvidia,solana,2iCJnVmugFzcNyAzR7VKjUaeM29exrswwLGE3FX1ZZ7L,NVIDIA MEME Token,NVIDIA,0,liquidity_collapsed,
 2026-12-15,trump,solana,2mxUgjBsTWyPEgxcCQR3f9dgfR5EdBtc3YwMyyabpump,BARRON Trump,BARRON,0,none,-95.4
 2026-12-15,disney,solana,32gPnQiZWT76LUrYgzz6o23iT1pSonwvAXwbYP1byzxi,DisneyWorld,DISNEY,0,none,
@@ -3628,6 +3628,7 @@ first_seen,brand,chain,token_address,name,symbol,claims_official,dexpion_flag,ch
 2026-12-19,elon_musk,solana,PUSUUcoh9khs65gtCmrBtMUojvP951kW3iU1knaBbb2,Elon Musk Metacoin,Rocketman,0,none,
 2026-12-19,pokemon,solana,QYGzYeteWbVDLuMd4V4Zi93T8DNsQfcafEsnPn86oct,Pokémon,Pokémon,0,liquidity_collapsed,
 2026-12-19,elon_musk,solana,StLZdxcedHxWQDFnU42a1FUykNqCqCLs2YAMK28pump,Elon Says Bug,BUG,0,critical_risk,
+2026-12-20,binance_cz,bsc,0x39346208b669df59d90114f0dce11689e8ad6c44,币安基金会,币安基金会,0,critical_risk,
 2026-12-20,binance_cz,bsc,0xb8b313f02d4f02cf63fa98e3b5f3c915239e4f05,币安不打羊,币安不打羊,0,critical_risk,
 2026-12-20,binance_cz,bsc,0xb8d3c90659d86142a74346b29d1c1864ec414444,币安不打羊,币安不打羊,0,liquidity_collapsed,
 2026-12-20,vitalik,ethereum,0x0d02409daabb89eb270bdd90264313328590b0cb,Vitalik's Family Dog,Strelka,0,critical_risk,-100.0
