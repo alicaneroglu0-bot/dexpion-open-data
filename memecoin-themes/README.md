@@ -42,30 +42,30 @@ popular culture: Christmas, Donald Trump, Elon Musk, AI, dogs, cats, frogs. This
 Dexpion's scanner found on **Solana, BNB Chain, Base and Ethereum** since 2026-11-16, matches its on-chain name and
 symbol against 14 themes, and adds what Dexpion measured on it afterwards.
 
-**52,337 new tokens** (9,613 with at least one theme) · updated daily · last update 2026-12-23 UTC · CC BY 4.0
+**53,573 new tokens** (9,904 with at least one theme) · updated daily · last update 2026-12-24 UTC · CC BY 4.0
 (credit: "Source: Dexpion")
 
-Settled weeks (each token at least 7 days old): honeypot or critical risk 13.1% of all new tokens,
-liquidity collapsed 19.8%.
+Settled weeks (each token at least 7 days old): honeypot or critical risk 13.0% of all new tokens,
+liquidity collapsed 19.9%.
 
 | Theme | Tokens (settled weeks) | Honeypot / critical risk | Liquidity collapsed |
 |---|---|---|---|
-| Dogs | 1,878 | 9.9% | 16.5% |
+| Dogs | 1,866 | 9.9% | 16.5% |
 | Cats | 1,162 | 13.4% | 18.2% |
-| Crypto names | 972 | 13.7% | 20.1% |
-| AI | 774 | 13.4% | 19.8% |
-| Elon Musk | 622 | 14.0% | 18.0% |
-| Other animals | 519 | 10.4% | 20.2% |
-| Frogs / Pepe | 395 | 10.4% | 19.2% |
-| Get-rich slogans | 380 | 10.8% | 21.8% |
-| Christmas | 375 | 13.9% | 17.3% |
-| Politics | 298 | 7.4% | 35.9% |
-| Big companies | 279 | 15.4% | 10.0% |
-| Countries | 271 | 16.6% | 18.1% |
+| Crypto names | 967 | 13.8% | 20.2% |
+| AI | 769 | 13.3% | 19.9% |
+| Elon Musk | 620 | 14.0% | 18.1% |
+| Other animals | 515 | 10.5% | 20.2% |
+| Frogs / Pepe | 392 | 10.5% | 18.9% |
+| Get-rich slogans | 377 | 10.9% | 21.5% |
+| Christmas | 373 | 13.9% | 17.4% |
+| Politics | 296 | 7.4% | 36.1% |
+| Big companies | 276 | 15.6% | 9.8% |
+| Countries | 269 | 16.4% | 18.2% |
 | New Year | 28 | - | - |
 | Sports | 7 | - | - |
 
-Christmas tokens per week (share of all new tokens): 2026-11-16: 89 (0.8%), 2026-11-23: 78 (0.8%), 2026-11-30: 102 (1.1%), 2026-12-07: 106 (1.1%), 2026-12-14: 325 (3.2%), 2026-12-21: 201 (6.5%).
+Christmas tokens per week (share of all new tokens): 2026-11-16: 89 (0.8%), 2026-11-23: 78 (0.8%), 2026-11-30: 101 (1.1%), 2026-12-07: 105 (1.1%), 2026-12-14: 324 (3.2%), 2026-12-21: 285 (6.3%).
 
 ## Files
 
