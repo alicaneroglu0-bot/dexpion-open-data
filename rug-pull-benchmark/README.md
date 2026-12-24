@@ -28,8 +28,8 @@ configs:
 Labelled entries of new DEX tokens on Solana, BNB Chain, Base and Ethereum: what we measured when we first recorded a
 token, and what happened to it next. Built for research on early detection of collapsing tokens.
 
-- 29,331 entries in 4 weeks, updated weekly (last week: 2026-12-07), generated 2026-12-22
-- Labels: crashed 50%+ by 72 h 39.4%, dead by 72 h 22.2%, flagged within 7 days: critical risk 11.6%, honeypot 0.0%, liquidity collapse 4.3%, no market 4.4%
+- 21,364 entries in 3 weeks, updated weekly (last week: 2026-11-30), generated 2026-12-24
+- Labels: crashed 50%+ by 72 h 40.4%, dead by 72 h 22.4%, flagged within 7 days: critical risk 12.3%, honeypot 0.0%, liquidity collapse 4.3%, no market 4.0%
 - Source: [Dexpion](https://dexpion.com/en/) · licence CC BY 4.0 (credit "Source: Dexpion")
 
 The weekly outcome tables without labels are a separate dataset: [Dexpion/dexpion-new-token-outcomes](https://huggingface.co/datasets/Dexpion/dexpion-new-token-outcomes).
@@ -49,6 +49,9 @@ will memorise tokens. We recommend a time split: train on earlier weeks, test on
 `lp_locked_pct`, `top10_pct` (share of supply in the ten largest wallets), `holders`, `rsi_14`, `from_24h_high_pct`,
 `ema20_gap_pct`, `green_candles_12h` (from hourly candles), `dexpion_score` (our opportunity score, 0–100), `group`.
 Empty means not measured; never read an empty value as zero.
+
+**Correction (25 December 2026):** `top10_pct` on Solana was too high until 17 December, because the pool's own token account was
+counted as a wallet. Entries from before 18 December now use the Binance reading, or are empty where there is none.
 
 ## Labels (measured later)
 
@@ -77,7 +80,6 @@ with public security scanners). `liquidity_collapsed`: liquidity under $1,000 wh
 - `data/benchmark-2026-11-16.csv` (6,300 rows)
 - `data/benchmark-2026-11-23.csv` (7,084 rows)
 - `data/benchmark-2026-11-30.csv` (7,980 rows)
-- `data/benchmark-2026-12-07.csv` (7,967 rows)
 
 ## Citation
 
