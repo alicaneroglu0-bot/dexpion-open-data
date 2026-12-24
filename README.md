@@ -60,7 +60,7 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**29,334 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-24 19:58 UTC · CC BY 4.0
+**29,334 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-24 22:56 UTC · CC BY 4.0
 
 ## Explore this data without code: Dexpion Data Desk
 
@@ -110,7 +110,7 @@ or with pandas only: `pd.read_csv("hf://datasets/Dexpion/dexpion-new-token-outco
 | buys_1h | number | buy transactions in the hour before entry |
 | sells_1h | number | sell transactions in the hour before entry |
 | lp_locked | 0 / 1 | 1 = at least 95% of LP locked or burned, 0 = not, empty = unknown |
-| top10_pct | number | share of supply held by the 10 largest holders at entry, % (provider data) |
+| top10_pct | number | share of supply held by the 10 largest holders at entry, % (provider data); corrected 25 Dec 2026, see below |
 | holders | number | holder count at entry (provider data) |
 | change_4h_pct | number | price change 4 h after entry, % |
 | change_24h_pct | number | price change 24 h after entry, % |
@@ -123,6 +123,10 @@ or with pandas only: `pd.read_csv("hf://datasets/Dexpion/dexpion-new-token-outco
 | fresh_wallet_pct | number | supply share held by newly created wallets at entry, % (provider data) |
 | dev_pct | number | supply share held by the deployer wallet at entry, % (provider data) |
 | sniper_pct | number | supply share held by wallets tagged as snipers at entry, % (provider data, often empty) |
+
+**Correction (25 December 2026), `top10_pct` on Solana.** Until 17 December our Solana reading counted the pool's own token
+account as a holder, so the share was too high. Entries from before 18 December now carry the Binance reading instead, and are
+empty where there is none. Other chains and all other columns are unchanged. If you used this column earlier, please reload it.
 
 Empty = not measured. A token can appear on more than one day (same `chain` + `token_address`). Token names are left
 out on purpose, and a row is a measurement, not a verdict on any project: an outcome says what the price did, not why
