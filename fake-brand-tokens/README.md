@@ -40,18 +40,18 @@ Nvidia, Binance, Apple, MrBeast and more. **None of them is affiliated with that
 counts the ones Dexpion's scanner found on **Solana, BNB Chain, Base and Ethereum** and what we measured on them
 afterwards: honeypot and critical risk findings, liquidity collapses and the 24 hour price result.
 
-**3,917 tokens** since 2026-11-10 · updated daily · last update 2026-12-25 UTC · CC BY 4.0 (credit: "Source: Dexpion")
+**3,974 tokens** since 2026-11-10 · updated daily · last update 2026-12-26 UTC · CC BY 4.0 (credit: "Source: Dexpion")
 
 | Name used | Tokens | Honeypot / critical risk | Liquidity collapsed | Fell 50%+ in 24 h |
 |---|---|---|---|---|
-| Elon Musk | 842 | 78 | 103 | 81.8% |
-| Donald Trump & family | 608 | 34 | 152 | 90.5% |
-| Binance / CZ | 451 | 73 | 74 | 48.8% |
-| xAI / Grok | 377 | 21 | 67 | 71.9% |
-| Nvidia | 368 | 35 | 72 | 57.9% |
-| SpaceX | 282 | 40 | 52 | 71.0% |
-| Tesla | 195 | 29 | 35 | - |
-| Google | 114 | 6 | 38 | - |
+| Elon Musk | 864 | 79 | 108 | - |
+| Donald Trump & family | 625 | 35 | 159 | - |
+| Binance / CZ | 458 | 76 | 78 | 48.8% |
+| xAI / Grok | 377 | 21 | 67 | 59.5% |
+| Nvidia | 369 | 35 | 72 | - |
+| SpaceX | 286 | 40 | 52 | 63.8% |
+| Tesla | 198 | 29 | 35 | - |
+| Google | 119 | 7 | 41 | - |
 | OpenAI / ChatGPT | 87 | 6 | 22 | - |
 | Apple | 86 | 11 | 6 | - |
 | MrBeast | 70 | 13 | 3 | - |
