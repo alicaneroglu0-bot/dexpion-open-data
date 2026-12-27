@@ -83,3 +83,7 @@ afterwards: honeypot and critical risk findings, liquidity collapses and the 24 
 Names are as their creators published them on-chain. A row is a measurement, not an accusation against any token or
 creator, and nothing here is investment advice. Live page: https://dexpion.com/en/fake-brand-tokens/?utm_source=dataset
 Related: [new DEX token outcomes](https://huggingface.co/datasets/Dexpion/dexpion-new-token-outcomes) (all new tokens, 4 / 24 / 72 h).
+
+More from the same records: [rug pull statistics](https://dexpion.com/en/rug-pull-statistics/?utm_source=dataset),
+[research reports](https://dexpion.com/en/research/?utm_source=dataset) and the
+[data desk](https://dexpion.com/en/data-desk/?utm_source=dataset) for anyone who needs a number for an article.
