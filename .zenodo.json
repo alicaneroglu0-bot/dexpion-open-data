@@ -1,0 +1,38 @@
+{
+  "title": "Dexpion Open Data: New DEX Tokens on Solana, BNB Chain, Base and Ethereum",
+  "upload_type": "dataset",
+  "description": "<p>Weekly open data from <a href=\"https://dexpion.com\">Dexpion</a>, an independent scanner of new tokens on decentralized exchanges. One row per measured entry of a new token (0&ndash;30 days old, liquidity at least 5,000 USD) on Solana, BNB Chain, Base and Ethereum: market conditions when first measured (age, liquidity, volume, prior price change, buy / sell counts, LP lock, top-10 holder share, holders), then price and liquidity change 4, 24 and 72 hours later. Contract addresses are included, token names are not.</p><p>Also included: the daily Dexpion Rug Index (share of new liquid tokens whose price fell 50% or more within 24 hours), grouped findings, frozen weekly reports and daily counts of measured honeypot, critical risk and liquidity collapse findings. Empty cells mean not measured; nothing is estimated.</p><p><strong>Explore this data without code:</strong> the same measurements are available in the free, browser-based <a href=\"https://dexpion.com/en/data-desk/?utm_source=zenodo\">Dexpion Data Desk</a> for journalists, researchers and anyone curious about new crypto tokens. No login, CC BY 4.0; compare chains, token age, liquidity, LP lock, holder concentration or pump.fun launches; every number comes with its sample size, period and a 95% range; charts as PNG, rows as CSV, ready-to-use sentences and a citation; five languages.</p><p>Folders: weekly outcome files, a labelled benchmark, tokens that use well-known brand names, memecoin themes, and tickers shared by several tokens. Each folder has its own README.</p><p>Measurements only; not investment advice. Source: Dexpion (https://dexpion.com), CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Dexpion"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "cryptocurrency",
+    "decentralized exchange",
+    "DEX",
+    "memecoin",
+    "rug pull",
+    "token launch",
+    "Solana",
+    "BNB Chain",
+    "Base",
+    "Ethereum",
+    "market microstructure",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25001553",
+      "relation": "continues",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://dexpion.com",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
