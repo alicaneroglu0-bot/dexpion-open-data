@@ -42,7 +42,7 @@ popular culture: Christmas, Donald Trump, Elon Musk, AI, dogs, cats, frogs. This
 Dexpion's scanner found on **Solana, BNB Chain, Base and Ethereum** since 2026-11-16, matches its on-chain name and
 symbol against 14 themes, and adds what Dexpion measured on it afterwards.
 
-**56,849 new tokens** (10,732 with at least one theme) · updated daily · last update 2026-12-26 UTC · CC BY 4.0
+**58,569 new tokens** (11,068 with at least one theme) · updated daily · last update 2026-12-27 UTC · CC BY 4.0
 (credit: "Source: Dexpion")
 
 Settled weeks (each token at least 7 days old): honeypot or critical risk 13.1% of all new tokens,
@@ -50,22 +50,22 @@ liquidity collapsed 19.8%.
 
 | Theme | Tokens (settled weeks) | Honeypot / critical risk | Liquidity collapsed |
 |---|---|---|---|
-| Dogs | 1,864 | 9.9% | 16.6% |
-| Cats | 1,154 | 13.5% | 18.0% |
-| Crypto names | 964 | 14.0% | 20.1% |
-| AI | 772 | 13.3% | 19.8% |
+| Dogs | 1,861 | 10.0% | 16.4% |
+| Cats | 1,155 | 13.5% | 17.9% |
+| Crypto names | 962 | 14.0% | 20.3% |
+| AI | 771 | 13.5% | 19.6% |
 | Elon Musk | 620 | 14.0% | 18.1% |
-| Other animals | 516 | 10.7% | 20.3% |
-| Frogs / Pepe | 391 | 10.2% | 19.4% |
+| Other animals | 518 | 10.6% | 20.3% |
+| Frogs / Pepe | 394 | 10.4% | 19.3% |
 | Get-rich slogans | 379 | 10.8% | 21.6% |
-| Christmas | 375 | 14.1% | 17.3% |
-| Politics | 296 | 7.4% | 36.1% |
-| Big companies | 275 | 15.3% | 9.8% |
-| Countries | 268 | 16.8% | 18.3% |
+| Christmas | 373 | 14.2% | 17.2% |
+| Politics | 297 | 7.4% | 36.0% |
+| Big companies | 277 | 15.2% | 10.1% |
+| Countries | 269 | 16.7% | 18.2% |
 | New Year | 28 | - | - |
 | Sports | 7 | - | - |
 
-Christmas tokens per week (share of all new tokens): 2026-11-16: 89 (0.8%), 2026-11-23: 78 (0.8%), 2026-11-30: 102 (1.1%), 2026-12-07: 106 (1.1%), 2026-12-14: 324 (3.2%), 2026-12-21: 674 (8.6%).
+Christmas tokens per week (share of all new tokens): 2026-11-16: 89 (0.8%), 2026-11-23: 78 (0.8%), 2026-11-30: 101 (1.1%), 2026-12-07: 105 (1.1%), 2026-12-14: 322 (3.2%), 2026-12-21: 703 (7.3%).
 
 ## Files
 
