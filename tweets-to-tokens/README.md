@@ -49,7 +49,7 @@ BNB Chain, Base and Ethereum since 2026-11-10, that link is one single X post. T
 
 Updated weekly · tokens read up to 2026-12-27 11:24 UTC · CC BY 4.0 (credit: "Source: Dexpion")
 
-## The posts behind the most tokens
+## The most used posts of the accounts in this data set
 
 | Tokens | Posted by | Post | Most used ticker | First token after |
 |---|---|---|---|---|
@@ -61,6 +61,8 @@ Updated weekly · tokens read up to 2026-12-27 11:24 UTC · CC BY 4.0 (credit: "
 | 27 | Pop Base | [2026-12-18](https://x.com/i/status/2133828891185668331) | Christmas | 11.7 h |
 | 26 | Four.meme (Chinese) | [2026-11-11](https://x.com/i/status/2120421703872663644) | frog | 27 s |
 | 25 | Decrypt | [2026-12-17](https://x.com/i/status/2133578581531853147) | SANTA | 24 s |
+
+The most used post of all has 92 tokens. When its author is not a public account, a post is in the files with its number only.
 
 ## The accounts
 
@@ -86,9 +88,9 @@ hour. Counting every account, 232 posts were used by 10 or more tokens.
 
 | Token | Pools measured | 90%+ of the pool gone | 95% interval |
 |---|---|---|---|
-| Card links to one X post | 3,069 | 45.4% | 43.6% to 47.2% |
+| Card links to one X post | 3,070 | 45.4% | 43.6% to 47.1% |
 | ...by a public account in this data set | 543 | 59.1% | 54.9% to 63.2% |
-| No link to a post | 5,564 | 67.1% | 65.9% to 68.3% |
+| No link to a post | 5,576 | 67.1% | 65.9% to 68.3% |
 
 This is a difference between groups, not a cause: the groups also differ in chain, launchpad and size. `pool_after_72h.csv` has the same
 table for each chain.
