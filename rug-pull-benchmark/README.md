@@ -28,8 +28,8 @@ configs:
 Labelled entries of new DEX tokens on Solana, BNB Chain, Base and Ethereum: what we measured when we first recorded a
 token, and what happened to it next. Built for research on early detection of collapsing tokens.
 
-- 29,331 entries in 4 weeks, updated weekly (last week: 2026-12-07), generated 2026-12-25
-- Labels: crashed 50%+ by 72 h 39.4%, dead by 72 h 22.2%, flagged within 7 days: critical risk 11.6%, honeypot 0.0%, liquidity collapse 4.2%, no market 4.3%
+- 37,404 entries in 5 weeks, updated weekly (last week: 2026-12-14), generated 2026-12-29
+- Labels: crashed 50%+ by 72 h 38.1%, dead by 72 h 22.4%, flagged within 7 days: critical risk 11.9%, honeypot 0.0%, liquidity collapse 4.1%, no market 4.1%
 - Source: [Dexpion](https://dexpion.com/en/) · licence CC BY 4.0 (credit "Source: Dexpion")
 
 The weekly outcome tables without labels are a separate dataset: [Dexpion/dexpion-new-token-outcomes](https://huggingface.co/datasets/Dexpion/dexpion-new-token-outcomes).
@@ -81,6 +81,7 @@ with public security scanners). `liquidity_collapsed`: liquidity under $1,000 wh
 - `data/benchmark-2026-11-23.csv` (7,084 rows)
 - `data/benchmark-2026-11-30.csv` (7,980 rows)
 - `data/benchmark-2026-12-07.csv` (7,967 rows)
+- `data/benchmark-2026-12-14.csv` (8,073 rows)
 
 ## Citation
 
