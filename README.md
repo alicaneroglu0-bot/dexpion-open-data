@@ -60,7 +60,7 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**37,538 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-28 19:09 UTC · CC BY 4.0
+**37,538 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-29 10:02 UTC · CC BY 4.0
 
 ## Explore this data without code: Dexpion Data Desk
 
@@ -160,6 +160,8 @@ Not investment advice. Full method: [research report "The first 24 hours"](https
 
 ## Related
 
+- What these numbers add up to: [rug pull statistics](https://dexpion.com/en/rug-pull-statistics/?utm_source=dataset) and
+  [meme coin statistics](https://dexpion.com/en/meme-coin-statistics/?utm_source=dataset), updated from the same records
 - Live list of measured new tokens: [Dexpion Highlights](https://dexpion.com/en/picks/?utm_source=dataset)
 - Check any token contract: [token checker](https://dexpion.com/en/check/?utm_source=dataset)
 - All open data and embeds: [dexpion.com/en/data/](https://dexpion.com/en/data/?utm_source=dataset)
