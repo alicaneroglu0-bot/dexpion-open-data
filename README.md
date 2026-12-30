@@ -49,8 +49,6 @@ configs:
   data_files: "findings.csv"
 - config_name: weekly_summary
   data_files: "weekly_summary.csv"
-- config_name: risk_daily
-  data_files: "risk_daily.csv"
 ---
 
 # New DEX token outcomes: what happens to new crypto tokens after 4, 24 and 72 hours
@@ -60,7 +58,7 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**37,538 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-29 10:02 UTC · CC BY 4.0
+**37,538 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-30 10:04 UTC · CC BY 4.0
 
 ## Explore this data without code: Dexpion Data Desk
 
