@@ -44,10 +44,10 @@ configs:
 
 Somebody posts on X. Seconds later there is a coin named after the post, then another one. This data set counts them.
 
-Whoever creates a token can attach a link to it. For **36,697** of the 97,244 new tokens Dexpion's scanner recorded on Solana,
-BNB Chain, Base and Ethereum since 2026-11-10, that link is one single X post. Those tokens point to **22,791 different posts**.
+Whoever creates a token can attach a link to it. For **36,934** of the 97,933 new tokens Dexpion's scanner recorded on Solana,
+BNB Chain, Base and Ethereum since 2026-11-10, that link is one single X post. Those tokens point to **22,920 different posts**.
 
-Updated weekly · tokens read up to 2026-12-30 23:22 UTC · CC BY 4.0 (credit: "Source: Dexpion")
+Updated weekly · tokens read up to 2026-12-31 08:30 UTC · CC BY 4.0 (credit: "Source: Dexpion")
 
 ## The most used posts of the accounts in this data set
 
@@ -68,29 +68,29 @@ The most used post of all has 125 tokens. When its author is not a public accoun
 
 | Account | Posts used | Tokens | Most from one post | First token after (median) |
 |---|---|---|---|---|
-| Elon Musk (@elonmusk) | 417 | 973 | 70 | 66 s |
-| Anatoly Yakovenko (@toly) | 100 | 238 | 49 | 46 s |
-| Polymarket (@polymarket) | 140 | 227 | 13 | 2 min |
+| Elon Musk (@elonmusk) | 419 | 979 | 70 | 66 s |
+| Anatoly Yakovenko (@toly) | 101 | 239 | 49 | 46 s |
+| Polymarket (@polymarket) | 141 | 228 | 13 | 2 min |
 | Watcher.Guru (@watcherguru) | 79 | 217 | 50 | 4 min |
-| Ansem (@blknoiz06) | 86 | 201 | 13 | 80 s |
-| Kalshi (@kalshi) | 89 | 192 | 44 | 109 s |
-| CZ (Changpeng Zhao) (@cz_binance) | 58 | 151 | 8 | 13 s |
-| Pump.fun (@pumpfun) | 64 | 133 | 8 | 56 s |
+| Ansem (@blknoiz06) | 88 | 203 | 13 | 2 min |
+| Kalshi (@kalshi) | 90 | 193 | 44 | 112 s |
+| CZ (Changpeng Zhao) (@cz_binance) | 60 | 153 | 8 | 13 s |
+| Pump.fun (@pumpfun) | 65 | 135 | 8 | 60 s |
 | Yi He (@heyibinance) | 47 | 130 | 39 | 2 min |
-| Alon Cohen (@a1lon9) | 51 | 109 | 16 | 42 s |
+| Alon Cohen (@a1lon9) | 52 | 111 | 16 | 41 s |
 | Solana (@solana) | 42 | 103 | 12 | 72 s |
 | Vitalik Buterin (@vitalikbuterin) | 44 | 93 | 12 | 20 s |
 
-Of the posts these accounts wrote since 2026-11-16, half had their first token within **81 s**; 45.6% within a minute and 86.0% within an
-hour. Counting every account, 260 posts were used by 10 or more tokens.
+Of the posts these accounts wrote since 2026-11-16, half had their first token within **82 s**; 45.5% within a minute and 86.1% within an
+hour. Counting every account, 265 posts were used by 10 or more tokens.
 
 ## What was left in the pool after 72 hours
 
 | Token | Pools measured | 90%+ of the pool gone | 95% interval |
 |---|---|---|---|
-| Card links to one X post | 3,296 | 45.8% | 44.1% to 47.5% |
-| ...by a public account in this data set | 584 | 59.8% | 55.7% to 63.7% |
-| No link to a post | 6,203 | 67.4% | 66.2% to 68.5% |
+| Card links to one X post | 3,318 | 45.8% | 44.1% to 47.5% |
+| ...by a public account in this data set | 586 | 59.6% | 55.5% to 63.5% |
+| No link to a post | 6,266 | 67.5% | 66.3% to 68.7% |
 
 This is a difference between groups, not a cause: the groups also differ in chain, launchpad and size. `pool_after_72h.csv` has the same
 table for each chain.
