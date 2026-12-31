@@ -42,7 +42,7 @@ popular culture: Christmas, Donald Trump, Elon Musk, AI, dogs, cats, frogs. This
 Dexpion's scanner found on **Solana, BNB Chain, Base and Ethereum** since 2026-11-16, matches its on-chain name and
 symbol against 14 themes, and adds what Dexpion measured on it afterwards.
 
-**64,023 new tokens** (12,065 with at least one theme) · updated daily · last update 2026-12-30 UTC · CC BY 4.0
+**65,755 new tokens** (12,401 with at least one theme) · updated daily · last update 2026-12-31 UTC · CC BY 4.0
 (credit: "Source: Dexpion")
 
 Settled weeks (each token at least 7 days old): honeypot or critical risk 13.4% of all new tokens,
@@ -50,22 +50,22 @@ liquidity collapsed 19.5%.
 
 | Theme | Tokens (settled weeks) | Honeypot / critical risk | Liquidity collapsed |
 |---|---|---|---|
-| Dogs | 2,143 | 9.5% | 16.3% |
-| Cats | 1,316 | 13.1% | 17.5% |
-| Crypto names | 1,185 | 14.4% | 20.1% |
-| AI | 1,114 | 11.7% | 23.6% |
-| Elon Musk | 804 | 13.9% | 20.5% |
-| Christmas | 694 | 15.0% | 17.3% |
-| Other animals | 629 | 10.2% | 18.9% |
-| Frogs / Pepe | 495 | 11.9% | 18.6% |
-| Get-rich slogans | 424 | 10.1% | 21.7% |
-| Big companies | 416 | 11.8% | 22.8% |
-| Politics | 352 | 8.0% | 33.0% |
-| Countries | 318 | 18.2% | 20.4% |
+| Dogs | 2,145 | 9.5% | 16.4% |
+| Cats | 1,318 | 13.2% | 17.4% |
+| Crypto names | 1,187 | 14.5% | 20.2% |
+| AI | 1,116 | 11.6% | 23.4% |
+| Elon Musk | 804 | 13.9% | 20.4% |
+| Christmas | 698 | 14.9% | 17.2% |
+| Other animals | 626 | 10.1% | 18.7% |
+| Frogs / Pepe | 495 | 11.9% | 18.8% |
+| Get-rich slogans | 423 | 10.2% | 21.7% |
+| Big companies | 417 | 11.8% | 23.3% |
+| Politics | 352 | 8.0% | 32.4% |
+| Countries | 321 | 18.1% | 20.2% |
 | New Year | 35 | 20.0% | 14.3% |
 | Sports | 19 | - | - |
 
-Christmas tokens per week (share of all new tokens): 2026-11-16: 89 (0.8%), 2026-11-23: 78 (0.8%), 2026-11-30: 102 (1.1%), 2026-12-07: 106 (1.1%), 2026-12-14: 319 (3.2%), 2026-12-21: 705 (6.2%), 2026-12-28: 2 (0.1%).
+Christmas tokens per week (share of all new tokens): 2026-11-16: 88 (0.8%), 2026-11-23: 78 (0.8%), 2026-11-30: 101 (1.1%), 2026-12-07: 106 (1.1%), 2026-12-14: 325 (3.3%), 2026-12-21: 699 (6.2%), 2026-12-28: 3 (0.1%).
 
 ## Files
 
@@ -100,5 +100,4 @@ On the site, updated through the day: [what memecoins are named after right now]
 
 Related data sets:
 - https://huggingface.co/datasets/Dexpion/dexpion-memecoin-themes
-- https://www.kaggle.com/datasets/dexpioncontact/dexpion-memecoin-themes
 - https://huggingface.co/datasets/Dexpion/dexpion-new-token-outcomes
