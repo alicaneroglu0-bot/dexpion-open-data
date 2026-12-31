@@ -44,10 +44,10 @@ configs:
 
 Somebody posts on X. Seconds later there is a coin named after the post, then another one. This data set counts them.
 
-Whoever creates a token can attach a link to it. For **36,689** of the 97,220 new tokens Dexpion's scanner recorded on Solana,
-BNB Chain, Base and Ethereum since 2026-11-10, that link is one single X post. Those tokens point to **22,784 different posts**.
+Whoever creates a token can attach a link to it. For **36,697** of the 97,244 new tokens Dexpion's scanner recorded on Solana,
+BNB Chain, Base and Ethereum since 2026-11-10, that link is one single X post. Those tokens point to **22,791 different posts**.
 
-Updated weekly · tokens read up to 2026-12-30 23:01 UTC · CC BY 4.0 (credit: "Source: Dexpion")
+Updated weekly · tokens read up to 2026-12-30 23:22 UTC · CC BY 4.0 (credit: "Source: Dexpion")
 
 ## The most used posts of the accounts in this data set
 
@@ -70,7 +70,7 @@ The most used post of all has 125 tokens. When its author is not a public accoun
 |---|---|---|---|---|
 | Elon Musk (@elonmusk) | 417 | 973 | 70 | 66 s |
 | Anatoly Yakovenko (@toly) | 100 | 238 | 49 | 46 s |
-| Polymarket (@polymarket) | 139 | 226 | 13 | 2 min |
+| Polymarket (@polymarket) | 140 | 227 | 13 | 2 min |
 | Watcher.Guru (@watcherguru) | 79 | 217 | 50 | 4 min |
 | Ansem (@blknoiz06) | 86 | 201 | 13 | 80 s |
 | Kalshi (@kalshi) | 89 | 192 | 44 | 109 s |
@@ -81,7 +81,7 @@ The most used post of all has 125 tokens. When its author is not a public accoun
 | Solana (@solana) | 42 | 103 | 12 | 72 s |
 | Vitalik Buterin (@vitalikbuterin) | 44 | 93 | 12 | 20 s |
 
-Of the posts these accounts wrote since 2026-11-16, half had their first token within **82 s**; 45.6% within a minute and 86.0% within an
+Of the posts these accounts wrote since 2026-11-16, half had their first token within **81 s**; 45.6% within a minute and 86.0% within an
 hour. Counting every account, 260 posts were used by 10 or more tokens.
 
 ## What was left in the pool after 72 hours
@@ -90,7 +90,7 @@ hour. Counting every account, 260 posts were used by 10 or more tokens.
 |---|---|---|---|
 | Card links to one X post | 3,296 | 45.8% | 44.1% to 47.5% |
 | ...by a public account in this data set | 584 | 59.8% | 55.7% to 63.7% |
-| No link to a post | 6,200 | 67.4% | 66.2% to 68.5% |
+| No link to a post | 6,203 | 67.4% | 66.2% to 68.5% |
 
 This is a difference between groups, not a cause: the groups also differ in chain, launchpad and size. `pool_after_72h.csv` has the same
 table for each chain.
