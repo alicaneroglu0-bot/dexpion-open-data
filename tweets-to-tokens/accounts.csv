@@ -1,7 +1,7 @@
 account,account_name,account_kind,posts,tokens,most_tokens_from_one_post,posts_timed,median_seconds_to_1st,fastest_seconds_to_1st,measured_72h,pool_gone_72h
 elonmusk,Elon Musk,business or tech figure,417,973,70,326,66,0,124,78
 toly,Anatoly Yakovenko,crypto figure,100,238,49,78,46,0,18,10
-polymarket,Polymarket,crypto company or project,139,226,13,114,134,1,24,20
+polymarket,Polymarket,crypto company or project,140,227,13,115,132,1,24,20
 watcherguru,Watcher.Guru,news or media,79,217,50,59,245,10,23,16
 blknoiz06,Ansem,crypto figure,86,201,13,24,80,5,7,4
 kalshi,Kalshi,crypto company or project,89,192,44,69,109,4,19,18
@@ -12,7 +12,7 @@ a1lon9,Alon Cohen,crypto figure,51,109,16,46,42,1,12,9
 solana,Solana,crypto company or project,42,103,12,30,72,3,10,6
 vitalikbuterin,Vitalik Buterin,crypto figure,44,93,12,36,20,6,2,0
 nypost,New York Post,news or media,32,86,25,21,81,14,4,3
-mert,Mert Mumtaz,crypto figure,52,76,4,37,72,2,9,8
+mert,Mert Mumtaz,crypto figure,53,77,4,38,70,2,9,8
 grok,Grok,company or product,35,64,7,30,65,6,10,5
 adam3us,Adam Back,crypto figure,26,54,14,22,44,8,7,5
 beffjezos,Beff Jezos,business or tech figure,28,54,15,25,132,4,6,5
