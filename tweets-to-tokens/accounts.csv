@@ -1,19 +1,19 @@
 account,account_name,account_kind,posts,tokens,most_tokens_from_one_post,posts_timed,median_seconds_to_1st,fastest_seconds_to_1st,measured_72h,pool_gone_72h
-elonmusk,Elon Musk,business or tech figure,417,973,70,326,66,0,124,78
-toly,Anatoly Yakovenko,crypto figure,100,238,49,78,46,0,18,10
-polymarket,Polymarket,crypto company or project,140,227,13,115,132,1,24,20
+elonmusk,Elon Musk,business or tech figure,419,979,70,328,66,0,126,78
+toly,Anatoly Yakovenko,crypto figure,101,239,49,79,46,0,18,10
+polymarket,Polymarket,crypto company or project,141,228,13,116,134,1,24,20
 watcherguru,Watcher.Guru,news or media,79,217,50,59,245,10,23,16
-blknoiz06,Ansem,crypto figure,86,201,13,24,80,5,7,4
-kalshi,Kalshi,crypto company or project,89,192,44,69,109,4,19,18
-cz_binance,CZ (Changpeng Zhao),crypto figure,58,151,8,28,13,1,76,25
-pumpfun,Pump.fun,crypto company or project,64,133,8,44,56,4,13,11
+blknoiz06,Ansem,crypto figure,88,203,13,26,130,5,7,4
+kalshi,Kalshi,crypto company or project,90,193,44,70,112,4,19,18
+cz_binance,CZ (Changpeng Zhao),crypto figure,60,153,8,28,13,1,76,25
+pumpfun,Pump.fun,crypto company or project,65,135,8,45,60,4,13,11
 heyibinance,Yi He,crypto figure,47,130,39,20,127,2,36,7
-a1lon9,Alon Cohen,crypto figure,51,109,16,46,42,1,12,9
+a1lon9,Alon Cohen,crypto figure,52,111,16,47,41,1,12,9
 solana,Solana,crypto company or project,42,103,12,30,72,3,10,6
 vitalikbuterin,Vitalik Buterin,crypto figure,44,93,12,36,20,6,2,0
 nypost,New York Post,news or media,32,86,25,21,81,14,4,3
 mert,Mert Mumtaz,crypto figure,53,77,4,38,70,2,9,8
-grok,Grok,company or product,35,64,7,30,65,6,10,5
+grok,Grok,company or product,36,66,7,31,62,6,10,5
 adam3us,Adam Back,crypto figure,26,54,14,22,44,8,7,5
 beffjezos,Beff Jezos,business or tech figure,28,54,15,25,132,4,6,5
 whitehouse,The White House,institution,27,51,7,20,147,3,3,2
@@ -40,6 +40,7 @@ saylor,Michael Saylor,crypto figure,18,26,4,12,44,14,3,2
 google,Google,company or product,9,25,13,4,3324,5,1,0
 muststopmurad,Murad Mahmudov,crypto figure,14,25,6,8,176,87,0,0
 theinsiderpaper,Insider Paper,news or media,6,25,7,4,254,53,3,3
+zooko,Zooko Wilcox,crypto figure,10,25,13,7,25,3,0,0
 billym2k,Billy Markus,crypto figure,18,24,2,14,29,8,2,2
 cobie,Cobie,crypto figure,14,23,7,8,14,2,2,2
 openai,OpenAI,company or product,6,23,13,5,6962,56,6,4
@@ -51,10 +52,10 @@ dailymail,Daily Mail,news or media,15,21,3,11,143,23,3,3
 jessepollak,Jesse Pollak,crypto figure,16,21,4,12,24,3,0,0
 rockstargames,Rockstar Games,company or product,10,21,5,2,186,8,2,1
 binance_intern,Binance Intern,crypto company or project,5,20,16,3,258,43,0,0
+binancezh,Binance (Chinese),crypto company or project,7,20,6,4,3627,4,10,2
 raydium,Raydium,crypto company or project,11,20,5,9,158,14,2,0
 wallstreetbets,wallstreetbets,news or media,12,20,3,9,117,6,1,0
 binancewallet,Binance Wallet,crypto company or project,4,19,9,3,77,4,9,4
-binancezh,Binance (Chinese),crypto company or project,6,19,6,4,3627,4,10,2
 dogwifcoin,dogwifhat,crypto company or project,7,19,8,6,34,12,1,0
 shibtoken,Shiba Inu,crypto company or project,12,19,6,11,96,8,1,1
 foxnews,Fox News,news or media,11,18,3,8,2222,38,0,0
@@ -75,7 +76,6 @@ netflixfr,Netflix France,company or product,2,12,11,1,12,12,1,0
 rapidresponse47,Rapid Response 47 (White House),institution,6,12,4,4,109,31,3,1
 reuters,Reuters,news or media,8,12,3,6,153,12,0,0
 usmint,United States Mint,institution,2,12,11,1,344,344,1,0
-zooko,Zooko Wilcox,crypto figure,9,12,3,6,19,3,0,0
 dailyloud,Daily Loud,news or media,8,11,4,8,156,1,0,0
 litecoin,Litecoin,crypto company or project,4,11,4,4,22,8,2,2
 ign,IGN,news or media,7,10,2,4,154,8,2,1
