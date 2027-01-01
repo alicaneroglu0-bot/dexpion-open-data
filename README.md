@@ -47,6 +47,10 @@ configs:
   data_files: "rug_index.csv"
 - config_name: findings
   data_files: "findings.csv"
+- config_name: weekly_summary
+  data_files: "weekly_summary.csv"
+- config_name: risk_daily
+  data_files: "risk_daily.csv"
 ---
 
 # New DEX token outcomes: what happens to new crypto tokens after 4, 24 and 72 hours
@@ -56,7 +60,7 @@ each token's market conditions when it was first measured (age, liquidity, volum
 lock, recent price move, buy / sell pressure) and its **measured price and liquidity 4, 24 and 72 hours later**.
 Collected by [Dexpion](https://dexpion.com/en/?utm_source=dataset), an independent new token scanner, since November 2026.
 
-**37,105 rows** · weeks from 2026-11-16 · updated every week · last update 2026-12-31 10:19 UTC · CC BY 4.0
+**46,094 rows** · weeks from 2026-11-16 · updated every week · last update 2027-01-01 10:01 UTC · CC BY 4.0
 
 ## Explore this data without code: Dexpion Data Desk
 
@@ -130,11 +134,12 @@ or who sold.
 
 ## Files
 
-- `data/outcomes-2026-11-16.csv` (6,245 rows)
-- `data/outcomes-2026-11-23.csv` (7,036 rows)
-- `data/outcomes-2026-11-30.csv` (7,881 rows)
-- `data/outcomes-2026-12-07.csv` (7,827 rows)
-- `data/outcomes-2026-12-14.csv` (8,116 rows)
+- `data/outcomes-2026-11-16.csv` (6,301 rows)
+- `data/outcomes-2026-11-23.csv` (7,085 rows)
+- `data/outcomes-2026-11-30.csv` (7,981 rows)
+- `data/outcomes-2026-12-07.csv` (7,967 rows)
+- `data/outcomes-2026-12-14.csv` (8,204 rows)
+- `data/outcomes-2026-12-21.csv` (8,556 rows)
 - `rug_index.csv`: the daily Dexpion Rug Index, the share of that day's new liquid tokens whose price fell 50% or
   more within 24 hours ([method](https://dexpion.com/en/risk-index/?utm_source=dataset))
 - `findings.csv`: grouped results behind the [findings page](https://dexpion.com/en/findings/?utm_source=dataset) (groups with at
